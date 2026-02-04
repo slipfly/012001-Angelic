@@ -1,0 +1,92 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.title_1 {
+    position: absolute;
+    top: 62px;
+    left: 248.5px;
+    width: 528px;
+    height: 93px;
+    background: url('./image/title_1.png') 0 0 no-repeat;
+    -webkit-background-size: 528px 93px;
+            background-size: 528px 93px;
+  }
+
+
+.subtitle_1 {
+    position: absolute;
+    top: 165px;
+    left: 121px;
+    width: 784px;
+    height: 66.5px;
+    background: url('./image/subtitle_1.png') 0 0 no-repeat;
+    -webkit-background-size: 784px 66.5px;
+            background-size: 784px 66.5px;
+  }
+
+
+.point_3 {
+    position: absolute;
+    top: 533px;
+    left: 99px;
+    width: 812px;
+    height: 145px;
+    background: url('./image/point_3.png') 0 0 no-repeat;
+    -webkit-background-size: 812px 145px;
+            background-size: 812px 145px;
+  }
+
+
+.point_2 {
+    position: absolute;
+    top: 334px;
+    left: 491px;
+    width: 377px;
+    height: 145px;
+    background: url('./image/point_2.png') 0 0 no-repeat;
+    -webkit-background-size: 377px 145px;
+            background-size: 377px 145px;
+  }
+
+
+.point_1 {
+    position: absolute;
+    top: 334.5px;
+    left: 99px;
+    width: 331.5px;
+    height: 145px;
+    background: url('./image/point_1.png') 0 0 no-repeat;
+    -webkit-background-size: 331.5px 145px;
+            background-size: 331.5px 145px;
+  }
+
+
+.base_1 {
+    position: absolute;
+    top: 279px;
+    left: 61.5px;
+    width: 901.5px;
+    height: 430.5px;
+    background: url('./image/base_1.png') 0 0 no-repeat;
+    -webkit-background-size: 901.5px 430.5px;
+            background-size: 901.5px 430.5px;
+  }
+
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}
+
+.logo-jess {
+  left: 30px;
+  top: 30px;
+}

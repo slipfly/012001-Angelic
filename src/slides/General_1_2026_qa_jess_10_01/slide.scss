@@ -1,0 +1,79 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+
+
+
+  }
+  
+  
+
+.base_2 {
+  position: absolute;
+  top: 272.0px;
+  left: 526.5px;
+  width: 427px;
+  height: 383.5px;
+  background: url('./image/base_2.png') 0 0 no-repeat;
+  -webkit-background-size: 427px 383.5px;
+          background-size: 427px 383.5px;
+}
+  
+  
+
+.base_1 {
+  position: absolute;
+  top: 272.0px;
+  left: 39.0px;
+  width: 487.5px;
+  height: 438.5px;
+  background: url('./image/base_1.png') 0 0 no-repeat;
+  -webkit-background-size: 487.5px 438.5px;
+          background-size: 487.5px 438.5px;
+}
+  
+  
+
+.subtitle {
+  position: absolute;
+  top: 185.0px;
+  left: 90.5px;
+  width: 843.5px;
+  height: 60px;
+  background: url('./image/subtitle.png') 0 0 no-repeat;
+  -webkit-background-size: 843.5px 60px;
+          background-size: 843.5px 60px;
+}
+  
+  
+
+.title {
+  position: absolute;
+  top: 61.5px;
+  left: 172.5px;
+  width: 665px;
+  height: 99px;
+  background: url('./image/title.png') 0 0 no-repeat;
+  -webkit-background-size: 665px 99px;
+          background-size: 665px 99px;
+}
+
+  
+  .logo-jess {
+  left: 30px;
+  top: 30px;
+}
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}

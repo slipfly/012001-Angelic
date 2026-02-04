@@ -1,0 +1,188 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.btn_4 {
+    position: absolute;
+    top: 610px;
+    left: 749px;
+    width: 167.5px;
+    height: 63px;
+    background: url('./image/btn_4.png') 0 0 no-repeat;
+    -webkit-background-size: 167.5px 63px;
+            background-size: 167.5px 63px;
+  }
+
+
+.btn_3 {
+    position: absolute;
+    top: 609.5px;
+    left: 108.5px;
+    width: 167.5px;
+    height: 63px;
+    background: url('./image/btn_3.png') 0 0 no-repeat;
+    -webkit-background-size: 167.5px 63px;
+            background-size: 167.5px 63px;
+  }
+
+.btn_2 {
+    position: absolute;
+    top: 310.5px;
+    left: 768px;
+    width: 167.5px;
+    height: 63px;
+    background: url('./image/btn_2.png') 0 0 no-repeat;
+    -webkit-background-size: 167.5px 63px;
+            background-size: 167.5px 63px;
+  }
+
+
+.btn_1 {
+    position: absolute;
+    top: 314px;
+    left: 115.5px;
+    width: 167.5px;
+    height: 63px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 167.5px 63px;
+            background-size: 167.5px 63px;
+  }
+
+
+.txt_4 {
+    position: absolute;
+    top: 547.5px;
+    left: 687px;
+    width: 301.5px;
+    height: 47.5px;
+    background: url('./image/txt_4.png') 0 0 no-repeat;
+    -webkit-background-size: 301.5px 47.5px;
+            background-size: 301.5px 47.5px;
+  }
+
+
+.txt_3 {
+    position: absolute;
+    top: 547.5px;
+    left: 46px;
+    width: 309px;
+    height: 47.5px;
+    background: url('./image/txt_3.png') 0 0 no-repeat;
+    -webkit-background-size: 309px 47.5px;
+            background-size: 309px 47.5px;
+  }
+
+
+.txt_2 {
+    position: absolute;
+    top: 249.5px;
+    left: 702px;
+    width: 293px;
+    height: 49px;
+    background: url('./image/txt_2.png') 0 0 no-repeat;
+    -webkit-background-size: 293px 49px;
+            background-size: 293px 49px;
+  }
+
+
+.txt_1 {
+    position: absolute;
+    top: 248.5px;
+    left: 46px;
+    width: 322px;
+    height: 49px;
+    background: url('./image/txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 322px 49px;
+            background-size: 322px 49px;
+  }
+
+
+.txt {
+    position: absolute;
+    top: 414.5px;
+    left: 357.5px;
+    width: 308px;
+    height: 77px;
+    background: url('./image/txt.png') 0 0 no-repeat;
+    -webkit-background-size: 308px 77px;
+            background-size: 308px 77px;
+  }
+
+
+.circle_1 {
+    position: absolute;
+    top: 264.5px;
+    left: 323.5px;
+    width: 371px;
+    height: 382.5px;
+    background: url('./image/circle_1.png') 0 0 no-repeat;
+    -webkit-background-size: 371px 382.5px;
+            background-size: 371px 382.5px;
+  }
+
+
+.circle_2 {
+    position: absolute;
+    top: 230.5px;
+    left: 242.5px;
+    width: 527px;
+    height: 475.5px;
+    background: url('./image/circle_2.png') 0 0 no-repeat;
+    -webkit-background-size: 527px 475.5px;
+            background-size: 527px 475.5px;
+  }
+
+
+.circle_3 {
+    position: absolute;
+    top: 175px;
+    left: 173px;
+    width: 672px;
+    height: 593px;
+    background: url('./image/circle_3.png') 0 0 no-repeat;
+    -webkit-background-size: 672px 593px;
+            background-size: 672px 593px;
+  }
+
+
+.circle_4 {
+    position: absolute;
+    top: 96px;
+    left: 94.5px;
+    width: 835.5px;
+    height: 672px;
+    background: url('./image/circle_4.png') 0 0 no-repeat;
+    -webkit-background-size: 835.5px 672px;
+            background-size: 835.5px 672px;
+  }
+
+
+.subtitle {
+    position: absolute;
+    top: 120.5px;
+    left: 0;
+    width: 960px;
+    height: 76px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 960px 76px;
+            background-size: 960px 76px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 81px;
+    left: 47.5px;
+    width: 660.5px;
+    height: 39.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 660.5px 39.5px;
+            background-size: 660.5px 39.5px;
+  }
+
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

@@ -1,0 +1,53 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.footnote {
+    position: absolute;
+    top: 705px;
+    left: 170px;
+    width: 200px;
+    height: 33.5px;
+    background: url('./image/footnote.png') 0 0 no-repeat;
+    -webkit-background-size: 200px 33.5px;
+            background-size: 200px 33.5px;
+  }
+
+.title {
+    position: absolute;
+    top: 71.5px;
+    left: 56px;
+    width: 642px;
+    height: 65.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 642px 65.5px;
+            background-size: 642px 65.5px;
+  }
+
+.plashka_2 {
+    position: absolute;
+    top: 141px;
+    left: 536px;
+    width: 450px;
+    height: 558px;
+    background: url('./image/plashka_2.png') 0 0 no-repeat;
+    -webkit-background-size: 450px 558px;
+            background-size: 450px 558px;
+  }
+
+.plashka_1 {
+    position: absolute;
+    top: 141px;
+    left: 44px;
+    width: 450px;
+    height: 558px;
+    background: url('./image/plashka_1.png') 0 0 no-repeat;
+    -webkit-background-size: 450px 558px;
+            background-size: 450px 558px;
+  }
+
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}

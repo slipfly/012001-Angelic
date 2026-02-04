@@ -1,0 +1,58 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.btn-box {
+    position: absolute;
+    top: 157px;
+    left: 28px;
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+.inner-view__open-btn {
+    position: relative;
+    width: 218px;
+    height: 42px;
+}
+
+.inner-view {
+    width: 1016px;
+    height: 468px;
+    bottom: 87px;
+    left: 3px;
+}
+
+#view-0 {
+    background-image: url(./image/view-1.png);
+
+    & .inner-view__close-btn {
+        width: 218px;
+        height: 43px;
+        top: -58px;
+        left: 28px;
+        background-image: url(./image/btn-view-1.png);
+    }
+}
+
+#view-1 {
+    background-image: url(./image/view-0.png);
+
+    & .inner-view__close-btn {
+        width: 218px;
+        height: 43px;
+        top: -58px;
+        left: 256px;
+        background-image: url(./image/btn-view-0.png);
+    }
+}
+
+.btn {
+    position: absolute;
+    width: 270px;
+    height: 41px;
+    left: 145px;
+    bottom: 26px;
+    z-index: 20;
+}

@@ -1,0 +1,78 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.btn-box {
+    position: absolute;
+    display: flex;
+}
+
+.inner-view__open-btn {
+    position: relative;
+}
+
+.btn-box-1 {
+    flex-direction: row;
+    gap: 251px;
+    left: 269px;
+    bottom: 283px;
+
+    & .inner-view__open-btn {
+        width: 39px;
+        height: 39px;
+    }
+}
+
+.btn-box-2 {
+    flex-direction: column;
+    top: 60px;
+    right: 30px;
+    gap: 12px;
+
+    & .inner-view__open-btn {
+        width: 36px;
+        height: 36px;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        &:nth-child(1) {
+            background-image: url(./images/global/icon-nextslide.svg);
+        }
+
+        &:nth-child(2) {
+            background-image: url(./images/global/icon-prevslide.svg);
+        }
+    }
+}
+
+.inner-view__close-btn {
+    width: 42px;
+    height: 42px;
+    right: 123px;
+}
+
+.inner-view {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 6;
+
+    &#view-0 {
+        background-image: url(./image/view-0.png);
+
+        & .inner-view__close-btn {
+            top: 166px;
+        }
+    }
+
+    &#view-1 {
+        background-image: url(./image/view-1.png);
+
+        & .inner-view__close-btn {
+            top: 201px;
+        }
+    }
+}

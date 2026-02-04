@@ -1,0 +1,60 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.text,
+.plate,
+ul {
+    position: absolute;
+}
+
+.text {
+    width: 490px;
+    font: normal 48px/130% 'Prata';
+    color: #fff;
+    top: 62px;
+    left: 98px;
+}
+
+.plate {
+    width: 100%;
+    height: 290px;
+    background-image: url(./image/plate.png);
+    bottom: 0;
+}
+
+ul {
+    top: 550px;
+    left: 130px;
+    display: grid;
+    grid-template-columns: repeat(3, 254px);
+    list-style-type: none;
+    gap: 16px 18px;
+}
+
+li {
+    position: relative;
+    font: normal 17px/120% 'Inter';
+    color: #fff;
+    padding-left: 40px;
+}
+
+li::before {
+    content: '';
+    position: absolute;
+    width: 27px;
+    height: 27px;
+    left: 0;
+    top: -4px;
+    background-image: url(./image/check.svg);
+}

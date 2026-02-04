@@ -1,0 +1,20 @@
+.slide {
+  background: url("./image/background.png");
+  background-size: cover;
+}
+
+.text_1 {
+  position: absolute;
+  top: 33.08px;
+  left: 32.36px;
+  width: 756.48px;
+  height: 176.93px;
+  background: url("./image/text_1.png") 0 0 no-repeat;
+  -webkit-background-size: 756.48px 176.93px;
+  background-size: 756.48px 176.93px;
+}
+
+.links__open-btn {
+        pointer-events: none;
+        opacity: .4;
+}

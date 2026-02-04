@@ -1,0 +1,165 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+  .side_block {
+    position: absolute;
+    top: 202px;
+    left: 662px;
+    width: 362px;
+    height: 399.5px;
+    background: url('./image/side_block.png') 0 0 no-repeat;
+    -webkit-background-size: 362px 399.5px;
+            background-size: 362px 399.5px;
+  }
+
+
+  .subtitle {
+    position: absolute;
+    top: 122.5px;
+    left: 0;
+    width: 852.5px;
+    height: 93px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 852.5px 93px;
+            background-size: 852.5px 93px;
+  }
+
+
+  .title {
+    position: absolute;
+    top: 81.5px;
+    left: 49px;
+    width: 727px;
+    height: 39px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 727px 39px;
+            background-size: 727px 39px;
+  }
+
+
+  .txt_3 {
+    position: absolute;
+    top: 628.5px;
+    left: 502px;
+    width: 126.5px;
+    height: 32.5px;
+    background: url('./image/txt_3.png') 0 0 no-repeat;
+    -webkit-background-size: 126.5px 32.5px;
+            background-size: 126.5px 32.5px;
+  }
+
+
+  .txt_2 {
+    position: absolute;
+    top: 628.5px;
+    left: 306.5px;
+    width: 190px;
+    height: 32.5px;
+    background: url('./image/txt_2.png') 0 0 no-repeat;
+    -webkit-background-size: 190px 32.5px;
+            background-size: 190px 32.5px;
+  }
+
+
+  .txt_1 {
+    position: absolute;
+    top: 642px;
+    left: 110px;
+    width: 190px;
+    height: 19px;
+    background: url('./image/txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 190px 19px;
+            background-size: 190px 19px;
+  }
+
+
+  .txt {
+    position: absolute;
+    top: 415.5px;
+    left: 338px;
+    width: 125px;
+    height: 30px;
+    background: url('./image/txt.png') 0 0 no-repeat;
+    -webkit-background-size: 125px 30px;
+            background-size: 125px 30px;
+  }
+
+
+  .graph_base {
+    position: absolute;
+    top: 257.5px;
+    left: 64px;
+    width: 573px;
+    height: 421px;
+    background: url('./image/graph_base.png') 0 0 no-repeat;
+    -webkit-background-size: 573px 421px;
+            background-size: 573px 421px;
+  }
+
+
+  .legend {
+    position: absolute;
+    top: 577px;
+    left: 661px;
+    width: 228px;
+    height: 144.5px;
+    background: url('./image/legend.png') 0 0 no-repeat;
+    -webkit-background-size: 228px 144.5px;
+            background-size: 228px 144.5px;
+  }
+
+
+  .graph_3 {
+    position: absolute;
+    top: 341.5px;
+    left: 135px;
+    width: 163.5px;
+    height: 269px;
+    background: url('./image/graph_3.png') 0 0 no-repeat;
+    -webkit-background-size: 163.5px 269px;
+            background-size: 163.5px 269px;
+  }
+
+
+  .graph_2 {
+    position: absolute;
+    top: 268.5px;
+    left: 135px;
+    width: 495px;
+    height: 342px;
+    background: url('./image/graph_2.png') 0 0 no-repeat;
+    -webkit-background-size: 495px 342px;
+            background-size: 495px 342px;
+  }
+
+
+  .graph_1 {
+    position: absolute;
+    top: 265.5px;
+    left: 135px;
+    width: 495px;
+    height: 345.5px;
+    background: url('./image/graph_1.png') 0 0 no-repeat;
+    -webkit-background-size: 495px 345.5px;
+            background-size: 495px 345.5px;
+  }
+
+
+  .block_base {
+    position: absolute;
+    top: 202px;
+    left: 21px;
+    width: 665.5px;
+    height: 519.5px;
+    background: url('./image/block_base.png') 0 0 no-repeat;
+    -webkit-background-size: 665.5px 519.5px;
+            background-size: 665.5px 519.5px;
+  }
+
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}

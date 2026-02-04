@@ -1,0 +1,63 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.progress {
+    position: absolute;
+    top: 742px;
+    left: 396px;
+    width: 231.5px;
+    height: 26px;
+    background: url('./image/progress.png') 0 0 no-repeat;
+    -webkit-background-size: 231.5px 26px;
+            background-size: 231.5px 26px;
+  }
+
+
+.text {
+    position: absolute;
+    top: 177.5px;
+    left: 58px;
+    width: 409px;
+    height: 41.5px;
+    background: url('./image/text.png') 0 0 no-repeat;
+    -webkit-background-size: 409px 41.5px;
+            background-size: 409px 41.5px;
+  }
+
+
+.graph {
+    position: absolute;
+    top: 251px;
+    left: 57.5px;
+    width: 416px;
+    height: 329px;
+    background: url('./image/graph.png') 0 0 no-repeat;
+    -webkit-background-size: 416px 329px;
+            background-size: 416px 329px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 58.5px;
+    width: 838px;
+    height: 64px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 838px 64px;
+            background-size: 838px 64px;
+  }
+
+
+.txt_right {
+    position: absolute;
+    top: 174px;
+    left: 517.5px;
+    width: 441.5px;
+    height: 416px;
+    background: url('./image/txt_right.png') 0 0 no-repeat;
+    -webkit-background-size: 441.5px 416px;
+            background-size: 441.5px 416px;
+  }

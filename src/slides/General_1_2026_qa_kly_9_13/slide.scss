@@ -1,0 +1,120 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+    position: absolute;
+    top: 275.5px;
+    left: 174.5px;
+    width: 187px;
+    height: 44.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 187px 44.5px;
+            background-size: 187px 44.5px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 361px;
+    left: 132px;
+    width: 266.5px;
+    height: 144.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 266.5px 144.5px;
+            background-size: 266.5px 144.5px;
+  }
+
+.title_base {
+    position: absolute;
+    top: 188px;
+    left: 66.5px;
+    width: 398px;
+    height: 398px;
+    background: url('./image/title_base.png') 0 0 no-repeat;
+    -webkit-background-size: 398px 398px;
+            background-size: 398px 398px;
+  }
+
+.block_1 {
+    position: absolute;
+    top: 221.5px;
+    left: 477px;
+    width: 516.5px;
+    height: 188px;
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 516.5px 188px;
+            background-size: 516.5px 188px;
+  }
+
+.img_1 {
+    position: absolute;
+    top: 83px;
+    left: 532.5px;
+    width: 369.5px;
+    height: 156.5px;
+    background: url('./image/img_1.png') 0 0 no-repeat;
+    -webkit-background-size: 369.5px 156.5px;
+            background-size: 369.5px 156.5px;
+  }
+
+.block_2_txt {
+    position: absolute;
+    top: 411px;
+    left: 648px;
+    width: 326.5px;
+    height: 147.5px;
+    background: url('./image/block_2_txt.png') 0 0 no-repeat;
+    -webkit-background-size: 326.5px 147.5px;
+            background-size: 326.5px 147.5px;
+  }
+
+.img_2 {
+    position: absolute;
+    top: 395px;
+    left: 476px;
+    width: 212px;
+    height: 152px;
+    background: url('./image/img_2.png') 0 0 no-repeat;
+    -webkit-background-size: 212px 152px;
+            background-size: 212px 152px;
+  }
+
+.devider {
+    position: absolute;
+    top: 383px;
+    left: 520.5px;
+    width: 414px;
+    height: 2px;
+    background: url('./image/devider.png') 0 0 no-repeat;
+    -webkit-background-size: 414px 2px;
+            background-size: 414px 2px;
+  }
+
+.question {
+    position: absolute;
+    top: 556px;
+    left: 699px;
+    width: 77.5px;
+    height: 77.5px;
+    background: url('./image/question.png') 0 0 no-repeat;
+    -webkit-background-size: 77.5px 77.5px;
+            background-size: 77.5px 77.5px;
+  }
+
+.blue_base {
+    position: absolute;
+    top: 300.5px;
+    left: 0;
+    width: 137px;
+    height: 170.5px;
+    background: url('./image/blue_base.png') 0 0 no-repeat;
+    -webkit-background-size: 137px 170.5px;
+            background-size: 137px 170.5px;
+  }
+
+
+
+  .nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

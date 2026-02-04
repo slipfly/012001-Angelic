@@ -1,0 +1,115 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup {
+    position: absolute;
+    top: 98px;
+    left: 56.5px;
+    display: none;
+    width: 922.5px;
+    height: 560.5px;
+
+    /* animation: fadeIn 0.5s both; */
+    background: url('./image/popup.png') 0 0 no-repeat;
+    -webkit-background-size: 922.5px 560.5px;
+            background-size: 922.5px 560.5px;
+  }
+
+.popup__close-btn {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 70px;
+      height: 70px;
+    }
+
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 58.5px;
+    width: 861.5px;
+    height: 63px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 861.5px 63px;
+            background-size: 861.5px 63px;
+  }
+
+.logo {
+    position: absolute;
+    top: 199.5px;
+    left: 72.5px;
+    width: 229px;
+    height: 50.5px;
+
+    /* animation: zoomIn 0.5s 0.4s both; */
+    background: url('./image/logo.png') 0 0 no-repeat;
+    -webkit-background-size: 229px 50.5px;
+            background-size: 229px 50.5px;
+  }
+
+.txt_1 {
+    position: absolute;
+    top: 315.5px;
+    left: 58.5px;
+    width: 141px;
+    height: 70px;
+
+    /* animation: fadeInLeft 0.5s 1s both; */
+    background: url('./image/txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 141px 70px;
+            background-size: 141px 70px;
+  }
+
+.txt_2 {
+    position: absolute;
+    top: 315.5px;
+    left: 291.5px;
+    width: 172.5px;
+    height: 76px;
+
+    /* animation: fadeInLeft 0.5s 1.2s both; */
+    background: url('./image/txt_2.png') 0 0 no-repeat;
+    -webkit-background-size: 172.5px 76px;
+            background-size: 172.5px 76px;
+  }
+
+.txt_3 {
+    position: absolute;
+    top: 465.5px;
+    left: 58px;
+    width: 393px;
+    height: 98.5px;
+
+    /* animation: fadeInLeft 0.5s 1.4s both; */
+    background: url('./image/txt_3.png') 0 0 no-repeat;
+    -webkit-background-size: 393px 98.5px;
+            background-size: 393px 98.5px;
+  }
+
+.button {
+    position: absolute;
+    top: 605.5px;
+    left: 738px;
+    width: 181px;
+    height: 52px;
+    background: url('./image/button.png') 0 0 no-repeat;
+    -webkit-background-size: 181px 52px;
+            background-size: 181px 52px;
+  }
+
+.map {
+    position: absolute;
+    top: 234px;
+    left: 459.5px;
+    width: 526px;
+    height: 260px;
+
+    /* animation: fadeIn 0.8s 0.8s both; */
+    background: url('./image/map.png') 0 0 no-repeat;
+    -webkit-background-size: 526px 260px;
+            background-size: 526px 260px;
+  }

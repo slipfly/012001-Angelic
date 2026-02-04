@@ -1,0 +1,80 @@
+.slide {
+  background:
+    linear-gradient(
+      190deg,
+      rgba(248, 236, 224, 0.7) 7.32%,
+      rgba(241, 210, 186, 0.94) 116.97%
+    ),
+    #f1f1f1;
+}
+
+.text_1 {
+  position: absolute;
+  top: 34.5px;
+  left: 39px;
+  width: 867.75px;
+  height: 128.25px;
+  background: url("./image/text_1.png") 0 0 no-repeat;
+  -webkit-background-size: 867.75px 128.25px;
+  background-size: 867.75px 128.25px;
+}
+
+.element_1 {
+  position: absolute;
+  top: 183.75px;
+  left: 39px;
+  width: 930px;
+  height: 107.25px;
+  background: url("./image/element_1.png") 0 0 no-repeat;
+  -webkit-background-size: 930px 107.25px;
+  background-size: 930px 107.25px;
+}
+
+.text_2 {
+  position: absolute;
+  top: 312px;
+  left: 39px;
+  width: 447px;
+  height: 23.25px;
+  background: url("./image/text_2.png") 0 0 no-repeat;
+  -webkit-background-size: 447px 23.25px;
+  background-size: 447px 23.25px;
+}
+
+.element_2 {
+  position: absolute;
+  top: 350.25px;
+  left: 39px;
+  width: 270.75px;
+  height: 286.5px;
+  background: url("./image/element_2.png") 0 0 no-repeat;
+  -webkit-background-size: 270.75px 286.5px;
+  background-size: 270.75px 286.5px;
+}
+
+.element_3 {
+  position: absolute;
+  top: 350.25px;
+  left: 345.75px;
+  width: 270.75px;
+  height: 327px;
+  background: url("./image/element_3.png") 0 0 no-repeat;
+  -webkit-background-size: 270.75px 327px;
+  background-size: 270.75px 327px;
+}
+
+.element_4 {
+  position: absolute;
+  top: 350.25px;
+  left: 658.5px;
+  width: 310.5px;
+  height: 321.75px;
+  background: url("./image/element_4.png") 0 0 no-repeat;
+  -webkit-background-size: 310.5px 321.75px;
+  background-size: 310.5px 321.75px;
+}
+
+
+.logo-bayer {
+    filter: brightness(0) invert(16%) sepia(63%) saturate(444%) hue-rotate(338deg) brightness(96%) contrast(91%);
+}

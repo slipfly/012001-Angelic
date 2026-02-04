@@ -1,0 +1,25 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.inner-view__open-btn {
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    right: 296px;
+    bottom: 337px;
+}
+
+#view-0 {
+    width: 100%;
+    height: 100%;
+    background-image: url(./image/view-0.png);
+}
+
+.inner-view__close-btn {
+    position: absolute;
+    top: 24px;
+    right: 30px;
+    width: 42px;
+    height: 42px;
+}

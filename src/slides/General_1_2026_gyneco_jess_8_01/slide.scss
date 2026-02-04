@@ -1,0 +1,23 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.prevslide,
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.btn {
+    width: 266px;
+    height: 36px;
+}
+
+.btn-box {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 126px;
+    left: 189px;
+    bottom: 113px;
+}

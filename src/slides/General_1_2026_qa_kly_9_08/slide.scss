@@ -1,0 +1,68 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 57.5px;
+    width: 772.5px;
+    height: 100px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 772.5px 100px;
+            background-size: 772.5px 100px;
+  }
+
+.block_1 {
+    position: absolute;
+    top: 194px;
+    left: 35.5px;
+    width: 962.5px;
+    height: 105.5px;
+
+    /* animation: fadeInRight 0.8s 0.4s both; */
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 962.5px 105.5px;
+            background-size: 962.5px 105.5px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 331px;
+    left: 60px;
+    width: 157.5px;
+    height: 17.5px;
+
+    /* animation: fadeInRight 0.8s 0.6s both; */
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 157.5px 17.5px;
+            background-size: 157.5px 17.5px;
+  }
+
+.block_2 {
+    position: absolute;
+    top: 367.5px;
+    left: 13px;
+    width: 513.5px;
+    height: 340px;
+
+    /* animation: fadeInRight 0.8s 0.8s both; */
+    background: url('./image/back_2.png') 0 0 no-repeat;
+    -webkit-background-size: 513.5px 340px;
+            background-size: 513.5px 340px;
+  }
+
+.block_3 {
+    position: absolute;
+    top: 368.5px;
+    left: 496px;
+    width: 525.5px;
+    height: 339px;
+
+    /* animation: fadeInRight 0.8s 1s both; */
+    background: url('./image/block_3.png') 0 0 no-repeat;
+    -webkit-background-size: 525.5px 339px;
+            background-size: 525.5px 339px;
+  }

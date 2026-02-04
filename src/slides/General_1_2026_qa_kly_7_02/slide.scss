@@ -1,0 +1,51 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.subtitle {
+    position: absolute;
+    top: 382.5px;
+    left: 57.5px;
+    width: 302.5px;
+    height: 65.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 302.5px 65.5px;
+            background-size: 302.5px 65.5px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 170px;
+    left: 57px;
+    width: 315px;
+    height: 189.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 315px 189.5px;
+            background-size: 315px 189.5px;
+  }
+
+
+.btn_1 {
+    position: absolute;
+    top: 501.5px;
+    left: 47px;
+    width: 262.5px;
+    height: 79.5px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 262.5px 79.5px;
+            background-size: 262.5px 79.5px;
+  }
+
+
+.book {
+    position: absolute;
+    top: 123px;
+    left: 536.5px;
+    width: 459.5px;
+    height: 598.5px;
+    background: url('./image/book.png') 0 0 no-repeat;
+    -webkit-background-size: 459.5px 598.5px;
+            background-size: 459.5px 598.5px;
+  }

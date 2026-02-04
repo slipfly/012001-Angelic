@@ -1,0 +1,30 @@
+extends ../_partials/main-layout
+
+block title
+    title General_1_2026_gyneco_ang_4_02
+
+block content
+    .swipe.swipeLeft.swipeRight
+        .text
+            | Многих женщин в постменопаузе волнует тема утраты внешней привлекательности 
+            br
+            br
+            | Пациентки не обсуждают эти проблемы с гинекологом, так как не связывают их с менопаузой
+        .inner-view__open-btn.btn-1(data-view-id='inner-view-0') Какие жалобы пациентки обсуждают с гинекологом?
+        .inner-view__open-btn.btn-2(data-view-id='inner-view-1') Что их волнует на самом деле?
+        .pointer
+
+        .inner-view#inner-view-0
+            .inner-view__close-btn
+
+        .inner-view#inner-view-1 
+            .view#view-0 
+                .open-view(data-open='view-1')
+                .open-view(data-open='view-2')
+            .view#view-1 
+                .open-view(data-open='view-2')
+                .open-view(data-open='view-0')
+            .view#view-2 
+                .open-view(data-open='view-0')
+                .open-view(data-open='view-1')
+            .inner-view__close-btn

@@ -1,0 +1,196 @@
+.slide {
+  background: url('./image/background.png') 0 0 / contain no-repeat;
+}
+
+
+  .element_1 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 1024.5px;
+    height: 768px;
+    background: url('./image/element_1.png') 0 0 no-repeat;
+    -webkit-background-size: 1024.5px 768px;
+            background-size: 1024.5px 768px;
+  }
+
+
+  .element_2 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 1024.5px;
+    height: 768px;
+    background: url('./image/element_2.png') 0 0 no-repeat;
+    -webkit-background-size: 1024.5px 768px;
+            background-size: 1024.5px 768px;
+  }
+
+
+  .element_3 {
+    position: absolute;
+    top: 519.75px;
+    left: 44.25px;
+    width: 294px;
+    height: 141.75px;
+    background: url('./image/element_3.png') 0 0 no-repeat;
+    -webkit-background-size: 294px 141.75px;
+            background-size: 294px 141.75px;
+    -webkit-border-radius: 20px;
+            border-radius: 20px;
+  }
+
+
+  .text_1 {
+    position: absolute;
+    top: 552.02px;
+    left: 68.7px;
+    width: 197.3px;
+    height: 82.41px;
+    background: url('./image/text_1.png') 0 0 no-repeat;
+    -webkit-background-size: 197.3px 82.41px;
+            background-size: 197.3px 82.41px;
+  }
+
+
+  .text_2 {
+    position: absolute;
+    top: 682.49px;
+    left: 68.25px;
+    width: 243.75px;
+    height: 213px;
+    background: url('./image/text_2.png') 0 0 no-repeat;
+    -webkit-background-size: 243.75px 213px;
+            background-size: 243.75px 213px;
+  }
+
+
+  .element_4 {
+    position: absolute;
+    top: 548.81px;
+    left: 285.56px;
+    width: 24.07px;
+    height: 55.23px;
+    background: url('./image/element_4.png') 0 0 no-repeat;
+    -webkit-background-size: 24.07px 55.23px;
+            background-size: 24.07px 55.23px;
+  }
+
+
+  .element_5 {
+    position: absolute;
+    top: 613.9px;
+    left: 289.42px;
+    width: 16.78px;
+    height: 16.78px;
+    background: url('./image/element_5.png') 0 0 no-repeat;
+    -webkit-background-size: 16.78px 16.78px;
+            background-size: 16.78px 16.78px;
+  }
+
+
+  .text_3 {
+    position: absolute;
+    top: 51.15px;
+    left: 45.18px;
+    width: 862.86px;
+    height: 127.67px;
+    background: url('./image/text_3.png') 0 0 no-repeat;
+    -webkit-background-size: 862.86px 127.67px;
+            background-size: 862.86px 127.67px;
+  }
+
+
+  .element_6 {
+    position: absolute;
+    top: -417px;
+    left: -1020px;
+    width: 232.4px;
+    height: 239.06px;
+    background: url('./image/element_6.png') 0 0 no-repeat;
+    -webkit-background-size: 232.4px 239.06px;
+            background-size: 232.4px 239.06px;
+  }
+
+
+  .element_7 {
+    position: absolute;
+    top: -467px;
+    left: -507px;
+    width: 240.24px;
+    height: 283.6px;
+    background: url('./image/element_7.png') 0 0 no-repeat;
+    -webkit-background-size: 240.24px 283.6px;
+            background-size: 240.24px 283.6px;
+  }
+
+
+  .element_8 {
+    position: absolute;
+    top: 342.75px;
+    left: 291.75px;
+    width: 34px;
+    height: 34px;
+    background: url('./image/element_8.png') 0 0 no-repeat;
+    -webkit-background-size: 34px 34px;
+            background-size: 34px 34px;
+    -webkit-box-shadow: 0px 0px 30.91px 0px rgba(255, 100, 33, 0.25);
+            box-shadow: 0px 0px 30.91px 0px rgba(255, 100, 33, 0.25);
+    -webkit-border-radius: 34.86px;
+            border-radius: 34.86px;
+  }
+
+
+  .element_9 {
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    width: 16px;
+    height: 16px;
+    background: url('./image/element_9.png') 0 0 no-repeat;
+    -webkit-background-size: 16px 16px;
+            background-size: 16px 16px;
+    -webkit-border-radius: 1.22px;
+            border-radius: 1.22px;
+  }
+
+.popup_wrapper {
+  display: none;
+}
+
+.slide_jessplusacnedetailed_9.pop_1 .popup_wrapper_1 {
+  display: block;
+}
+
+.popup_overlay {
+  position: absolute;
+  width: 1024.5px;
+  height: 768px;
+  background: url('./image/background-overlay.png') 0 0 no-repeat;
+  -webkit-background-size: 1024.5px 768px;
+          background-size: 1024.5px 768px;
+}
+
+#pop-0 {
+  position: absolute;
+  top: 100.5px;
+  left: 80.25px;
+  width: 863.25px;
+  height: 519px;
+  background: url('./image/modal_content_1.png') 0 0 no-repeat;
+  -webkit-background-size: 863.25px 519px;
+          background-size: 863.25px 519px;
+}
+
+.popup__close-btn {
+  position: absolute;
+  top: 7px;
+    left: 810px;
+  width: 45px;
+  height: 45px;
+  background: url('./image/modal_close_button.png') 0 0 no-repeat;
+  -webkit-background-size: 45px 45px;
+          background-size: 45px 45px;
+  cursor: pointer;
+}
+

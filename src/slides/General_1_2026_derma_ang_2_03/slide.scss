@@ -1,0 +1,44 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.btn-box {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    left: 45px;
+    bottom: 112px;
+    gap: 10px;
+}
+
+.inner-view__open-btn {
+    position: relative;
+    width: 348px;
+    height: 131px;
+}
+
+.inner-view {
+    width: 100%;
+    height: 100%;    
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    &#view-0 {
+        background-image: url(./image/view-0.png);
+    }
+
+    &#view-1 {
+        background-image: url(./image/view-1.png);
+    }
+
+    &#view-2 {
+        background-image: url(./image/view-2.png);
+    }
+}
+
+.inner-view__close-btn {
+    width: 42px;
+    height: 42px;
+    top: 24px;
+    right: 30px;
+}

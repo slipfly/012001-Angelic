@@ -1,0 +1,101 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup__close-btn {
+    position: absolute;
+    top: 0px;
+    right: -10px;
+    width: 106.5px;
+    height: 106px;
+    background: url('./image/btn_close_popup.png') 0 0 no-repeat;
+    -webkit-background-size: 106.5px 106px;
+            background-size: 106.5px 106px;
+  }
+
+.popup {
+    position: absolute;
+    top: 78px;
+    left: 117px;
+    width: 789.5px;
+    height: 690px;
+    background: url('./image/popup.png') 0 0 no-repeat;
+    -webkit-background-size: 789.5px 690px;
+            background-size: 789.5px 690px;
+  }
+
+.block_right {
+    position: absolute;
+    top: 262px;
+    left: 560px;
+    width: 464.5px;
+    height: 456.5px;
+    background: url('./image/block_right.png') 0 0 no-repeat;
+    -webkit-background-size: 464.5px 456.5px;
+            background-size: 464.5px 456.5px;
+  }
+
+.icon_2 {
+    position: absolute;
+    top: 280px;
+    left: 553px;
+    width: 214.5px;
+    height: 214.5px;
+    background: url('./image/icon_2.png') 0 0 no-repeat;
+    -webkit-background-size: 214.5px 214.5px;
+            background-size: 214.5px 214.5px;
+  }
+
+.block_1_left {
+    position: absolute;
+    top: 263px;
+    left: 35px;
+    width: 525px;
+    height: 231.5px;
+    background: url('./image/block_1_left.png') 0 0 no-repeat;
+    -webkit-background-size: 525px 231.5px;
+            background-size: 525px 231.5px;
+  }
+
+.block_left_2 {
+    position: absolute;
+    top: 465px;
+    left: 0;
+    width: 560px;
+    height: 254px;
+    background: url('./image/block_left_2.png') 0 0 no-repeat;
+    -webkit-background-size: 560px 254px;
+            background-size: 560px 254px;
+  }
+
+.title {
+    position: absolute;
+    top: 62.5px;
+    left: 176px;
+    width: 679.5px;
+    height: 134px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 679.5px 134px;
+            background-size: 679.5px 134px;
+  }
+
+  
+  .logo-jess {
+  left: 30px;
+  top: 30px;
+}
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}

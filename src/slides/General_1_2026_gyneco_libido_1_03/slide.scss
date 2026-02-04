@@ -1,0 +1,117 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup__close-btn {
+  position: absolute;
+  top: 0px;
+  right: -10px;
+  width: 106.5px;
+  height: 106px;
+  background: url('./image/btn_close_1.png') 0 0 no-repeat;
+  -webkit-background-size: 106.5px 106px;
+          background-size: 106.5px 106px;
+}
+
+#pop-0 {
+  position: absolute;
+  top: 62.5px;
+  left: 117px;
+  width: 789.5px;
+  height: 705.5px;
+  background: url('./image/pop_1.png') 0 0 no-repeat;
+  -webkit-background-size: 789.5px 705.5px;
+          background-size: 789.5px 705.5px;
+}
+
+#pop-1 {
+  position: absolute;
+  top: 31px;
+  left: 117px;
+  width: 789.5px;
+  height: 737px;
+  background: url('./image/pop_2.png') 0 0 no-repeat;
+  -webkit-background-size: 789.5px 737px;
+          background-size: 789.5px 737px;
+}
+
+#pop-2 {
+  position: absolute;
+  top: 62.5px;
+  left: 117px;
+  width: 789.5px;
+  height: 705.5px;
+  background: url('./image/pop_3.png') 0 0 no-repeat;
+  -webkit-background-size: 789.5px 705.5px;
+          background-size: 789.5px 705.5px;
+}
+
+.title {
+  position: absolute;
+  top: 63.5px;
+  left: 114.5px;
+  width: 808.5px;
+  height: 82px;
+  background: url('./image/title.png') 0 0 no-repeat;
+  -webkit-background-size: 808.5px 82px;
+          background-size: 808.5px 82px;
+}
+
+.btn_1 {
+  position: absolute;
+  top: 549px;
+  left: 410.5px;
+  width: 77px;
+  height: 76.5px;
+  background: url('./image/btn_1.png') 0 0 no-repeat;
+  -webkit-background-size: 77px 76.5px;
+          background-size: 77px 76.5px;
+}
+
+.block_1 {
+  position: absolute;
+  top: 204px;
+  left: 67.5px;
+  width: 436px;
+  height: 492px;
+  background: url('./image/block_1.png') 0 0 no-repeat;
+  -webkit-background-size: 436px 492px;
+          background-size: 436px 492px;
+}
+
+.btn_2 {
+  position: absolute;
+  top: 445px;
+  left: 875.5px;
+  width: 77px;
+  height: 76.5px;
+  background: url('./image/btn_2.png') 0 0 no-repeat;
+  -webkit-background-size: 77px 76.5px;
+          background-size: 77px 76.5px;
+}
+
+.btn_3 {
+  position: absolute;
+  top: 549px;
+  left: 875.5px;
+  width: 77px;
+  height: 76.5px;
+  background: url('./image/btn_3.png') 0 0 no-repeat;
+  -webkit-background-size: 77px 76.5px;
+          background-size: 77px 76.5px;
+}
+
+.block_2 {
+  position: absolute;
+  top: 204px;
+  left: 523.5px;
+  width: 434.5px;
+  height: 492px;
+  background: url('./image/block_2.png') 0 0 no-repeat;
+  -webkit-background-size: 434.5px 492px;
+          background-size: 434.5px 492px;
+}
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

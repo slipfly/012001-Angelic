@@ -1,0 +1,124 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+
+
+}
+
+.disclamer {
+    position: absolute;
+    top: 721px;
+    left: 146px;
+    width: 452px;
+    height: 32.5px;
+    background: url('./image/disclamer.png') 0 0 no-repeat;
+    -webkit-background-size: 452px 32.5px;
+            background-size: 452px 32.5px;
+  }
+
+.popup__close-btn {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 28px;
+    height: 28px;
+    background: url('./image/btn_close.png') 0 0 no-repeat;
+    -webkit-background-size: 28px 28px;
+            background-size: 28px 28px;
+  }
+
+#pop-0 {
+    position: absolute;
+    top: 298px;
+    left: 58.5px;
+    width: 896.5px;
+    height: 194.5px;
+    background: url('./image/pop.png') 0 0 no-repeat;
+    -webkit-background-size: 896.5px 194.5px;
+            background-size: 896.5px 194.5px;
+  }
+
+.btn_pop_1 {
+    position: absolute;
+    top: 653.5px;
+    left: 302px;
+    width: 402px;
+    height: 60.5px;
+    background: url('./image/btn_pop_1.png') 0 0 no-repeat;
+    -webkit-background-size: 402px 60.5px;
+            background-size: 402px 60.5px;
+  }
+
+.block_1 {
+    position: absolute;
+    top: 571.5px;
+    left: 39.5px;
+    width: 934.5px;
+    height: 74px;
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 934.5px 74px;
+            background-size: 934.5px 74px;
+  }
+
+.graph_2 {
+    position: absolute;
+    top: 175.5px;
+    left: 517.5px;
+    width: 467.5px;
+    height: 347px;
+    background: url('./image/graph_2.png') 0 0 no-repeat;
+    -webkit-background-size: 467.5px 347px;
+            background-size: 467.5px 347px;
+  }
+
+.graph_1 {
+    position: absolute;
+    top: 174.5px;
+    left: 29px;
+    width: 476px;
+    height: 348px;
+    background: url('./image/graph_1.png') 0 0 no-repeat;
+    -webkit-background-size: 476px 348px;
+            background-size: 476px 348px;
+  }
+
+.legend {
+    position: absolute;
+    top: 536.5px;
+    left: 374px;
+    width: 272px;
+    height: 20px;
+    background: url('./image/legend.png') 0 0 no-repeat;
+    -webkit-background-size: 272px 20px;
+            background-size: 272px 20px;
+  }
+
+.title {
+    position: absolute;
+    top: 36px;
+    left: 41px;
+    width: 657px;
+    height: 80px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 657px 80px;
+            background-size: 657px 80px;
+  }
+
+.top {
+    position: absolute;
+    top: 0.0;
+    left: 0.0;
+    width: 1024px;
+    height: 149px;
+    background: url('./image/top.png') 0 0 no-repeat;
+    -webkit-background-size: 1024px 149px;
+            background-size: 1024px 149px;
+  }
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+.logo-klyra {
+    top: 55px;
+    right: 85px;
+  }

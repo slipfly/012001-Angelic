@@ -1,0 +1,36 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+    position: absolute;
+    top: 75px;
+    left: 58px;
+    width: 681px;
+    height: 105.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 681px 105.5px;
+            background-size: 681px 105.5px;
+  }
+
+.plashka_1 {
+    position: absolute;
+    top: 212px;
+    left: 44.5px;
+    width: 529px;
+    height: 484.5px;
+    background: url('./image/plashka_1.png') 0 0 no-repeat;
+    -webkit-background-size: 529px 484.5px;
+            background-size: 529px 484.5px;
+  }
+
+.plashka_2 {
+    position: absolute;
+    top: 213px;
+    left: 569px;
+    width: 423px;
+    height: 388px;
+    background: url('./image/plashka_2.png') 0 0 no-repeat;
+    -webkit-background-size: 423px 388px;
+            background-size: 423px 388px;
+  }

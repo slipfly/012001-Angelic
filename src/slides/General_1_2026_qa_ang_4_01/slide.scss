@@ -1,0 +1,109 @@
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.subtitle {
+    position: absolute;
+    top: 125.5px;
+    left: 0;
+    width: 852.5px;
+    height: 47px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 852.5px 47px;
+            background-size: 852.5px 47px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 81.5px;
+    left: 49px;
+    width: 773px;
+    height: 39px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 773px 39px;
+            background-size: 773px 39px;
+  }
+
+
+.btn_2 {
+    position: absolute;
+    top: 522px;
+    left: 798px;
+    width: 147px;
+    height: 55px;
+    background: url('./image/btn_2.png') 0 0 no-repeat;
+    -webkit-background-size: 147px 55px;
+            background-size: 147px 55px;
+  }
+
+
+.del5000 {
+    -webkit-animation-delay: 5000ms;
+            animation-delay: 5000ms;
+  }
+
+
+.btn_1 {
+    position: absolute;
+    top: 522px;
+    left: 315.5px;
+    width: 141px;
+    height: 47px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 141px 47px;
+            background-size: 141px 47px;
+  }
+
+
+.del3800 {
+    -webkit-animation-delay: 3800ms;
+            animation-delay: 3800ms;
+  }
+
+
+.block_3 {
+    position: absolute;
+    top: 335.5px;
+    left: 512px;
+    width: 483px;
+    height: 296.5px;
+    background: url('./image/block_3.png') 0 0 no-repeat;
+    -webkit-background-size: 483px 296.5px;
+            background-size: 483px 296.5px;
+  }
+
+
+.block_2 {
+    position: absolute;
+    top: 335.5px;
+    left: 23px;
+    width: 494px;
+    height: 296.5px;
+    background: url('./image/block_2.png') 0 0 no-repeat;
+    -webkit-background-size: 494px 296.5px;
+            background-size: 494px 296.5px;
+  }
+
+
+.block_1 {
+    position: absolute;
+    top: 185.5px;
+    left: 23.5px;
+    width: 973.5px;
+    height: 147px;
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 973.5px 147px;
+            background-size: 973.5px 147px;
+  }

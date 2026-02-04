@@ -1,0 +1,19 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.close-btn {
+    position: absolute;
+    z-index: 20;
+    width: 36px;
+    height: 36px;
+    right: 29px;
+    top: 200px;
+    background-image: url(./image/close.png);
+    background-size: contain;
+}

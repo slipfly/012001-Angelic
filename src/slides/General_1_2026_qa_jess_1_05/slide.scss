@@ -1,0 +1,108 @@
+.slide {
+  background:
+    linear-gradient(
+      190deg,
+      rgba(248, 236, 224, 0.7) 7.32%,
+      rgba(241, 210, 186, 0.94) 116.97%
+    ),
+    #f1f1f1;
+}
+
+.text_1 {
+  position: absolute;
+  top: 45.75px;
+  left: 37.95px;
+  width: 786.04px;
+  height: 90.11px;
+  background: url("./image/text_1.png") 0 0 no-repeat;
+  -webkit-background-size: 786.04px 90.11px;
+  background-size: 786.04px 90.11px;
+}
+
+.text_4 {
+  position: absolute;
+  top: 549px;
+  left: 306px;
+  width: 168px;
+  height: 57px;
+  background: url("./image/text_4.png") 0 0 no-repeat;
+  -webkit-background-size: 168px 57px;
+  background-size: 168px 57px;
+}
+
+.text_5 {
+  position: absolute;
+  top: 549px;
+  left: 537.75px;
+  width: 195px;
+  height: 57px;
+  background: url("./image/text_5.png") 0 0 no-repeat;
+  -webkit-background-size: 195px 57px;
+  background-size: 195px 57px;
+}
+
+.element_1 {
+  position: absolute;
+  top: 527.25px;
+  left: 39.75px;
+  width: 959.25px;
+  height: 0.75px;
+  background: url("./image/element_1.png") 0 0 no-repeat;
+  -webkit-background-size: 959.25px 0.75px;
+  background-size: 959.25px 0.75px;
+}
+
+.column_1 {
+  position: absolute;
+  top: 174px;
+  left: 39px;
+  width: 223.5px;
+  height: 327.75px;
+  background: url("./image/column_1.png") 0 0 no-repeat;
+  -webkit-background-size: 223.5px 327.75px;
+  background-size: 223.5px 327.75px;
+}
+
+.column_2 {
+  position: absolute;
+  top: 174px;
+  left: 271.5px;
+  width: 237.75px;
+  height: 220.5px;
+  background: url("./image/column_2.png") 0 0 no-repeat;
+  -webkit-background-size: 223.5px 220.5px;
+  background-size: 223.5px 220.5px;
+}
+
+.column_3 {
+  position: absolute;
+  top: 174px;
+  left: 516.75px;
+  width: 237.75px;
+  height: 327.75px;
+  background: url("./image/column_3.png") 0 0 no-repeat;
+  -webkit-background-size: 237.75px 327.75px;
+  background-size: 237.75px 327.75px;
+}
+
+.column_4 {
+  position: absolute;
+  top: 174px;
+  left: 762px;
+  width: 237.75px;
+  height: 155.25px;
+  background: url("./image/column_4.png") 0 0 no-repeat;
+  -webkit-background-size: 237.75px 155.25px;
+  background-size: 237.75px 155.25px;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}

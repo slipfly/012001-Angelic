@@ -1,0 +1,32 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.popup__open-btn {
+    width: 198px;
+    height: 55px;
+    right: 25px;
+    bottom: 78px;
+}
+
+#pop-0 {
+    width: 825px;
+    height: 517px;    
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(./image/pop-0.png);
+    top: 125px;
+    left: 100px;
+}
+
+.popup__close-btn {
+    width: 42px;
+    height: 42px;
+    top: 24px;
+    right: 24px;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

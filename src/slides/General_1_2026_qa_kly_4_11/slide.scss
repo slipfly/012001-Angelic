@@ -1,0 +1,150 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.btn {
+    position: absolute;
+    top: 334.5px;
+    left: 419px;
+    width: 59.5px;
+    height: 59.5px;
+    background: url('./image/btn.png') 0 0 no-repeat;
+    -webkit-background-size: 59.5px 59.5px;
+            background-size: 59.5px 59.5px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 155.5px;
+    left: 129px;
+    width: 103.5px;
+    height: 20.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 103.5px 20.5px;
+            background-size: 103.5px 20.5px;
+  }
+
+.icon_3 {
+    position: absolute;
+    top: 562.5px;
+    left: 48px;
+    width: 76px;
+    height: 76.5px;
+    background: url('./image/icon_3.png') 0 0 no-repeat;
+    -webkit-background-size: 76px 76.5px;
+            background-size: 76px 76.5px;
+  }
+
+.icon_2 {
+    position: absolute;
+    top: 452px;
+    left: 48px;
+    width: 76px;
+    height: 76.5px;
+    background: url('./image/icon_2.png') 0 0 no-repeat;
+    -webkit-background-size: 76px 76.5px;
+            background-size: 76px 76.5px;
+  }
+
+.icon_1 {
+    position: absolute;
+    top: 322.5px;
+    left: 44px;
+    width: 76px;
+    height: 76.5px;
+    background: url('./image/icon_1.png') 0 0 no-repeat;
+    -webkit-background-size: 76px 76.5px;
+            background-size: 76px 76.5px;
+  }
+
+.icon {
+    position: absolute;
+    top: 179.5px;
+    left: 44px;
+    width: 76px;
+    height: 76.5px;
+    background: url('./image/icon.png') 0 0 no-repeat;
+    -webkit-background-size: 76px 76.5px;
+            background-size: 76px 76.5px;
+  }
+
+.txt_3 {
+    position: absolute;
+    top: 575px;
+    left: 128px;
+    width: 313.5px;
+    height: 56.5px;
+    background: url('./image/txt_3.png') 0 0 no-repeat;
+    -webkit-background-size: 313.5px 56.5px;
+            background-size: 313.5px 56.5px;
+  }
+
+.txt_2 {
+    position: absolute;
+    top: 462px;
+    left: 133px;
+    width: 310px;
+    height: 56.5px;
+    background: url('./image/txt_2.png') 0 0 no-repeat;
+    -webkit-background-size: 310px 56.5px;
+            background-size: 310px 56.5px;
+  }
+
+.txt_1 {
+    position: absolute;
+    top: 333px;
+    left: 133px;
+    width: 278px;
+    height: 77px;
+    background: url('./image/txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 278px 77px;
+            background-size: 278px 77px;
+  }
+
+.txt {
+    position: absolute;
+    top: 192px;
+    left: 129.5px;
+    width: 316.5px;
+    height: 97.5px;
+    background: url('./image/txt.png') 0 0 no-repeat;
+    -webkit-background-size: 316.5px 97.5px;
+            background-size: 316.5px 97.5px;
+  }
+
+.base {
+    position: absolute;
+    top: 120px;
+    left: 65.5px;
+    width: 435.5px;
+    height: 558px;
+    background: url('./image/base.png') 0 0 no-repeat;
+    -webkit-background-size: 435.5px 558px;
+            background-size: 435.5px 558px;
+  }
+
+.img {
+    position: absolute;
+    top: 625.5px;
+    left: 0;
+    width: 1024px;
+    height: 142.5px;
+    background: url('./image/img.png') 0 0 no-repeat;
+    -webkit-background-size: 1024px 142.5px;
+            background-size: 1024px 142.5px;
+  }
+
+.plashka_2 {
+    position: absolute;
+    top: 71.5px;
+    left: 57.5px;
+    width: 929px;
+    height: 606.5px;
+    background: url('./image/plashka_2.png') 0 0 no-repeat;
+    -webkit-background-size: 929px 606.5px;
+            background-size: 929px 606.5px;
+  }
+  .nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

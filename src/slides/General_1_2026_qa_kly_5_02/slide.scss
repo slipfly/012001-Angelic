@@ -1,0 +1,29 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 57.5px;
+    width: 821.5px;
+    height: 64px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 821.5px 64px;
+            background-size: 821.5px 64px;
+  }
+
+.txt {
+    position: absolute;
+    top: 260px;
+    left: 99.5px;
+    width: 329px;
+    height: 214.5px;
+
+    /* animation: fadeInRight 0.8s 0.4s both; */
+    background: url('./image/txt.png') 0 0 no-repeat;
+    -webkit-background-size: 329px 214.5px;
+            background-size: 329px 214.5px;
+  }

@@ -1,0 +1,106 @@
+.slide {
+  background: url("./image/element_1.png") 0 0 no-repeat;
+  background-size: cover;
+}
+
+ .brand_logo {
+  width: 84.75px !important;
+  height: 84.75px !important;
+  top: 45px !important;
+  left: 890.25px !important;
+  background-size: 84.75px 84.75px !important;
+}
+
+ .text_1 {
+  position: absolute;
+  top: 50.63px;
+  left: 40.01px;
+  width: 446.84px;
+  height: 182.81px;
+  background: url("./image/text_1.png") 0 0 no-repeat;
+  -webkit-background-size: 446.84px 182.81px;
+  background-size: 446.84px 182.81px;
+}
+
+ .text_4 {
+  position: absolute;
+  top: 572.05px;
+  left: 49.55px;
+  width: 206.69px;
+  height: 10.13px;
+  background: url("./image/text_4.png") 0 0 no-repeat;
+  -webkit-background-size: 206.69px 10.13px;
+  background-size: 206.69px 10.13px;
+}
+
+ .element_42 {
+  position: absolute;
+  top: 45px;
+  left: 890.25px;
+  width: 84.75px;
+  height: 84.75px;
+  background: url("./image/element_42.png") 0 0 no-repeat;
+  -webkit-background-size: 84.75px 84.75px;
+  background-size: 84.75px 84.75px;
+}
+
+ .select_1 {
+  position: absolute;
+  top: 603px;
+  left: 39px;
+  width: 274.5px;
+  height: 138.75px;
+  background: url("./image/select_1.png") 0 0 no-repeat;
+  -webkit-background-size: 274.5px 138.75px;
+  background-size: 274.5px 138.75px;
+}
+
+ .select_2 {
+  position: absolute;
+  top: 603px;
+  left: 325.5px;
+  width: 307.5px;
+  height: 144px;
+  background: url("./image/select_2.png") 0 0 no-repeat;
+  -webkit-background-size: 307.5px 144px;
+  background-size: 307.5px 144px;
+}
+
+ .select_3 {
+  position: absolute;
+  top: 603px;
+  left: 645px;
+  width: 340.5px;
+  height: 144px;
+  background: url("./image/select_3.png") 0 0 no-repeat;
+  -webkit-background-size: 340.5px 144px;
+  background-size: 340.5px 144px;
+}
+
+.jess-panel {
+    display: none;
+}
+
+.logo-angelic {
+    display: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.logo-jess {
+    display: none;
+}
+
+.cursor {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 25px;
+    height: 25px;
+    background: url('./image/cursor_4.png') 0 0 no-repeat;
+            background-size: contain;
+    filter: brightness(100);
+  }

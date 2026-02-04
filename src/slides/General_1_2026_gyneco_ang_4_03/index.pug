@@ -1,0 +1,58 @@
+extends ../_partials/main-layout
+
+block title
+    title General_1_2026_gyneco_ang_4_03
+
+block content
+    .swipe.swipeLeft.swipeRight
+        .plate.plate-1 
+        .plate.plate-2
+        .content.content-1
+            p.content-title 
+                | Фемостон
+                span.sup ®
+            p.content-text
+                b Дидрогестерон
+                span Защита 
+                    br
+                    |эндометрия
+                span Метаболическая
+                    br
+                    | нейтральность
+        .content.content-2
+            .content-box
+                p.content-text
+                    b 17b–эстрадиол
+                    span Восполнение дефицита эстрогенов
+                .inner-view__open-btn(data-view-id='view-0')
+        .content.content-3
+            p.content-title Анжелик
+                span.sup ®
+            p.content-text
+                b Дроспиренон
+                span Защита эндометрия
+                span Метаболическая нейтральность
+            .benefits 
+                b Дополнительные 
+                    br
+                    | преимущества 
+                    br
+                    | дроспиренона:
+                span антиминералокортикоидное, антиандрогенное действие
+
+        .popup-btns 
+            .popup__open-btn(data-popup-id='pop-2') Свойства гестагенов
+            .popup__open-btn(data-popup-id='pop-1') Эволюция гестагенов
+            .popup__open-btn(data-popup-id='pop-0') Метаболическая 
+                br
+                | нейтральность гестагена
+        .blackout
+        .popup#pop-0 
+            .popup__close-btn
+        .popup#pop-1
+            .popup__close-btn
+        .popup#pop-2 
+            .popup__close-btn
+
+        .inner-view#view-0 
+            .inner-view__close-btn

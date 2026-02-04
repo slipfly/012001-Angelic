@@ -1,0 +1,91 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup__close-btn {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 20.5px;
+    height: 20.5px;
+    background: url('./image/btn_close.png') 0 0 no-repeat;
+    -webkit-background-size: 20.5px 20.5px;
+            background-size: 20.5px 20.5px;
+  }
+
+.descr_pop {
+    position: absolute;
+    top: 75px;
+    left: 65px;
+    width: 697px;
+    height: 272px;
+    background: url('./image/descr_pop.png') 0 0 no-repeat;
+    -webkit-background-size: 697px 272px;
+            background-size: 697px 272px;
+  }
+
+#pop-0 {
+    position: absolute;
+    top: 161.5px;
+    left: 97px;
+    width: 848.5px;
+    height: 425px;
+    background: url('./image/roundedrectangle3.png') 0 0 no-repeat;
+    -webkit-background-size: 848.5px 425px;
+            background-size: 848.5px 425px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 163.5px;
+    left: 56.5px;
+    width: 679px;
+    height: 50.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 679px 50.5px;
+            background-size: 679px 50.5px;
+  }
+
+.graph {
+    position: absolute;
+    top: 251px;
+    left: 56px;
+    width: 426px;
+    height: 325px;
+    background: url('./image/graph.png') 0 0 no-repeat;
+    -webkit-background-size: 426px 325px;
+            background-size: 426px 325px;
+  }
+
+.btn_1 {
+    position: absolute;
+    top: 609.5px;
+    left: 46px;
+    width: 310px;
+    height: 79.5px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 310px 79.5px;
+            background-size: 310px 79.5px;
+  }
+
+.title {
+    position: absolute;
+    top: 74.5px;
+    left: 58.5px;
+    width: 731px;
+    height: 67.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 731px 67.5px;
+            background-size: 731px 67.5px;
+  }
+
+.msg {
+    position: absolute;
+    top: 219.5px;
+    left: 564px;
+    width: 410px;
+    height: 438px;
+    background: url('./image/msg.png') 0 0 no-repeat;
+    -webkit-background-size: 410px 438px;
+            background-size: 410px 438px;
+  }

@@ -1,0 +1,62 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.subtitle {
+    position: absolute;
+    top: 141.5px;
+    left: 0;
+    width: 950px;
+    height: 67.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 950px 67.5px;
+            background-size: 950px 67.5px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 56px;
+    left: 49px;
+    width: 757.5px;
+    height: 80px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 757.5px 80px;
+            background-size: 757.5px 80px;
+  }
+
+
+.block_2 {
+    position: absolute;
+    top: 573px;
+    left: 23.5px;
+    width: 973.5px;
+    height: 147px;
+    background: url('./image/block_2.png') 0 0 no-repeat;
+    -webkit-background-size: 973.5px 147px;
+            background-size: 973.5px 147px;
+  }
+
+
+.del3800 {
+    -webkit-animation-delay: 3800ms;
+            animation-delay: 3800ms;
+  }
+
+
+.block_1 {
+    position: absolute;
+    top: 195.5px;
+    left: 23px;
+    width: 974px;
+    height: 415px;
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 974px 415px;
+            background-size: 974px 415px;
+  }
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

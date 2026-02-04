@@ -1,0 +1,73 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+    position: absolute;
+    top: 38.5px;
+    left: 39.5px;
+    width: 682.5px;
+    height: 72px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 682.5px 72px;
+            background-size: 682.5px 72px;
+  }
+
+.top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1024px;
+    height: 149.5px;
+    background: url('./image/top.png') 0 0 no-repeat;
+    -webkit-background-size: 1024px 149.5px;
+            background-size: 1024px 149.5px;
+  }
+
+.txt_1 {
+    position: absolute;
+    top: 293.5px;
+    left: 487.5px;
+    width: 402px;
+    height: 206.5px;
+    background: url('./image/txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 402px 206.5px;
+            background-size: 402px 206.5px;
+  }
+
+.txt_3 {
+    position: absolute;
+    top: 646px;
+    left: 71.5px;
+    width: 416px;
+    height: 14px;
+    background: url('./image/txt_3.png') 0 0 no-repeat;
+    -webkit-background-size: 416px 14px;
+            background-size: 416px 14px;
+  }
+
+.book {
+    position: absolute;
+    top: 135px;
+    left: 62.5px;
+    width: 416.5px;
+    height: 528.5px;
+    background: url('./image/book.png') 0 0 no-repeat;
+    -webkit-background-size: 416.5px 528.5px;
+            background-size: 416.5px 528.5px;
+  }
+
+.base {
+    position: absolute;
+    top: 192.5px;
+    left: 39px;
+    width: 954px;
+    height: 482.5px;
+    background: url('./image/base.png') 0 0 no-repeat;
+    -webkit-background-size: 954px 482.5px;
+            background-size: 954px 482.5px;
+  }
+.logo-klyra {
+    top: 55px;
+    right: 85px;
+  }

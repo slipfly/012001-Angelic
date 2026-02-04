@@ -1,0 +1,107 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup__close-btn {
+    position: absolute;
+    top: 22.5px;
+    left: 788px;
+    width: 23.5px;
+    height: 23.5px;
+    background: url('./image/btn_close.png') 0 0 no-repeat;
+    -webkit-background-size: 23.5px 23.5px;
+            background-size: 23.5px 23.5px;
+  }
+
+.list {
+    position: absolute;
+    top: 2.5px;
+    left: 252px;
+    width: 520.5px;
+    height: 737px;
+    background: url('./image/list.png') 0 0 no-repeat;
+    -webkit-background-size: 520.5px 737px;
+            background-size: 520.5px 737px;
+  }
+
+.title {
+    position: absolute;
+    top: 63px;
+    left: 130.5px;
+    width: 780.5px;
+    height: 92.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 780.5px 92.5px;
+            background-size: 780.5px 92.5px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 169px;
+    left: 167px;
+    width: 689px;
+    height: 25.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 689px 25.5px;
+            background-size: 689px 25.5px;
+  }
+
+.btn_1 {
+    position: absolute;
+    top: 634px;
+    left: 790.5px;
+    width: 106.5px;
+    height: 106px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 106.5px 106px;
+            background-size: 106.5px 106px;
+  }
+
+.img_list {
+    position: absolute;
+    top: 245px;
+    left: 447.5px;
+    width: 542px;
+    height: 442px;
+    background: url('./image/img_list.png') 0 0 no-repeat;
+    -webkit-background-size: 542px 442px;
+            background-size: 542px 442px;
+  }
+
+.block_1 {
+    position: absolute;
+    top: 304.5px;
+    left: 39px;
+    width: 309.5px;
+    height: 402.5px;
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 309.5px 402.5px;
+            background-size: 309.5px 402.5px;
+  }
+
+.block_2 {
+    position: absolute;
+    top: 304.5px;
+    left: 355.5px;
+    width: 360.5px;
+    height: 402.5px;
+    background: url('./image/block_2.png') 0 0 no-repeat;
+    -webkit-background-size: 360.5px 402.5px;
+            background-size: 360.5px 402.5px;
+  }
+
+.nextslide {
+  opacity: .4;
+  pointer-events: none ;
+}
+
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}
+
+.logo-jess {
+  left: 30px;
+  top: 30px;
+}

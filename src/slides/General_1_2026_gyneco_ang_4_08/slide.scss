@@ -1,0 +1,136 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.inner-view__open-btn {
+    position: relative;
+}
+
+.inner-view__close-btn {    
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.btn-set {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    left: 28px;
+}
+
+.btn-set-1 {
+    top: 168px;
+    gap: 12px;
+}
+
+.btn-set-1 .inner-view__open-btn {
+    width: 217px;
+    height: 42px;
+}
+
+.btn-set-2 {
+    bottom: 114px;
+    gap: 12px;
+}
+
+.btn-set-2 .inner-view__open-btn {
+    width: 210px;
+    height: 69px;
+}
+
+.inner-view {
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    &#view-0 {
+        width: 731px;
+        height: 528px;
+        right: 28px;
+        bottom: 78px;
+        background-image: url(./image/view-0.png);
+
+        & .inner-view__close-btn {
+            width: 219px;
+            height: 44px;
+            top: 5px;
+            left: -236px;
+            background-size: 219px 44px;
+            background-image: url(./image/btn-view-0.png);
+        }
+    }
+
+    &#view-1 {
+        width: 731px;
+        height: 528px;
+        right: 28px;
+        bottom: 78px;
+        background-image: url(./image/view-1.png);
+
+        & .inner-view__close-btn {
+            width: 220px;
+            height: 44px;
+            top: 59px;
+            left: -237px;
+            background-size: 220px 44px;
+            background-image: url(./image/btn-view-1.png);
+        }
+    }
+
+    &#view-2 {
+        width: 617px;
+        height: 564px;
+        right: 8px;
+        bottom: 58px;
+        background-image: url(./image/view-2.png);
+
+        & .inner-view__close-btn {
+            width: 210px;
+            height: 69px;
+            bottom: 219px;
+            left: -370px;
+            background-image: url(./image/btn-view-2.png);
+            box-shadow: 0px 0px 3.37335px rgba(0, 0, 0, 0.15), 0px 0px 38.3063px #B3C0F5;
+            border-radius: 8px;
+        }
+    }
+
+    &#view-3 {
+        width: 606px;
+        height: 565px;
+        right: 169px;
+        bottom: 58px;
+        background-image: url(./image/view-3.png);
+
+        & .inner-view__close-btn {
+            width: 210px;
+            height: 69px;
+            bottom: 141px;
+            left: -220px;
+            background-image: url(./image/btn-view-3.png);
+            box-shadow: 0px 0px 3.37335px rgba(0, 0, 0, 0.15), 0px 0px 38.3063px #EACCFC;
+            border-radius: 8px;
+        }
+    }
+
+    &#view-4 {
+        width: 578px;
+        height: 557px;
+        right: 11px;
+        bottom: 62px;
+        background-image: url(./image/view-4.png);
+
+        & .inner-view__close-btn {
+            width: 210px;
+            height: 69px;
+            bottom: 59px;
+            left: -407px;
+            background-image: url(./image/btn-view-4.png);
+            box-shadow: 0px 0px 3.37335px rgba(0, 0, 0, 0.15), 0px 0px 38.3063px #FCDFCC;
+            border-radius: 8px;
+        }
+    }
+}
+
+.links__content p {
+    margin: 0 0 9px;
+}

@@ -1,0 +1,90 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+  }
+.global_qlaira--new .bayer_logo {
+    -webkit-filter: brightness(0) saturate(100%) invert(65%) sepia(39%) saturate(328%) hue-rotate(177deg) brightness(90%) contrast(93%);
+            filter: brightness(0) saturate(100%) invert(65%) sepia(39%) saturate(328%) hue-rotate(177deg) brightness(90%) contrast(93%);
+}
+  
+.popup__close-btn {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  width: 20.5px;
+  height: 20.5px;
+  background: url('./image/btn_close.png') 0 0 no-repeat;
+  -webkit-background-size: 20.5px 20.5px;
+          background-size: 20.5px 20.5px;
+}
+  
+#pop-0 {
+  position: absolute;
+  top: 93.5px;
+  left: 66.5px;
+  width: 873.5px;
+  height: 583px;
+  background: url('./image/pop_1.png') 0 0 no-repeat;
+  -webkit-background-size: 873.5px 583px;
+          background-size: 873.5px 583px;
+}
+  
+.title {
+  position: absolute;
+  top: 103.5px;
+  left: 57.5px;
+  width: 270.5px;
+  height: 277.5px;
+  background: url('./image/title.png') 0 0 no-repeat;
+  -webkit-background-size: 270.5px 277.5px;
+          background-size: 270.5px 277.5px;
+}
+  
+.stamp {
+  position: absolute;
+  top: 512.0px;
+  left: 796.0px;
+  width: 186px;
+  height: 185px;
+  background: url('./image/stamp.png') 0 0 no-repeat;
+  -webkit-background-size: 186px 185px;
+          background-size: 186px 185px;
+}
+  
+.discl {
+  position: absolute;
+  top: 698.5px;
+  left: 155.5px;
+  width: 199px;
+  height: 51.5px;
+  background: url('./image/discl.png') 0 0 no-repeat;
+  -webkit-background-size: 199px 51.5px;
+          background-size: 199px 51.5px;
+}
+  
+.btn_1 {
+  position: absolute;
+  top: 430.5px;
+  left: 48.5px;
+  width: 376.5px;
+  height: 137px;
+  background: url('./image/btn_1.png') 0 0 no-repeat;
+  -webkit-background-size: 376.5px 137px;
+          background-size: 376.5px 137px;
+}
+  
+.paper {
+  position: absolute;
+  top: 118.0px;
+  left: 576.5px;
+  width: 447.5px;
+  height: 598.5px;
+  background: url('./image/paper.png') 0 0 no-repeat;
+  -webkit-background-size: 447.5px 598.5px;
+          background-size: 447.5px 598.5px;
+}
+
+
+  .nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

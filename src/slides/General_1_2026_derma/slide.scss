@@ -1,0 +1,27 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.btn-box {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 123px;
+    left: 185px;
+    bottom: 163px;
+}
+
+.btn {
+    width: 266px;
+    height: 36px;
+}
+
+.right-panel,
+.logo-angelic,
+.links__open-btn {
+    display: none;
+}
+
+.logo-bayer {
+    filter: brightness(0) invert(16%) sepia(63%) saturate(444%) hue-rotate(338deg) brightness(96%) contrast(91%);
+}

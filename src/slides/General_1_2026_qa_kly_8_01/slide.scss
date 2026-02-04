@@ -1,0 +1,233 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 58.5px;
+    width: 705px;
+    height: 64.5px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 705px 64.5px;
+            background-size: 705px 64.5px;
+  }
+
+.txt {
+    position: absolute;
+    top: 156px;
+    left: 58px;
+    width: 856px;
+    height: 66.5px;
+
+    /* animation: fadeInRight 0.8s 0.4s both; */
+    background: url('./image/txt.png') 0 0 no-repeat;
+    -webkit-background-size: 856px 66.5px;
+            background-size: 856px 66.5px;
+  }
+
+.scheme_txt_1 {
+    position: absolute;
+    top: 251.5px;
+    left: 451.5px;
+    width: 341px;
+    height: 14px;
+
+    /* animation: fadeInDown 0.5s 1s both; */
+    background: url('./image/scheme_txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 341px 14px;
+            background-size: 341px 14px;
+  }
+
+.scheme_txt_2 {
+    position: absolute;
+    top: 342px;
+    left: 572px;
+    width: 102.5px;
+    height: 31.5px;
+
+    /* animation: fadeInUp 0.5s 1.4s both; */
+    background: url('./image/scheme_txt_2.png') 0 0 no-repeat;
+    -webkit-background-size: 102.5px 31.5px;
+            background-size: 102.5px 31.5px;
+  }
+
+.scheme {
+    position: absolute;
+    top: 274.5px;
+    left: 56px;
+    width: 851px;
+    height: 59.5px;
+
+    /* animation: growXWidth 1.4s 0.6s both; */
+    -webkit-animation-timing-function: linear;
+            animation-timing-function: linear;
+    background: url('./image/scheme.png') 0 0 no-repeat;
+    -webkit-background-size: 851px 59.5px;
+            background-size: 851px 59.5px;
+  }
+
+.block_1_txt_1 {
+    position: absolute;
+    top: 327.5px;
+    left: 146px;
+    width: 266px;
+    height: 42px;
+
+    /* animation: fadeInRight 0.5s 0.8s both; */
+    background: url('./image/block_1_txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 266px 42px;
+            background-size: 266px 42px;
+  }
+
+.block_1_icon_1 {
+    position: absolute;
+    top: 309px;
+    left: 57.5px;
+    width: 68.5px;
+    height: 73.5px;
+
+    /* animation: zoomIn 0.5s 0.6s both; */
+    background: url('./image/block_1_icon_1.png') 0 0 no-repeat;
+    -webkit-background-size: 68.5px 73.5px;
+            background-size: 68.5px 73.5px;
+  }
+
+.block_1_icon_2 {
+    position: absolute;
+    top: 297.5px;
+    left: 700.5px;
+    width: 59.5px;
+    height: 86px;
+
+    /* animation: zoomIn 0.5s 1.6s both; */
+    background: url('./image/block_1_icon_2.png') 0 0 no-repeat;
+    -webkit-background-size: 59.5px 86px;
+            background-size: 59.5px 86px;
+  }
+
+.block_1_txt_2 {
+    position: absolute;
+    top: 317px;
+    left: 779.5px;
+    width: 153px;
+    height: 66px;
+
+    /* animation: fadeInRight 0.5s 1.8s both; */
+    background: url('./image/block_1_txt_2.png') 0 0 no-repeat;
+    -webkit-background-size: 153px 66px;
+            background-size: 153px 66px;
+  }
+
+.block_2_title {
+    position: absolute;
+    top: 464px;
+    left: 61.5px;
+    width: 545.5px;
+    height: 18.5px;
+
+    /* animation: fadeInLeft 0.5s 2.2s both; */
+    background: url('./image/block_2_title.png') 0 0 no-repeat;
+    -webkit-background-size: 545.5px 18.5px;
+            background-size: 545.5px 18.5px;
+  }
+
+.block_2_num_1 {
+    position: absolute;
+    top: 499.5px;
+    left: 63.5px;
+    width: 24px;
+    height: 58.5px;
+
+    /* animation: zoomIn 0.5s 2.4s both; */
+    background: url('./image/block_2_num_1.png') 0 0 no-repeat;
+    -webkit-background-size: 24px 58.5px;
+            background-size: 24px 58.5px;
+  }
+
+.block_2_txt_1 {
+    position: absolute;
+    top: 496.5px;
+    left: 108.5px;
+    width: 101.5px;
+    height: 61.5px;
+
+    /* animation: fadeInRight 0.5s 2.4s both; */
+    background: url('./image/block_2_txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 101.5px 61.5px;
+            background-size: 101.5px 61.5px;
+  }
+
+.block_2_num_2 {
+    position: absolute;
+    top: 498.5px;
+    left: 256.5px;
+    width: 40px;
+    height: 59.5px;
+
+    /* animation: zoomIn 0.5s 2.6s both; */
+    background: url('./image/block_2_num_2.png') 0 0 no-repeat;
+    -webkit-background-size: 40px 59.5px;
+            background-size: 40px 59.5px;
+  }
+
+.block_2_txt_2 {
+    position: absolute;
+    top: 500px;
+    left: 317.5px;
+    width: 201.5px;
+    height: 62px;
+
+    /* animation: fadeInRight 0.5s 2.6s both; */
+    background: url('./image/block_2_txt_2.png') 0 0 no-repeat;
+    -webkit-background-size: 201.5px 62px;
+            background-size: 201.5px 62px;
+  }
+
+.block_2_num_3 {
+    position: absolute;
+    top: 498px;
+    left: 568px;
+    width: 39.5px;
+    height: 61.5px;
+
+    /* animation: zoomIn 0.5s 2.8s both; */
+    background: url('./image/block_2_num_3.png') 0 0 no-repeat;
+    -webkit-background-size: 39.5px 61.5px;
+            background-size: 39.5px 61.5px;
+  }
+
+.block_2_txt_3 {
+    position: absolute;
+    top: 500px;
+    left: 628px;
+    width: 222px;
+    height: 62px;
+
+    /* animation: fadeInRight 0.5s 2.8s both; */
+    background: url('./image/block_2_txt_3.png') 0 0 no-repeat;
+    -webkit-background-size: 222px 62px;
+            background-size: 222px 62px;
+  }
+
+.block_2_base {
+    position: absolute;
+    top: 432px;
+    left: 0;
+    width: 894px;
+    height: 173px;
+
+    /* animation: growXWidth 0.4s 2s both; */
+    background: url('./image/block_2_base.png') 0 0 no-repeat;
+    -webkit-background-size: 894px 173px;
+            background-size: 894px 173px;
+  }
+
+
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}

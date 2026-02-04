@@ -1,0 +1,63 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.title {
+    position: absolute;
+    top: 74.5px;
+    left: 58px;
+    width: 783px;
+    height: 97.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 783px 97.5px;
+            background-size: 783px 97.5px;
+  }
+
+
+.triangle {
+    position: absolute;
+    top: 207.5px;
+    left: 546.5px;
+    width: 442px;
+    height: 380.5px;
+    background: url('./image/triangle.png') 0 0 no-repeat;
+    -webkit-background-size: 442px 380.5px;
+            background-size: 442px 380.5px;
+  }
+
+
+.message_1 {
+    position: absolute;
+    top: 205px;
+    left: 44px;
+    width: 478.5px;
+    height: 207px;
+    background: url('./image/message_1.png') 0 0 no-repeat;
+    -webkit-background-size: 478.5px 207px;
+            background-size: 478.5px 207px;
+  }
+
+
+.message_2 {
+    position: absolute;
+    top: 401.5px;
+    left: 45.5px;
+    width: 477px;
+    height: 185.5px;
+    background: url('./image/message_2.png') 0 0 no-repeat;
+    -webkit-background-size: 477px 185.5px;
+            background-size: 477px 185.5px;
+  }
+
+
+.message_3 {
+    position: absolute;
+    top: 585px;
+    left: 53px;
+    width: 472.5px;
+    height: 114px;
+    background: url('./image/message_3.png') 0 0 no-repeat;
+    -webkit-background-size: 472.5px 114px;
+            background-size: 472.5px 114px;
+  }

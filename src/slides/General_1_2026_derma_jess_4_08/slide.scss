@@ -1,0 +1,163 @@
+.slide {
+  background: url("./image/element_4.png");
+  background-size: cover;
+}
+
+.element_5 {
+  position: absolute;
+  top: 303px;
+  left: 211.5px;
+  width: 278.25px;
+  height: 45px;
+  background: url("./image/element_5.png") 0 0 no-repeat;
+  -webkit-background-size: 278.25px 45px;
+  background-size: 278.25px 45px;
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+}
+
+.element_6 {
+  position: absolute;
+  top: 343.5px;
+  left: 25.5px;
+  width: 497.25px;
+  height: 45px;
+  background: url("./image/element_6.png") 0 0 no-repeat;
+  -webkit-background-size: 497.25px 45px;
+  background-size: 497.25px 45px;
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+}
+
+.element_7 {
+  position: absolute;
+  top: 382.5px;
+  left: 25.5px;
+  width: 449.25px;
+  height: 45px;
+  background: url("./image/element_7.png") 0 0 no-repeat;
+  -webkit-background-size: 449.25px 45px;
+  background-size: 449.25px 45px;
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+}
+
+.element_8 {
+  position: absolute;
+  top: 422.25px;
+  left: 25.5px;
+  width: 497.25px;
+  height: 45px;
+  background: url("./image/element_8.png") 0 0 no-repeat;
+  -webkit-background-size: 497.25px 45px;
+  background-size: 497.25px 45px;
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+}
+
+.element_9 {
+  position: absolute;
+  top: 594px;
+  left: 25.5px;
+  width: 327px;
+  height: 61.5px;
+  background: url("./image/element_9.png") 0 0 no-repeat;
+  -webkit-background-size: 327px 61.5px;
+  background-size: 327px 61.5px;
+  -webkit-border-radius: 41px;
+  border-radius: 41px;
+}
+
+.element_10 {
+  position: absolute;
+  top: 602.25px;
+  left: 33.75px;
+  width: 45px;
+  height: 45px;
+  background: url("./image/element_10.png") 0 0 no-repeat;
+  -webkit-background-size: 45px 45px;
+  background-size: 45px 45px;
+  -webkit-border-radius: 34.86px;
+  border-radius: 34.86px;
+}
+
+.element_11 {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 15px;
+  height: 15px;
+  background: url("./image/element_11.png") 0 0 no-repeat;
+  -webkit-background-size: 15px 15px;
+  background-size: 15px 15px;
+  -webkit-border-radius: 1.22px;
+  border-radius: 1.22px;
+}
+
+.text_1 {
+  position: absolute;
+  top: 618.75px;
+  left: 90.66px;
+  width: 241.35px;
+  height: 15.38px;
+  background: url("./image/text_1.png") 0 0 no-repeat;
+  -webkit-background-size: 241.35px 15.38px;
+  background-size: 241.35px 15.38px;
+}
+
+.text_2 {
+  position: absolute;
+  top: 193.5px;
+  left: 32.31px;
+  width: 482.63px;
+  height: 266.76px;
+  background: url("./image/text_2.png") 0 0 no-repeat;
+  -webkit-background-size: 482.63px 266.76px;
+  background-size: 482.63px 266.76px;
+}
+
+#pop-0 {
+  position: absolute;
+  top: 113.25px;
+  left: 69.75px;
+  width: 885.75px;
+  height: 541.5px;
+  background: url('./image/modal_content_1.png') 0 0 no-repeat;
+  -webkit-background-size: 885.75px 541.5px;
+          background-size: 885.75px 541.5px;
+}
+
+#pop-0 .popup__close-btn {
+  position: absolute;
+  top: 7px;
+  left: 835px;
+  width: 45px;
+  height: 45px;
+  background: url('./image/modal_close_button.png') 0 0 no-repeat;
+  -webkit-background-size: 45px 45px;
+          background-size: 45px 45px;
+  cursor: pointer;
+}
+
+#pop-1 .popup__close-btn {
+  position: absolute;
+  top: 7px;
+  left: 735px;
+  width: 45px;
+  height: 45px;
+  background: url('./image/modal_close_button.png') 0 0 no-repeat;
+  -webkit-background-size: 45px 45px;
+          background-size: 45px 45px;
+  cursor: pointer;
+}
+
+#pop-1 {
+  position: absolute;
+  top: 294.75px;
+  left: 127.5px;
+  width: 789px;
+  height: 396px;
+  background: url('./image/modal_content_2.png') 0 0 no-repeat;
+  -webkit-background-size: 789px 396px;
+          background-size: 789px 396px;
+}

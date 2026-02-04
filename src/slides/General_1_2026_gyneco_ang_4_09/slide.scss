@@ -1,0 +1,47 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.btn-box {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    left: 280px;
+    bottom: 136px;
+    gap: 280px;
+}
+
+.popup__open-btn {
+    position: relative;
+    width: 39px;
+    height: 39px;
+}
+
+.popup {
+    width: 100%;
+    height: 385px;
+    bottom: 0;
+}
+
+.popup__close-btn {
+    width: 30px;
+    height: 30px;
+    right: 39px;
+    top: 39px;
+}
+
+#pop-0 {
+    background-image: url(./image/pop-0.png);
+}
+
+#pop-1 {
+    background-image: url(./image/pop-2.png);
+}
+
+#pop-2 {
+    background-image: url(./image/pop-1.png);
+}
+
+.links__content p {
+    margin: 0 0 14px;
+}

@@ -1,0 +1,90 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup {
+    position: absolute;
+    top: 136.5px;
+    left: 56.5px;
+    display: none;
+    width: 922.5px;
+    height: 527.5px;
+
+    /* animation: fadeIn 0.5s both; */
+    background: url('./image/popup.png') 0 0 no-repeat;
+    -webkit-background-size: 922.5px 527.5px;
+            background-size: 922.5px 527.5px;
+  }
+
+.popup__close-btn {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 70px;
+      height: 70px;
+    }
+
+.btn {
+    position: absolute;
+    top: 545px;
+    left: 759px;
+    width: 207.5px;
+    height: 61px;
+
+    /* animation: zoomIn 0.5s 1s both; */
+    background: url('./image/btn.png') 0 0 no-repeat;
+    -webkit-background-size: 207.5px 61px;
+            background-size: 207.5px 61px;
+  }
+
+.text {
+    position: absolute;
+    top: 244px;
+    left: 104px;
+    width: 796px;
+    height: 256px;
+
+    /* animation: fadeInRight 0.8s 0.8s both; */
+    background: url('./image/text.png') 0 0 no-repeat;
+    -webkit-background-size: 796px 256px;
+            background-size: 796px 256px;
+  }
+
+.text_base {
+    position: absolute;
+    top: 212px;
+    left: 0;
+    width: 961px;
+    height: 319.5px;
+
+    /* animation: growXWidth 0.5s 0.6s both; */
+    background: url('./image/text_base.png') 0 0 no-repeat;
+    -webkit-background-size: 961px 319.5px;
+            background-size: 961px 319.5px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 172px;
+    left: 102px;
+    width: 77px;
+    height: 22.5px;
+
+    /* animation: fadeIn 0.8s 0.4s both; */
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 77px 22.5px;
+            background-size: 77px 22.5px;
+  }
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 58.5px;
+    width: 632.5px;
+    height: 63px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 632.5px 63px;
+            background-size: 632.5px 63px;
+  }

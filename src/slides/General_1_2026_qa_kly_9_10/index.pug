@@ -1,0 +1,21 @@
+extends ../_partials/klyra-layout
+
+block title
+    title General_1_2026_qa_kly_9_10
+
+block content
+    .swipe.swipeLeft.swipeRight
+        .view#view-1
+            .graph_2
+            .message_2
+            .title_2
+            .dot_left_off
+            .dot_right_on
+        .view#view-0
+            .graph_1
+            .txt_1
+            .title_1
+            .dot_left_on
+            .dot_right_off
+        .right_button.open-view(data-open='view-0')
+        .left_button.open-view(data-open='view-1')

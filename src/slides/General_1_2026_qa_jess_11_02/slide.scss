@@ -1,0 +1,102 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup__close-btn {
+    position: absolute;
+    top: 0px;
+    right: -10px;
+    width: 93.5px;
+    height: 93.5px;
+    background: url('./image/btn_close.png') 0 0 no-repeat;
+    -webkit-background-size: 93.5px 93.5px;
+            background-size: 93.5px 93.5px;
+  }
+
+#pop-0 {
+    position: absolute;
+    top: 211px;
+    left: 117px;
+    width: 789.5px;
+    height: 557px;
+    background: url('./image/popup_pody.png') 0 0 no-repeat;
+    -webkit-background-size: 789.5px 557px;
+            background-size: 789.5px 557px;
+  }
+
+.title {
+    position: absolute;
+    top: 61.5px;
+    left: 114.5px;
+    width: 801px;
+    height: 59px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 801px 59px;
+            background-size: 801px 59px;
+  }
+
+.btn_1 {
+    position: absolute;
+    top: 598.5px;
+    left: 644.5px;
+    width: 285px;
+    height: 93.5px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 285px 93.5px;
+            background-size: 285px 93.5px;
+  }
+
+.block_1 {
+    position: absolute;
+    top: 258px;
+    left: 302px;
+    width: 290.5px;
+    height: 406.5px;
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 290.5px 406.5px;
+            background-size: 290.5px 406.5px;
+  }
+
+.block_2 {
+    position: absolute;
+    top: 292px;
+    left: 653px;
+    width: 253.5px;
+    height: 241px;
+    background: url('./image/block_2.png') 0 0 no-repeat;
+    -webkit-background-size: 253.5px 241px;
+            background-size: 253.5px 241px;
+  }
+
+.img {
+    position: absolute;
+    top: 133.5px;
+    left: 0;
+    width: 449px;
+    height: 634.5px;
+    background: url('./image/img.png') 0 0 no-repeat;
+    -webkit-background-size: 449px 634.5px;
+            background-size: 449px 634.5px;
+  }
+  
+  .base {
+    position: absolute;
+    top: 213px;
+    left: 26.5px;
+    width: 971px;
+    height: 555px;
+    background: url('./image/base.png') 0 0 no-repeat;
+    -webkit-background-size: 971px 555px;
+            background-size: 971px 555px;
+  }
+
+  .logo-jess {
+  left: 30px;
+  top: 30px;
+}
+
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}

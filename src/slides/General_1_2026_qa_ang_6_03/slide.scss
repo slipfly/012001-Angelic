@@ -1,0 +1,93 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.block_4 {
+    position: absolute;
+    top: 546px;
+    left: 0;
+    width: 352.5px;
+    height: 132px;
+    background: url('./image/block_4.png') 0 0 no-repeat;
+    -webkit-background-size: 352.5px 132px;
+            background-size: 352.5px 132px;
+  }
+
+
+.del3200 {
+    -webkit-animation-delay: 3200ms;
+            animation-delay: 3200ms;
+  }
+
+
+.block_3 {
+    position: absolute;
+    top: 444.5px;
+    left: 0;
+    width: 352.5px;
+    height: 138px;
+    background: url('./image/block_3.png') 0 0 no-repeat;
+    -webkit-background-size: 352.5px 138px;
+            background-size: 352.5px 138px;
+  }
+
+
+.block_2 {
+    position: absolute;
+    top: 343.5px;
+    left: 0;
+    width: 352.5px;
+    height: 137.5px;
+    background: url('./image/block_2.png') 0 0 no-repeat;
+    -webkit-background-size: 352.5px 137.5px;
+            background-size: 352.5px 137.5px;
+  }
+
+
+.block_1 {
+    position: absolute;
+    top: 224.5px;
+    left: 0;
+    width: 352.5px;
+    height: 154.5px;
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 352.5px 154.5px;
+            background-size: 352.5px 154.5px;
+  }
+
+
+.graph {
+    position: absolute;
+    top: 224.5px;
+    left: 397.5px;
+    width: 564px;
+    height: 468.5px;
+    background: url('./image/graph.png') 0 0 no-repeat;
+    -webkit-background-size: 564px 468.5px;
+            background-size: 564px 468.5px;
+  }
+
+
+.subtitle {
+    position: absolute;
+    top: 124.5px;
+    left: 0;
+    width: 915px;
+    height: 101.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 915px 101.5px;
+            background-size: 915px 101.5px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 81.5px;
+    left: 47px;
+    width: 837px;
+    height: 39px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 837px 39px;
+            background-size: 837px 39px;
+  }

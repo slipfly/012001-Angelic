@@ -1,0 +1,59 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 58px;
+    width: 671.5px;
+    height: 63px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 671.5px 63px;
+            background-size: 671.5px 63px;
+  }
+
+
+.progress {
+    position: absolute;
+    top: 742px;
+    left: 396px;
+    width: 231.5px;
+    height: 26px;
+    background: url('./image/progress.png') 0 0 no-repeat;
+    -webkit-background-size: 231.5px 26px;
+            background-size: 231.5px 26px;
+  }
+
+
+.txt_left {
+    position: absolute;
+    top: 200px;
+    left: 61.5px;
+    width: 439.5px;
+    height: 349.5px;
+    background: url('./image/txt_left.png') 0 0 no-repeat;
+    -webkit-background-size: 439.5px 349.5px;
+            background-size: 439.5px 349.5px;
+  }
+
+
+.txt_right {
+    position: absolute;
+    top: 200px;
+    left: 547.5px;
+    width: 476.5px;
+    height: 349.5px;
+    background: url('./image/txt_right.png') 0 0 no-repeat;
+    -webkit-background-size: 476.5px 349.5px;
+            background-size: 476.5px 349.5px;
+  }
+
+
+
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}

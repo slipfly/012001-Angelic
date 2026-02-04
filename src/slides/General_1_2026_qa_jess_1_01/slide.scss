@@ -1,0 +1,26 @@
+.slide {
+  background: url("./image/background.png");
+  background-size: cover;
+}
+
+.text_1 {
+  position: absolute;
+  top: 282.39px;
+  left: 40.3px;
+  width: 639.91px;
+  height: 226.59px;
+  background: url("./image/text_1.png") 0 0 no-repeat;
+  -webkit-background-size: 639.91px 226.59px;
+  background-size: 639.91px 226.59px;
+}
+
+.prevslide {
+  pointer-events: none;
+  opacity: .4;
+}
+
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}

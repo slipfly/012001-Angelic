@@ -1,0 +1,131 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.title {
+    position: absolute;
+    top: 62.5px;
+    left: 224.5px;
+    width: 575px;
+    height: 41.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 575px 41.5px;
+            background-size: 575px 41.5px;
+  }
+
+
+.subtitle {
+    position: absolute;
+    top: 115px;
+    left: 251.5px;
+    width: 521px;
+    height: 105.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 521px 105.5px;
+            background-size: 521px 105.5px;
+  }
+
+
+.bar_3 {
+    position: absolute;
+    top: 310.5px;
+    left: 271px;
+    width: 435px;
+    height: 65px;
+    background: url('./image/bar_3.png') 0 0 no-repeat;
+    -webkit-background-size: 435px 65px;
+            background-size: 435px 65px;
+  }
+
+
+.bar_2 {
+    position: absolute;
+    top: 412.5px;
+    left: 271px;
+    width: 146px;
+    height: 64.5px;
+    background: url('./image/bar_2.png') 0 0 no-repeat;
+    -webkit-background-size: 146px 64.5px;
+            background-size: 146px 64.5px;
+  }
+
+
+.title_bar_3 {
+    position: absolute;
+    top: 334px;
+    left: 729.5px;
+    width: 12.5px;
+    height: 17.5px;
+    background: url('./image/title_bar_3.png') 0 0 no-repeat;
+    -webkit-background-size: 12.5px 17.5px;
+            background-size: 12.5px 17.5px;
+  }
+
+
+.title_bar_2 {
+    position: absolute;
+    top: 435.5px;
+    left: 444px;
+    width: 6px;
+    height: 17.5px;
+    background: url('./image/title_bar_2.png') 0 0 no-repeat;
+    -webkit-background-size: 6px 17.5px;
+            background-size: 6px 17.5px;
+  }
+
+
+.title_bar_1 {
+    position: absolute;
+    top: 529.5px;
+    left: 876px;
+    width: 24.5px;
+    height: 26.5px;
+    background: url('./image/title_bar_1.png') 0 0 no-repeat;
+    -webkit-background-size: 24.5px 26.5px;
+            background-size: 24.5px 26.5px;
+  }
+
+
+.bar_1 {
+    position: absolute;
+    top: 512px;
+    left: 272px;
+    width: 579px;
+    height: 65px;
+    background: url('./image/bar_1.png') 0 0 no-repeat;
+    -webkit-background-size: 579px 65px;
+            background-size: 579px 65px;
+  }
+
+
+.graph_base {
+    position: absolute;
+    top: 263.5px;
+    left: 52px;
+    width: 972px;
+    height: 447.5px;
+    background: url('./image/graph_base.png') 0 0 no-repeat;
+    -webkit-background-size: 972px 447.5px;
+            background-size: 972px 447.5px;
+  }
+  
+  .logo-jess {
+  left: 30px;
+  top: 30px;
+}
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}

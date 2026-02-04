@@ -1,0 +1,138 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+#view-3 .btn_3 {
+    position: absolute;
+    top: 492px;
+    left: 415px;
+    width: 609px;
+    height: 205px;
+    background: url('./image/btn_3_selected.png') 0 0 no-repeat;
+    -webkit-background-size: 609px 205px;
+            background-size: 609px 205px;
+  }
+
+  #view-3 .btn_1,
+    #view-3 .btn_2 {
+      -webkit-transform: translateY(-36px);
+          -ms-transform: translateY(-36px);
+              transform: translateY(-36px);
+    }
+
+#view-2 .btn_2 {
+    position: absolute;
+    top: 344.5px;
+    left: 401.5px;
+    width: 622.5px;
+    height: 230px;
+    background: url('./image/btn_2_selected.png') 0 0 no-repeat;
+    -webkit-background-size: 622.5px 230px;
+            background-size: 622.5px 230px;
+  }
+
+#view-2 .btn_1 {
+      -webkit-transform: translateY(-47px);
+          -ms-transform: translateY(-47px);
+              transform: translateY(-47px);
+    }
+
+#view-2 .btn_3 {
+      -webkit-transform: translateY(47px);
+          -ms-transform: translateY(47px);
+              transform: translateY(47px);
+    }
+
+#view-1 .btn_1 {
+    position: absolute;
+    top: 242.5px;
+    left: 401.5px;
+    width: 622.5px;
+    height: 165.5px;
+    background: url('./image/btn_1_selected.png') 0 0 no-repeat;
+    -webkit-background-size: 622.5px 165.5px;
+            background-size: 622.5px 165.5px;
+  }
+
+  #view-1 .btn_2,
+    #view-1 .btn_3 {
+      -webkit-transform: translateY(18px);
+          -ms-transform: translateY(18px);
+              transform: translateY(18px);
+    }
+
+.line {
+    position: absolute;
+    top: 20.5px;
+    left: 39.5px;
+    width: 642.5px;
+    height: 102.5px;
+    background: url('./image/line.png') 0 0 no-repeat;
+    -webkit-background-size: 642.5px 102.5px;
+            background-size: 642.5px 102.5px;
+  }
+
+.title {
+    position: absolute;
+    top: 28px;
+    left: 40.5px;
+    width: 538.5px;
+    height: 88px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 538.5px 88px;
+            background-size: 538.5px 88px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 180px;
+    left: 499px;
+    width: 431.5px;
+    height: 69px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 431.5px 69px;
+            background-size: 431.5px 69px;
+  }
+
+.btn_3 {
+    position: absolute;
+    top: 537px;
+    left: 474px;
+    width: 550px;
+    height: 115.5px;
+    background: url('./image/btn_3.png') 0 0 no-repeat;
+    -webkit-background-size: 550px 115.5px;
+            background-size: 550px 115.5px;
+  }
+
+.btn_2 {
+    position: absolute;
+    top: 401.5px;
+    left: 479.5px;
+    width: 544.5px;
+    height: 115.5px;
+    background: url('./image/btn_2.png') 0 0 no-repeat;
+    -webkit-background-size: 544.5px 115.5px;
+            background-size: 544.5px 115.5px;
+  }
+
+.btn_1 {
+    position: absolute;
+    top: 266px;
+    left: 469.5px;
+    width: 554.5px;
+    height: 115.5px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 554.5px 115.5px;
+            background-size: 554.5px 115.5px;
+  }
+
+#view-0 {
+  display: block;
+  opacity: 1;
+}
+
+.logo-klyra {
+    top: 55px;
+    right: 85px;
+  }

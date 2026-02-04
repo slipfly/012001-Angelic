@@ -1,0 +1,144 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.dot_right_off {
+    position: absolute;
+    top: 695px;
+    left: 517px;
+    width: 9.5px;
+    height: 9.5px;
+    background: url('./image/dot_right_off.png') 0 0 no-repeat;
+    -webkit-background-size: 9.5px 9.5px;
+            background-size: 9.5px 9.5px;
+  }
+
+.dot_right_on {
+    position: absolute;
+    top: 695px;
+    left: 517px;
+    width: 9.5px;
+    height: 9.5px;
+    background: url('./image/dot_right_on.png') 0 0 no-repeat;
+    -webkit-background-size: 9.5px 9.5px;
+            background-size: 9.5px 9.5px;
+  }
+
+.dot_left_off {
+    position: absolute;
+    top: 695px;
+    left: 496.5px;
+    width: 9.5px;
+    height: 9.5px;
+    background: url('./image/dot_left_off.png') 0 0 no-repeat;
+    -webkit-background-size: 9.5px 9.5px;
+            background-size: 9.5px 9.5px;
+  }
+
+.dot_left_on {
+    position: absolute;
+    top: 695px;
+    left: 496.5px;
+    width: 9.5px;
+    height: 9.5px;
+    background: url('./image/dot_left_on.png') 0 0 no-repeat;
+    -webkit-background-size: 9.5px 9.5px;
+            background-size: 9.5px 9.5px;
+  }
+
+.left_button {
+    position: absolute;
+    top: 668px;
+    left: 554px;
+    width: 64.5px;
+    height: 64.5px;
+    background: url('./image/left_button.png') 0 0 no-repeat;
+    -webkit-background-size: 64.5px 64.5px;
+            background-size: 64.5px 64.5px;
+  }
+
+.right_button {
+    position: absolute;
+    top: 668px;
+    left: 403.5px;
+    width: 64.5px;
+    height: 64.5px;
+    background: url('./image/right_button.png') 0 0 no-repeat;
+    -webkit-background-size: 64.5px 64.5px;
+            background-size: 64.5px 64.5px;
+  }
+
+.title_1 {
+    position: absolute;
+    top: 65px;
+    left: 58.5px;
+    width: 714px;
+    height: 63.5px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title_1.png') 0 0 no-repeat;
+    -webkit-background-size: 714px 63.5px;
+            background-size: 714px 63.5px;
+  }
+
+.txt_1 {
+    position: absolute;
+    top: 268px;
+    left: 119px;
+    width: 364px;
+    height: 19px;
+    background: url('./image/txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 364px 19px;
+            background-size: 364px 19px;
+  }
+
+.graph_1 {
+    position: absolute;
+    top: 213px;
+    left: 50.5px;
+    width: 907px;
+    height: 373px;
+    background: url('./image/graph_1.png') 0 0 no-repeat;
+    -webkit-background-size: 907px 373px;
+            background-size: 907px 373px;
+  }
+
+.title_2 {
+    position: absolute;
+    top: 65px;
+    left: 58.5px;
+    width: 809.5px;
+    height: 101px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title_2.png') 0 0 no-repeat;
+    -webkit-background-size: 809.5px 101px;
+            background-size: 809.5px 101px;
+  }
+
+.message_2 {
+    position: absolute;
+    top: 179px;
+    left: 0.5px;
+    width: 974.5px;
+    height: 149px;
+    background: url('./image/message_2.png') 0 0 no-repeat;
+    -webkit-background-size: 974.5px 149px;
+            background-size: 974.5px 149px;
+  }
+
+.graph_2 {
+    position: absolute;
+    top: 346px;
+    left: 71px;
+    width: 904.5px;
+    height: 293px;
+    background: url('./image/graph_2.png') 0 0 no-repeat;
+    -webkit-background-size: 904.5px 293px;
+            background-size: 904.5px 293px;
+  }
+
+#view-0 {
+  display: block;
+  opacity: 1;
+}

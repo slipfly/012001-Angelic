@@ -1,0 +1,45 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.body {
+    position: absolute;
+    top: 162px;
+    left: 36.5px;
+    width: 951.5px;
+    height: 516.5px;
+    background: url('./image/body.png') 0 0 no-repeat;
+    -webkit-background-size: 951.5px 516.5px;
+            background-size: 951.5px 516.5px;
+  }
+
+
+.logo {
+    position: absolute;
+    top: 50px;
+    left: 809.5px;
+    width: 153px;
+    height: 58px;
+    background: url('./image/logo.png') 0 0 no-repeat;
+    -webkit-background-size: 153px 58px;
+            background-size: 153px 58px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 21px;
+    left: 39.5px;
+    width: 556px;
+    height: 102.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 556px 102.5px;
+            background-size: 556px 102.5px;
+  }
+
+
+.logo-klyra {
+    top: 55px;
+    right: 85px;
+  }

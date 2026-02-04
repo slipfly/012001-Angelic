@@ -1,0 +1,94 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 57.5px;
+    width: 790.5px;
+    height: 98.5px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 790.5px 98.5px;
+            background-size: 790.5px 98.5px;
+  }
+
+.txt_mes {
+    position: absolute;
+    top: 642.5px;
+    left: 154px;
+    width: 724.5px;
+    height: 19px;
+
+    /* animation: fadeInUp 0.8s 1.3s both; */
+    background: url('./image/txt_mes.png') 0 0 no-repeat;
+    -webkit-background-size: 724.5px 19px;
+            background-size: 724.5px 19px;
+  }
+
+.back_mes {
+    position: absolute;
+    top: 619px;
+    left: 35.5px;
+    width: 962.5px;
+    height: 67.5px;
+
+    /* animation: growXWidth 0.3s 1.2s both; */
+    background: url('./image/back_mes.png') 0 0 no-repeat;
+    -webkit-background-size: 962.5px 67.5px;
+            background-size: 962.5px 67.5px;
+  }
+
+.block_1 {
+    position: absolute;
+    top: 204.5px;
+    left: 35.5px;
+    width: 962.5px;
+    height: 105.5px;
+
+    /* animation: fadeInUp 0.8s 0.4s both; */
+    background: url('./image/block_1.png') 0 0 no-repeat;
+    -webkit-background-size: 962.5px 105.5px;
+            background-size: 962.5px 105.5px;
+  }
+
+.txt {
+    position: absolute;
+    top: 340.5px;
+    left: 58.5px;
+    width: 841px;
+    height: 42px;
+
+    /* animation: fadeInUp 0.8s 0.6s both; */
+    background: url('./image/txt.png') 0 0 no-repeat;
+    -webkit-background-size: 841px 42px;
+            background-size: 841px 42px;
+  }
+
+.block_2 {
+    position: absolute;
+    top: 399.5px;
+    left: 13px;
+    width: 513px;
+    height: 233px;
+
+    /* animation: fadeInUp 0.8s 0.8s both; */
+    background: url('./image/block_2.png') 0 0 no-repeat;
+    -webkit-background-size: 513px 233px;
+            background-size: 513px 233px;
+  }
+
+.block_3 {
+    position: absolute;
+    top: 399.5px;
+    left: 498.5px;
+    width: 523px;
+    height: 232.5px;
+
+    /* animation: fadeInUp 0.8s 1s both; */
+    background: url('./image/block_3.png') 0 0 no-repeat;
+    -webkit-background-size: 523px 232.5px;
+            background-size: 523px 232.5px;
+  }

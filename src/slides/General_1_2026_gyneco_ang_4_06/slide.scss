@@ -1,0 +1,13 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(./image/bg-2.png);
+    opacity: 0;
+}

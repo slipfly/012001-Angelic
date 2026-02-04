@@ -1,0 +1,129 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+#pop-0 {
+    position: absolute;
+    top: 120px;
+    left: 85px;
+    width: 847.5px;
+    height: 479.5px;
+    background: url('./image/pop_content.png') 0 0 no-repeat;
+    -webkit-background-size: 847.5px 479.5px;
+            background-size: 847.5px 479.5px;
+  }
+
+.popup__close-btn {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 20.5px;
+    height: 20.5px;
+    background: url('./image/btn_close.png') 0 0 no-repeat;
+    -webkit-background-size: 20.5px 20.5px;
+            background-size: 20.5px 20.5px;
+  }
+
+.btn_1 {
+    position: absolute;
+    top: 610px;
+    left: 48px;
+    width: 310px;
+    height: 79.5px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 310px 79.5px;
+            background-size: 310px 79.5px;
+  }
+
+.icon_4 {
+    position: absolute;
+    top: 435px;
+    left: 41px;
+    width: 308px;
+    height: 86.5px;
+    background: url('./image/icon_4.png') 0 0 no-repeat;
+    -webkit-background-size: 308px 86.5px;
+            background-size: 308px 86.5px;
+  }
+
+.icon_3 {
+    position: absolute;
+    top: 361.5px;
+    left: 41px;
+    width: 386.5px;
+    height: 86.5px;
+    background: url('./image/icon_3.png') 0 0 no-repeat;
+    -webkit-background-size: 386.5px 86.5px;
+            background-size: 386.5px 86.5px;
+  }
+
+.icon_2 {
+    position: absolute;
+    top: 289px;
+    left: 41px;
+    width: 342px;
+    height: 85px;
+    background: url('./image/icon_2.png') 0 0 no-repeat;
+    -webkit-background-size: 342px 85px;
+            background-size: 342px 85px;
+  }
+
+.icon_5 {
+    position: absolute;
+    top: 516px;
+    left: 45px;
+    width: 410.5px;
+    height: 75.5px;
+    background: url('./image/icon_5.png') 0 0 no-repeat;
+    -webkit-background-size: 410.5px 75.5px;
+            background-size: 410.5px 75.5px;
+  }
+
+.icon_1 {
+    position: absolute;
+    top: 217.5px;
+    left: 40.5px;
+    width: 273.5px;
+    height: 87.5px;
+    background: url('./image/icon_1.png') 0 0 no-repeat;
+    -webkit-background-size: 273.5px 87.5px;
+            background-size: 273.5px 87.5px;
+  }
+
+.title {
+    position: absolute;
+    top: 74.5px;
+    left: 57.5px;
+    width: 840.5px;
+    height: 67.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 840.5px 67.5px;
+            background-size: 840.5px 67.5px;
+  }
+
+.card {
+    position: absolute;
+    top: 217.5px;
+    left: 522px;
+    width: 428px;
+    height: 394.5px;
+    background: url('./image/card.png') 0 0 no-repeat;
+    -webkit-background-size: 428px 394.5px;
+            background-size: 428px 394.5px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 162.5px;
+    left: 55.5px;
+    width: 906px;
+    height: 24px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 906px 24px;
+            background-size: 906px 24px;
+  }
+
+  .nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

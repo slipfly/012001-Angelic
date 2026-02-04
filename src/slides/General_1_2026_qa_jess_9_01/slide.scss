@@ -1,0 +1,84 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.msg {
+    position: absolute;
+    top: 445px;
+    left: 273.5px;
+    width: 292.5px;
+    height: 111px;
+    background: url('./image/msg.png') 0 0 no-repeat;
+    -webkit-background-size: 292.5px 111px;
+            background-size: 292.5px 111px;
+  }
+
+
+.circle {
+    position: absolute;
+    top: 355.5px;
+    left: 0;
+    width: 260px;
+    height: 279px;
+    background: url('./image/circle.png') 0 0 no-repeat;
+    -webkit-background-size: 260px 279px;
+            background-size: 260px 279px;
+  }
+
+
+.sub {
+    position: absolute;
+    top: 261.5px;
+    left: 65.5px;
+    width: 510.5px;
+    height: 58.5px;
+    background: url('./image/sub.png') 0 0 no-repeat;
+    -webkit-background-size: 510.5px 58.5px;
+            background-size: 510.5px 58.5px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 163.5px;
+    left: 62px;
+    width: 495px;
+    height: 68px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 495px 68px;
+            background-size: 495px 68px;
+  }
+
+
+.pack {
+    position: absolute;
+    top: 60.5px;
+    left: 389px;
+    width: 634.5px;
+    height: 709px;
+    background: url('./image/pack.png') 0 0 no-repeat;
+    -webkit-background-size: 634.5px 709px;
+            background-size: 634.5px 709px;
+  }
+
+  
+  .logo-jess {
+  left: 30px;
+  top: 30px;
+}
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}

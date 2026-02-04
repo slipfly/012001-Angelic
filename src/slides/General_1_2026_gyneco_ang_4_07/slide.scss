@@ -1,0 +1,32 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.title {
+    position: absolute;
+    top: 67px;
+    left: 37px;
+    width: 416px;
+    height: 207px;
+    background-image: url(./image/title.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.text {
+    position: absolute;
+    top: 350px;
+    left: 36px;
+    width: 298px;
+    height: 95px;
+    background-image: url(./image/text.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}

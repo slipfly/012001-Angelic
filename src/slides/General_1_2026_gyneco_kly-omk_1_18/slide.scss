@@ -1,0 +1,97 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.subtitle {
+  position: absolute;
+  top: 193.5px;
+  left: 67px;
+  width: 762.5px;
+  height: 56px;
+  background: url('./image/subtitle.png') 0 0 no-repeat;
+  -webkit-background-size: 762.5px 56px;
+          background-size: 762.5px 56px;
+}
+
+.list {
+  position: absolute;
+  top: 274.5px;
+  left: 243.5px;
+  width: 429px;
+  height: 328.5px;
+  background: url('./image/list.png') 0 0 no-repeat;
+  -webkit-background-size: 429px 328.5px;
+          background-size: 429px 328.5px;
+}
+
+.box {
+  position: absolute;
+  top: 166.5px;
+  left: 32px;
+  width: 851.5px;
+  height: 446px;
+  background: url('./image/box.png') 0 0 no-repeat;
+  -webkit-background-size: 851.5px 446px;
+          background-size: 851.5px 446px;
+}
+
+.qr {
+  position: absolute;
+  top: 302.5px;
+  left: 799.5px;
+  width: 163px;
+  height: 163px;
+  background: url('./image/qr.png') 0 0 no-repeat;
+  -webkit-background-size: 163px 163px;
+          background-size: 163px 163px;
+}
+
+.msg {
+  position: absolute;
+  top: 636.5px;
+  left: 258.5px;
+  width: 507.5px;
+  height: 104px;
+  background: url('./image/msg.png') 0 0 no-repeat;
+  -webkit-background-size: 507.5px 104px;
+          background-size: 507.5px 104px;
+}
+
+.header-lines {
+  position: absolute;
+  top: 20.5px;
+  left: 39.5px;
+  width: 642.5px;
+  height: 102.5px;
+  background: url('./image/header-lines.png') 0 0 no-repeat;
+  -webkit-background-size: 642.5px 102.5px;
+          background-size: 642.5px 102.5px;
+}
+
+.title {
+  position: absolute;
+  top: 61px;
+  left: 42px;
+  width: 634.5px;
+  height: 27.5px;
+  background: url('./image/title.png') 0 0 no-repeat;
+  -webkit-background-size: 634.5px 27.5px;
+          background-size: 634.5px 27.5px;
+}
+
+.header {
+  position: absolute;
+  top: 0.0;
+  left: 0.0;
+  width: 1024px;
+  height: 149.5px;
+  background: url('./image/header.png') 0 0 no-repeat;
+  -webkit-background-size: 1024px 149.5px;
+          background-size: 1024px 149.5px;
+}
+
+
+.logo-klyra {
+    top: 55px;
+    right: 85px;
+  }

@@ -1,0 +1,182 @@
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup__close-btn {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 24.5px;
+    height: 24.5px;
+    background: url('./image/close_1.png') 0 0 no-repeat;
+    -webkit-background-size: 24.5px 24.5px;
+            background-size: 24.5px 24.5px;
+  }
+
+#pop-0 {
+    position: absolute;
+    top: 165px;
+    left: 312px;
+    width: 425.5px;
+    height: 399px;
+    background: url('./image/pop1-content.png') 0 0 no-repeat;
+    -webkit-background-size: 425.5px 399px;
+            background-size: 425.5px 399px;
+  }
+
+.popup__open-btn {
+    position: absolute;
+    top: 457.5px;
+    left: 49px;
+    width: 130px;
+    height: 130px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 130px 130px;
+            background-size: 130px 130px;
+  }
+
+.pointer {
+    position: absolute;
+    top: 79px;
+    left: 468.5px;
+    width: 22px;
+    height: 32px;
+    background: url('./image/pointer.png') 0 0 no-repeat;
+    -webkit-background-size: 22px 32px;
+            background-size: 22px 32px;
+  }
+
+.title_1 {
+    position: absolute;
+    top: 44.5px;
+    left: 122.5px;
+    width: 348.5px;
+    height: 39.5px;
+    background: url('./image/title_1.png') 0 0 no-repeat;
+    -webkit-background-size: 348.5px 39.5px;
+            background-size: 348.5px 39.5px;
+  }
+
+.sub {
+    position: absolute;
+    top: 137.5px;
+    left: 51.5px;
+    width: 454.5px;
+    height: 19px;
+    background: url('./image/sub.png') 0 0 no-repeat;
+    -webkit-background-size: 454.5px 19px;
+            background-size: 454.5px 19px;
+  }
+
+.loope {
+    position: absolute;
+    top: 468px;
+    left: 197px;
+    width: 31px;
+    height: 30px;
+    background: url('./image/loope.png') 0 0 no-repeat;
+    -webkit-background-size: 31px 30px;
+            background-size: 31px 30px;
+  }
+
+.loope-txt {
+    position: absolute;
+    top: 469px;
+    left: 242.5px;
+    width: 141px;
+    height: 34px;
+    background: url('./image/loope-txt.png') 0 0 no-repeat;
+    -webkit-background-size: 141px 34px;
+            background-size: 141px 34px;
+  }
+
+.bull_4 {
+    position: absolute;
+    top: 380.5px;
+    left: 50px;
+    width: 466.5px;
+    height: 38px;
+    background: url('./image/bull_4.png') 0 0 no-repeat;
+    -webkit-background-size: 466.5px 38px;
+            background-size: 466.5px 38px;
+  }
+
+.bull_3 {
+    position: absolute;
+    top: 316.5px;
+    left: 50px;
+    width: 392px;
+    height: 38px;
+    background: url('./image/bull_3.png') 0 0 no-repeat;
+    -webkit-background-size: 392px 38px;
+            background-size: 392px 38px;
+  }
+
+.bull_2 {
+    position: absolute;
+    top: 246.5px;
+    left: 50px;
+    width: 526.5px;
+    height: 53.5px;
+    background: url('./image/bull_2.png') 0 0 no-repeat;
+    -webkit-background-size: 526.5px 53.5px;
+            background-size: 526.5px 53.5px;
+  }
+
+.bull_1 {
+    position: absolute;
+    top: 187px;
+    left: 50px;
+    width: 492px;
+    height: 38px;
+    background: url('./image/bull_1.png') 0 0 no-repeat;
+    -webkit-background-size: 492px 38px;
+            background-size: 492px 38px;
+  }
+
+.bottom-block {
+    position: absolute;
+    top: 617px;
+    left: 19.5px;
+    width: 981.5px;
+    height: 151px;
+    background: url('./image/bottom-block.png') 0 0 no-repeat;
+    -webkit-background-size: 981.5px 151px;
+            background-size: 981.5px 151px;
+  }
+
+.title_2 {
+    position: absolute;
+    top: 48.5px;
+    left: 491px;
+    width: 434.5px;
+    height: 40px;
+    background: url('./image/title_2.png') 0 0 no-repeat;
+    -webkit-background-size: 434.5px 40px;
+            background-size: 434.5px 40px;
+  }
+
+.img {
+    position: absolute;
+    top: 112px;
+    left: 615.5px;
+    width: 306px;
+    height: 626px;
+    background: url('./image/img.png') 0 0 no-repeat;
+    -webkit-background-size: 306px 626px;
+            background-size: 306px 626px;
+  }
+
+.visible {
+    display: block;
+  }

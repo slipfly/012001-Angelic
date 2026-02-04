@@ -1,0 +1,108 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+
+.discl {
+    position: absolute;
+    top: 693.5px;
+    left: 225px;
+    width: 770.5px;
+    height: 13.5px;
+    background: url('./image/discl.png') 0 0 no-repeat;
+    -webkit-background-size: 770.5px 13.5px;
+            background-size: 770.5px 13.5px;
+  }
+
+
+.num {
+    position: absolute;
+    top: 696.5px;
+    left: 100.5px;
+    width: 107px;
+    height: 8.5px;
+    background: url('./image/code.png') 0 0 no-repeat;
+    -webkit-background-size: 107px 8.5px;
+            background-size: 107px 8.5px;
+  }
+
+
+.title {
+    position: absolute;
+    top: 62.5px;
+    left: 244.5px;
+    width: 535px;
+    height: 41.5px;
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 535px 41.5px;
+            background-size: 535px 41.5px;
+  }
+
+
+.subtitle {
+    position: absolute;
+    top: 112.5px;
+    left: 115px;
+    width: 793.5px;
+    height: 27.5px;
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 793.5px 27.5px;
+            background-size: 793.5px 27.5px;
+  }
+
+
+.txt1 {
+    position: absolute;
+    top: 179.5px;
+    left: 540.5px;
+    width: 403px;
+    height: 242.5px;
+    background: url('./image/txt1.png') 0 0 no-repeat;
+    -webkit-background-size: 403px 242.5px;
+            background-size: 403px 242.5px;
+  }
+
+
+.txt2 {
+    position: absolute;
+    top: 446.5px;
+    left: 540.5px;
+    width: 392px;
+    height: 223.5px;
+    background: url('./image/txt2.png') 0 0 no-repeat;
+    -webkit-background-size: 392px 223.5px;
+            background-size: 392px 223.5px;
+  }
+
+
+.img {
+    position: absolute;
+    top: 177px;
+    left: 46.5px;
+    width: 481.5px;
+    height: 494.5px;
+    background: url('./image/img.png') 0 0 no-repeat;
+    -webkit-background-size: 481.5px 494.5px;
+            background-size: 481.5px 494.5px;
+  }
+
+  
+  .logo-jess {
+  left: 30px;
+  top: 30px;
+}
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+.yarina,
+.libido,
+.antiandro {
+  display: none;
+}

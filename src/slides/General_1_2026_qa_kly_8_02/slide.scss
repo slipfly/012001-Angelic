@@ -1,0 +1,55 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 58px;
+    width: 779px;
+    height: 63px;
+
+    /* animation: fadeInLeft 0.8s 0.2s both; */
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 779px 63px;
+            background-size: 779px 63px;
+  }
+
+.scheme {
+    position: absolute;
+    top: 213px;
+    left: 57.5px;
+    width: 555.5px;
+    height: 296px;
+
+    /* animation: fadeInLeft 0.8s 0.6s both; */
+    background: url('./image/scheme.png') 0 0 no-repeat;
+    -webkit-background-size: 555.5px 296px;
+            background-size: 555.5px 296px;
+  }
+
+.msg_txt {
+    position: absolute;
+    top: 555.5px;
+    left: 84px;
+    width: 840.5px;
+    height: 72px;
+
+    /* animation: fadeInUp 0.8s 1.2s both; */
+    background: url('./image/msg_txt.png') 0 0 no-repeat;
+    -webkit-background-size: 840.5px 72px;
+            background-size: 840.5px 72px;
+  }
+
+.msg_base {
+    position: absolute;
+    top: 540px;
+    left: 57.5px;
+    width: 912.5px;
+    height: 110.5px;
+
+    /* animation: growXWidth 0.6s 1s both; */
+    background: url('./image/msg_base.png') 0 0 no-repeat;
+    -webkit-background-size: 912.5px 110.5px;
+            background-size: 912.5px 110.5px;
+  }

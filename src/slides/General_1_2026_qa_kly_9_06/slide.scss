@@ -1,0 +1,167 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.popup {
+    position: absolute;
+    top: 98px;
+    left: 56.5px;
+    display: none;
+    width: 922.5px;
+    height: 560.5px;
+
+    /* animation: fadeIn 0.5s both; */
+    background: url('./image/popup.png') 0 0 no-repeat;
+    -webkit-background-size: 922.5px 560.5px;
+            background-size: 922.5px 560.5px;
+  }
+
+.popup__close-btn {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 70px;
+      height: 70px;
+    }
+
+.blackout_pop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+    width: 1024px;
+    height: 768px;
+
+    /* animation: fadeIn 0.5s both; */
+    background: url('./image/blackout_pop.png') 0 0 no-repeat;
+    -webkit-background-size: 1024px 768px;
+            background-size: 1024px 768px;
+  }
+
+.title {
+    position: absolute;
+    top: 65px;
+    left: 58.5px;
+    width: 755px;
+    height: 63.5px;
+
+    /* animation: fadeInRight 0.8s 0.2s both; */
+    background: url('./image/title.png') 0 0 no-repeat;
+    -webkit-background-size: 755px 63.5px;
+            background-size: 755px 63.5px;
+  }
+
+.subtitle {
+    position: absolute;
+    top: 201px;
+    left: 155.5px;
+    width: 268.5px;
+    height: 49.5px;
+
+    /* animation: fadeInRight 0.8s 0.6s both; */
+    background: url('./image/subtitle.png') 0 0 no-repeat;
+    -webkit-background-size: 268.5px 49.5px;
+            background-size: 268.5px 49.5px;
+  }
+
+.img {
+    position: absolute;
+    top: 190px;
+    left: 54px;
+    width: 68px;
+    height: 68px;
+
+    /* animation: zoomIn 0.5s 0.4s both; */
+    background: url('./image/img.png') 0 0 no-repeat;
+    -webkit-background-size: 68px 68px;
+            background-size: 68px 68px;
+  }
+
+.txt_1 {
+    position: absolute;
+    top: 296px;
+    left: 58.5px;
+    width: 188.5px;
+    height: 124px;
+
+    /* animation: zoomIn 0.5s 0.8s both; */
+    background: url('./image/txt_1.png') 0 0 no-repeat;
+    -webkit-background-size: 188.5px 124px;
+            background-size: 188.5px 124px;
+  }
+
+.txt_2 {
+    position: absolute;
+    top: 311.5px;
+    left: 298px;
+    width: 131.5px;
+    height: 108.5px;
+
+    /* animation: zoomIn 0.5s 1s both; */
+    background: url('./image/txt_2.png') 0 0 no-repeat;
+    -webkit-background-size: 131.5px 108.5px;
+            background-size: 131.5px 108.5px;
+  }
+
+.txt_3 {
+    position: absolute;
+    top: 460.5px;
+    left: 59.5px;
+    width: 174.5px;
+    height: 121px;
+
+    /* animation: zoomIn 0.5s 1.2s both; */
+    background: url('./image/txt_3.png') 0 0 no-repeat;
+    -webkit-background-size: 174.5px 121px;
+            background-size: 174.5px 121px;
+  }
+
+.txt_4 {
+    position: absolute;
+    top: 475.5px;
+    left: 311px;
+    width: 147px;
+    height: 74px;
+
+    /* animation: zoomIn 0.5s 1.4s both; */
+    background: url('./image/txt_4.png') 0 0 no-repeat;
+    -webkit-background-size: 147px 74px;
+            background-size: 147px 74px;
+  }
+
+.txt_5 {
+    position: absolute;
+    top: 617.5px;
+    left: 54.5px;
+    width: 442.5px;
+    height: 21.5px;
+
+    /* animation: fadeInUp 0.5s 1.6s both; */
+    background: url('./image/txt_5.png') 0 0 no-repeat;
+    -webkit-background-size: 442.5px 21.5px;
+            background-size: 442.5px 21.5px;
+  }
+
+.button {
+    position: absolute;
+    top: 605.5px;
+    left: 738px;
+    width: 181px;
+    height: 52px;
+
+    /* animation: zoomIn 0.5s 1.8s both; */
+    background: url('./image/button.png') 0 0 no-repeat;
+    -webkit-background-size: 181px 52px;
+            background-size: 181px 52px;
+  }
+
+.map {
+    position: absolute;
+    top: 234px;
+    left: 459.5px;
+    width: 526px;
+    height: 260px;
+    background: url('./image/map.png') 0 0 no-repeat;
+    -webkit-background-size: 526px 260px;
+            background-size: 526px 260px;
+  }

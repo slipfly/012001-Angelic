@@ -1,0 +1,29 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.text {
+    position: absolute;
+    color: #fff;
+    text-align: center;
+}
+
+.text-1 {
+    left: 215px;
+    bottom: 102px;
+    font-family: 'Prata';
+    font-size: 46px;
+}
+
+.text-2 {
+    left: 400px;
+    bottom: 40px;
+    font-family: 'Inter';
+    font-size: 9px;
+    font-weight: 100;
+}
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
