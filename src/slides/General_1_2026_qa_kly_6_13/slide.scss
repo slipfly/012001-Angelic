@@ -1,0 +1,57 @@
+.slide {
+  background: url('./image/bg.jpg') 0 0 / contain no-repeat;
+}
+
+.title {
+  position: absolute;
+  top: 46.0px;
+  left: 42.0px;
+  width: 654.5px;
+  height: 63px;
+  background: url('./image/title.png') 0 0 / contain no-repeat;
+}
+
+.num {
+  position: absolute;
+  top: 398.0px;
+  left: 605.0px;
+  width: 259.5px;
+  height: 82px;
+  background: url('./image/num.png') 0 0 / contain no-repeat;
+}
+
+.bar {
+  position: absolute;
+  top: 439.5px;
+  left: 598.0px;
+  width: 274px;
+  height: 116.5px;
+  background: url('./image/bar.png') 0 0 / contain no-repeat;
+}
+
+.graph {
+  position: absolute;
+  top: 209.0px;
+  left: 498.0px;
+  width: 414.5px;
+  height: 435px;
+  background: url('./image/graph.png') 0 0 / contain no-repeat;
+}
+
+.box_1 {
+  position: absolute;
+  top: 147.0px;
+  left: 41.5px;
+  width: 412.5px;
+  height: 538.5px;
+  background: url('./image/box_1.png') 0 0 / contain no-repeat;
+}
+
+.top {
+  position: absolute;
+  top: 0.0;
+  left: 0.0;
+  width: 1024px;
+  height: 149px;
+  background: url('./image/top.png') 0 0 / contain no-repeat;
+}

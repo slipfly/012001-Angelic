@@ -2,8 +2,9 @@ const previousSlide = 'General_1_2026_qa_kly_6_03'
 const nextSlide = 'General_1_2026_qa_kly_6_05'
 
 linksContent = [
-    'КОК — комбинированный оральный контрацептив.',
-    'Diaa M. El-Mowafi et al. Chlamydia trachomatis in women with intermenstrual bleeding using different methods of contraception. Obstetrics and Gynecology and Microbiology & Immunology Departments, Benha Faculty of Medicine, Egypt.'
+    '* Межменструальные кровотечения оценивались самой женщиной в ходе оценки профиля кровотечений.',
+    'В исследовании «Лебедь» только 2 (0,4%) участницы досрочно прекратили прием препарата по причине нарушенного профиля кровотечений.',
+    'Прилепская В.Н., Андреева Е.Н. Удовлетворенность молодых женщин препаратом эстрадиола валерат/диеногест в реальной клинической практике в России: результаты проспективного многоцентрового наблюдательного исследования «Лебедь». Акушерство и гинекология. 2024; 3: https://dx.doi.org/10.18565/aig.2024.21.'
 ]
 
 getLinksContent(linksContent);

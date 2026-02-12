@@ -81,7 +81,7 @@ export function convertExcelToJson() {
         try {
             // Paths
             const excelPath = _path.src + '/data/table.xlsx';
-            const outputPath = './delivery/slides.json';
+            const outputPath = './dist/slides.json';
 
             // Read the Excel file
             const workbook = xlsx.readFile(excelPath);

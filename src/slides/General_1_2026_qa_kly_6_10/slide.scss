@@ -2,43 +2,77 @@
   background: url('./image/bg.jpg') 0 0 / contain no-repeat;
 }
 
+.dsc {
+  position: absolute;
+  top: 727.0px;
+  left: 151.0px;
+  width: 380px;
+  height: 10px;
+  background: url('./image/dsc.png') 0 0 / contain no-repeat;
+}
+
+.block_2 {
+  position: absolute;
+  top: 489.0px;
+  left: 26.0px;
+  width: 534px;
+  height: 201px;
+  background: url('./image/block_2.png') 0 0 / contain no-repeat;
+}
+
+.block_1 {
+  position: absolute;
+  top: 267.5px;
+  left: 26.0px;
+  width: 535.5px;
+  height: 201px;
+  background: url('./image/block_1.png') 0 0 / contain no-repeat;
+}
+
+.txt_1 {
+  position: absolute;
+  top: 180.5px;
+  left: 39.5px;
+  width: 762px;
+  height: 69px;
+  background: url('./image/txt_1.png') 0 0 / contain no-repeat;
+}
+
+.pack_1 {
+  position: absolute;
+  top: 231.5px;
+  left: 504.0px;
+  width: 471.5px;
+  height: 295px;
+  background: url('./image/pack_1.png') 0 0 / contain no-repeat;
+}
+
+.pack_2 {
+  position: absolute;
+  top: 527.0px;
+  left: 576.5px;
+  width: 425px;
+  height: 196px;
+  background: url('./image/pack_2.png') 0 0 / contain no-repeat;
+}
 
 .title {
-    position: absolute;
-    top: 65px;
-    left: 58.5px;
-    width: 802.5px;
-    height: 101.5px;
-    background: url('./image/title.png') 0 0 no-repeat;
-    -webkit-background-size: 802.5px 101.5px;
-            background-size: 802.5px 101.5px;
-  }
+  position: absolute;
+  top: 35.0px;
+  left: 39.5px;
+  width: 625.5px;
+  height: 77px;
+  background: url('./image/title.png') 0 0 / contain no-repeat;
+}
 
-
-.txt_right {
-    position: absolute;
-    top: 168.5px;
-    left: 531px;
-    width: 493px;
-    height: 517px;
-    background: url('./image/txt_right.png') 0 0 no-repeat;
-    -webkit-background-size: 493px 517px;
-            background-size: 493px 517px;
-  }
-
-
-.txt_left {
-    position: absolute;
-    top: 181px;
-    left: 51.5px;
-    width: 463px;
-    height: 496.5px;
-    background: url('./image/txt_left.png') 0 0 no-repeat;
-    -webkit-background-size: 463px 496.5px;
-            background-size: 463px 496.5px;
-  }
-
-
+.top {
+  position: absolute;
+  top: 0.0;
+  left: 0.0;
+  width: 1024px;
+  height: 149px;
+  background: url('./image/top.png') 0 0 / contain no-repeat;
+}
   .nextslide {
     opacity: .4;
     pointer-events: none;

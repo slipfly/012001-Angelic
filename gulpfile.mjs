@@ -12,9 +12,18 @@ import { cssSeries } from './utils/gulp/css.mjs'
 import { jsSeries } from './utils/gulp/js.mjs'
 import { createSlidesJson } from './utils/gulp/jsonCompiler.mjs'
 import { getExcel, convertExcelToJson } from './utils/gulp/excel.mjs'
+import { renameFolders } from './utils/gulp/renameFolders.mjs'
+import { updatePugTitles } from './utils/gulp/updateTitles.mjs'
 
-task('excel', getExcel)
-task('excel-to-json', convertExcelToJson)
+task('get-json', createSlidesJson) // create primary json
+task('excel', getExcel) // create excel table for bayer
+task('excel-to-json', convertExcelToJson) // create secondary json from table
+
+task('rename', async function () {
+    return await renameFolders();
+});
+
+task('retitle', updatePugTitles)
 
 task('thumbs', thumbnailsSeries)
 task('assets', series(
@@ -38,7 +47,7 @@ task(
 
 task(
     'delivery',
-    series(createSlidesJson, thumbnailsSeries, cleanDelivery, zipDelivery)
+    series(thumbnailsSeries, cleanDelivery, zipDelivery)
 )
 
 task('compile', series(copy, babelCompileJsFiles, babelCompile))

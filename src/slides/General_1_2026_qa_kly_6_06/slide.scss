@@ -2,62 +2,87 @@
   background: url('./image/bg.jpg') 0 0 / contain no-repeat;
 }
 
-
-.progress {
-    position: absolute;
-    top: 742px;
-    left: 396px;
-    width: 231.5px;
-    height: 26px;
-    background: url('./image/progress.png') 0 0 no-repeat;
-    -webkit-background-size: 231.5px 26px;
-            background-size: 231.5px 26px;
-  }
-
-
-.text {
-    position: absolute;
-    top: 177.5px;
-    left: 58px;
-    width: 409px;
-    height: 41.5px;
-    background: url('./image/text.png') 0 0 no-repeat;
-    -webkit-background-size: 409px 41.5px;
-            background-size: 409px 41.5px;
-  }
-
-
-.graph {
-    position: absolute;
-    top: 251px;
-    left: 57.5px;
-    width: 416px;
-    height: 329px;
-    background: url('./image/graph.png') 0 0 no-repeat;
-    -webkit-background-size: 416px 329px;
-            background-size: 416px 329px;
-  }
-
-
 .title {
-    position: absolute;
-    top: 65px;
-    left: 58.5px;
-    width: 838px;
-    height: 64px;
-    background: url('./image/title.png') 0 0 no-repeat;
-    -webkit-background-size: 838px 64px;
-            background-size: 838px 64px;
-  }
+  position: absolute;
+  top: 36.5px;
+  left: 38.5px;
+  width: 576px;
+  height: 77.5px;
+  background: url('./image/title.png') 0 0 / contain no-repeat;
+}
 
+.block_1 {
+  position: absolute;
+  top: 157.5px;
+  left: 42.0px;
+  width: 322px;
+  height: 511px;
+  background: url('./image/block_1.png') 0 0 / contain no-repeat;
+}
 
-.txt_right {
-    position: absolute;
-    top: 174px;
-    left: 517.5px;
-    width: 441.5px;
-    height: 416px;
-    background: url('./image/txt_right.png') 0 0 no-repeat;
-    -webkit-background-size: 441.5px 416px;
-            background-size: 441.5px 416px;
-  }
+.bar_4 {
+  position: absolute;
+  top: 359.5px;
+  left: 821.0px;
+  width: 132.5px;
+  height: 168.5px;
+  background: url('./image/bar_4.png') 0 0 / contain no-repeat;
+}
+
+.bar_3 {
+  position: absolute;
+  top: 366.0px;
+  left: 662.5px;
+  width: 97.5px;
+  height: 160.5px;
+  background: url('./image/bar_3.png') 0 0 / contain no-repeat;
+}
+
+.bar_1 {
+  position: absolute;
+  top: 400.5px;
+  left: 435.0px;
+  width: 167.5px;
+  height: 127.5px;
+  background: url('./image/bar_1.png') 0 0 / contain no-repeat;
+}
+
+.legend {
+  position: absolute;
+  top: 612.0px;
+  left: 393.5px;
+  width: 580.5px;
+  height: 17.5px;
+  background: url('./image/legend.png') 0 0 / contain no-repeat;
+}
+
+.num {
+  position: absolute;
+  top: 343.0px;
+  left: 435.0px;
+  width: 548.5px;
+  height: 182px;
+  background: url('./image/num.png') 0 0 / contain no-repeat;
+}
+
+.graph_base {
+  position: absolute;
+  top: 196.5px;
+  left: 370.5px;
+  width: 603px;
+  height: 385px;
+  background: url('./image/graph_base.png') 0 0 / contain no-repeat;
+}
+
+.top {
+  position: absolute;
+  top: 0.0;
+  left: 0.0;
+  width: 1024px;
+  height: 149px;
+  background: url('./image/top.png') 0 0 / contain no-repeat;
+}
+  .nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

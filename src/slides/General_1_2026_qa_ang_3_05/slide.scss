@@ -5,81 +5,80 @@
 
 .subtitle {
     position: absolute;
-    top: 121.5px;
+    top: 169.5px;
     left: 0;
-    width: 1024px;
+    width: 943px;
     height: 73px;
     background: url('./image/subtitle.png') 0 0 no-repeat;
-    -webkit-background-size: 1024px 73px;
-            background-size: 1024px 73px;
+    -webkit-background-size: 943px 73px;
+            background-size: 943px 73px;
+  }
+
+
+.btn_1 {
+    position: absolute;
+    top: 606.5px;
+    left: 77.5px;
+    width: 208.5px;
+    height: 53px;
+    background: url('./image/btn_1.png') 0 0 no-repeat;
+    -webkit-background-size: 208.5px 53px;
+            background-size: 208.5px 53px;
   }
 
 
 .title {
     position: absolute;
-    top: 84.5px;
+    top: 80.5px;
     left: 47.5px;
-    width: 748px;
-    height: 34.5px;
+    width: 842px;
+    height: 85px;
     background: url('./image/title.png') 0 0 no-repeat;
-    -webkit-background-size: 748px 34.5px;
-            background-size: 748px 34.5px;
-  }
-
-
-.block_4 {
-    position: absolute;
-    top: 538.5px;
-    left: 338px;
-    width: 656.5px;
-    height: 161.5px;
-    background: url('./image/block_4.png') 0 0 no-repeat;
-    -webkit-background-size: 656.5px 161.5px;
-            background-size: 656.5px 161.5px;
-  }
-
-
-.del3800 {
-    -webkit-animation-delay: 3800ms;
-            animation-delay: 3800ms;
-  }
-
-
-.block_3 {
-    position: absolute;
-    top: 538.5px;
-    left: 23px;
-    width: 343.5px;
-    height: 161.5px;
-    background: url('./image/block_3.png') 0 0 no-repeat;
-    -webkit-background-size: 343.5px 161.5px;
-            background-size: 343.5px 161.5px;
-  }
-
-
-.block_2 {
-    position: absolute;
-    top: 296.5px;
-    left: 23.5px;
-    width: 971.5px;
-    height: 263px;
-    background: url('./image/block_2.png') 0 0 no-repeat;
-    -webkit-background-size: 971.5px 263px;
-            background-size: 971.5px 263px;
+    -webkit-background-size: 842px 85px;
+            background-size: 842px 85px;
   }
 
 
 .block_1 {
     position: absolute;
-    top: 202.5px;
-    left: 0;
-    width: 1024px;
-    height: 120.5px;
+    top: 237px;
+    left: 23.5px;
+    width: 977px;
+    height: 154.5px;
     background: url('./image/block_1.png') 0 0 no-repeat;
-    -webkit-background-size: 1024px 120.5px;
-            background-size: 1024px 120.5px;
+    -webkit-background-size: 977px 154.5px;
+            background-size: 977px 154.5px;
   }
 
+
+.block_2 {
+    position: absolute;
+    top: 356.5px;
+    left: 23.5px;
+    width: 977px;
+    height: 154.5px;
+    background: url('./image/block_2.png') 0 0 no-repeat;
+    -webkit-background-size: 977px 154.5px;
+            background-size: 977px 154.5px;
+  }
+
+
+.block_3 {
+    position: absolute;
+    top: 476px;
+    left: 23.5px;
+    width: 977px;
+    height: 230px;
+    background: url('./image/block_3.png') 0 0 no-repeat;
+    -webkit-background-size: 977px 230px;
+            background-size: 977px 230px;
+  }
+
+
+.del3200 {
+    -webkit-animation-delay: 3200ms;
+            animation-delay: 3200ms;
+  }
 
 
 .nextslide {

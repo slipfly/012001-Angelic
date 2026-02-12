@@ -1,10 +1,10 @@
-const previousSlide = 'General_1_2026_qa_kly_6_08'
+const previousSlide = 'General_1_2026_qa_kly_6_01'
 const nextSlide = 'General_1_2026_qa_kly_6_10'
 
 linksContent = [
-    'ЭЭ/ЛНГ — этинилэстрадиол/левоноргестрел; КОК — комбинированный оральный контрацептив.',
-    '1. Ahrendt H-J, Makalova D, Parke S, et al. Bleeding pattern and cycle control with an estradiol-based oral contraceptive: a 7-cycle, randomized comparative trial of estradiol valerate/dienogest and ethinylestradiol/levonorgestrel. Contraception 2009;80:436–44.',
-    '2. Nelson A, Parke S, Makalova D, et al. Efficacy and bleeding profile of a combined oral contraceptive containing oestradiol valerate/dienogest: A pooled analysis of three studies conducted in North America and Europe. Eur J Contracept Reprod Health Care 2013;18:264–73.'
+    'КОК - комбинированный оральный контрацептив.',
+    '1. Hickey M., Agarwal S. Unscheduled bleeding in combined oral contraceptive users: focus on extended-cycle and continuous-use regimens. J Fam Plann Reprod Health Care. 2009.',
+    '2. В.П.Сметник, Л.Г. Тумилович. // Неоперативная гинекология. Медицинское информационное агенство. М., 2003. с.453-454.'
 ]
 
 getLinksContent(linksContent);

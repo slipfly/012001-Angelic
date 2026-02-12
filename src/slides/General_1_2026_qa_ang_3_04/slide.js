@@ -1,10 +1,9 @@
 const previousSlide = 'General_1_2026_qa_ang_3_02'
 
 linksContent = [
-    'МГТ – менопаузальная гормональная терапия',
-    'СД – сахарный диабет (2 типа)',
-    'АД – артериальное давление',
-    '1. Шляхто Е.В., Сухих Г.Т., Серов В.Н., Дедов И.И., Арутюнов Г.П., Сучков И.А. .,Орлова Я.А., Андреева Е.Н., Юренева С.В. Российские критерии приемлемости назначения менопаузальной гормональной терапии пациенткам с сердечно-сосудистыми и метаболическими заболеваниями. Согласительный документ Российского кардиологического общества, Российского общества акушеров-гинекологов, Российской ассоциации эндокринологов, Евразийской ассоциации терапевтов, Ассоциации флебологов России.Акушерство и гинекология. 2023; 11: 211-232 https://dx.doi.org/10.18565/aig.2023.267'
+    '1. Chen GC, Arthur R, Iyengar NM, et al. Association between regional body fat and cardiovascular disease risk among postmenopausal women with normal body mass index. Eur Heart J 2019 Sep 7;40(34):2849-2855.',
+    '2. https://ascopost.com/issues/may-25-2017/tackling-the-obesity-and-cancer-epidemic/',
+    '3. Hashemi SH, Karimi S, Mahboobi H. Lifestyle changes for prevention of breast cancer. Electron Physician. 2014 Jul 1;6(3):894-905. doi: 10.14661/2014.894-905. PMID: 25763165; PMCID: PMC4324293'
 ]
 
 getLinksContent(linksContent);

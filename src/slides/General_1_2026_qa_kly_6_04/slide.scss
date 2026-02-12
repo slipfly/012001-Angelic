@@ -2,36 +2,92 @@
   background: url('./image/bg.jpg') 0 0 / contain no-repeat;
 }
 
+.num {
+  position: absolute;
+  top: 473.0px;
+  left: 135.5px;
+  width: 221px;
+  height: 40px;
+  background: url('./image/num.png') 0 0 / contain no-repeat;
+}
+
+.graph_base {
+  position: absolute;
+  top: 199.5px;
+  left: 39.0px;
+  width: 500px;
+  height: 393px;
+  background: url('./image/graph_base.png') 0 0 / contain no-repeat;
+}
+
+.highlight {
+  position: absolute;
+  top: 395.5px;
+  left: 396.0px;
+  width: 148px;
+  height: 203px;
+  background: url('./image/highlight.png') 0 0 / contain no-repeat;
+}
+
+.bar_3 {
+  position: absolute;
+  top: 526.5px;
+  left: 428.5px;
+  width: 83px;
+  height: 9px;
+  background: url('./image/bar_3.png') 0 0 / contain no-repeat;
+}
+
+.bar_2 {
+  position: absolute;
+  top: 506.0px;
+  left: 280.5px;
+  width: 83px;
+  height: 31px;
+  background: url('./image/bar_2.png') 0 0 / contain no-repeat;
+}
+
+.bar_1 {
+  position: absolute;
+  top: 519.0px;
+  left: 129.0px;
+  width: 83px;
+  height: 18px;
+  background: url('./image/bar_1.png') 0 0 / contain no-repeat;
+}
+
+.txt {
+  position: absolute;
+  top: 610.0px;
+  left: 96.0px;
+  width: 426.5px;
+  height: 47.5px;
+  background: url('./image/txt.png') 0 0 / contain no-repeat;
+}
+
+.img {
+  position: absolute;
+  top: 176.5px;
+  left: 564.0px;
+  width: 450px;
+  height: 531px;
+  background: url('./image/img.png') 0 0 / contain no-repeat;
+}
 
 .title {
-    position: absolute;
-    top: 65px;
-    left: 57.5px;
-    width: 729.5px;
-    height: 64.5px;
-    background: url('./image/title.png') 0 0 no-repeat;
-    -webkit-background-size: 729.5px 64.5px;
-            background-size: 729.5px 64.5px;
-  }
+  position: absolute;
+  top: 31.5px;
+  left: 39.5px;
+  width: 569.5px;
+  height: 85px;
+  background: url('./image/title.png') 0 0 / contain no-repeat;
+}
 
-.txt_right {
-    position: absolute;
-    top: 199.5px;
-    left: 573px;
-    width: 451px;
-    height: 360px;
-    background: url('./image/txt_right.png') 0 0 no-repeat;
-    -webkit-background-size: 451px 360px;
-            background-size: 451px 360px;
-  }
-
-.graph {
-    position: absolute;
-    top: 190.5px;
-    left: 70.5px;
-    width: 416px;
-    height: 411px;
-    background: url('./image/graph.png') 0 0 no-repeat;
-    -webkit-background-size: 416px 411px;
-            background-size: 416px 411px;
-  }
+.top {
+  position: absolute;
+  top: 0.0;
+  left: 0.0;
+  width: 1024px;
+  height: 149px;
+  background: url('./image/top.png') 0 0 / contain no-repeat;
+}

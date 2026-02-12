@@ -6,17 +6,17 @@ const PRES_STRUCT = {
     ang: {
         derma: [5],
         gyneco: [12],
-        faq: [4, 1, 2, 1, 2, 4],
+        faq: [4, 1, 3, 1, 2, 4],
         inst: [8]
     },
     'kly-endo': {
         gyneco: [11],
-        faq: [1, 2, 8, 11, 8, 10, 7, 3, 13],
+        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13],
         inst: [8]
     },
     'kly-omk': {
         gyneco: [19],
-        faq: [1, 2, 8, 11, 8, 10, 7, 3, 13],
+        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13],
         inst: [8]
     },
     jess: {
@@ -102,6 +102,17 @@ const FAQ = {
         'Либидо при приеме КОК'
     ],
     'kly-endo': [
+        'Разводящий слайд',
+        'Влияние Э2В на органы-мишени',
+        'Влияние на параметры метаболизма, АД, ЧСС и массу тела',
+        'Факты о КОК с Е4',
+        'ОМК',
+        'Контроль цикла',
+        'Безопасность',
+        'Головная боль в БГИ',
+        'Реальная клиническая практика'
+    ],
+    'kly-omk': [
         'Разводящий слайд',
         'Влияние Э2В на органы-мишени',
         'Влияние на параметры метаболизма, АД, ЧСС и массу тела',
@@ -219,14 +230,15 @@ function getSideMenuContent(contentType, index) {
     switch (contentType) {
         case CONTENT_TYPE.main:
             console.log(currentPlace.med, currentPlace.spec, currentPlace.branch);
+            let useSpec = currentPlace.spec == 'qa' ? 'faq' : currentPlace.spec;
 
-            console.log(Array.isArray(PRES_STRUCT[currentPlace.med][currentPlace.spec]), PRES_STRUCT[currentPlace.med][currentPlace.spec]);
+            console.log(Array.isArray(PRES_STRUCT[currentPlace.med][useSpec]), PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch - 1]);
 
-            if (Array.isArray(PRES_STRUCT[currentPlace.med][currentPlace.spec])) {
-                branchLength = PRES_STRUCT[currentPlace.med][currentPlace.spec];
+            if (Array.isArray(PRES_STRUCT[currentPlace.med][useSpec])) {
+                branchLength = PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch - 1];
                 slideName = `General_1_2026_${currentPlace.spec}_${currentPlace.med}_${currentPlace.branch}`
             } else {
-                branchLength = PRES_STRUCT[currentPlace.med][currentPlace.spec][currentPlace.branch];
+                branchLength = PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch];
                 slideName = `General_1_2026_${currentPlace.spec}_${currentPlace.med}_${currentPlace.branch}`
             }
 

@@ -2,278 +2,69 @@
   background: url('./image/bg.jpg') 0 0 / contain no-repeat;
 }
 
-
-.txt_right_t {
-    position: absolute;
-    top: 192px;
-    left: 620.5px;
-    width: 403.5px;
-    height: 171px;
-    background: url('./image/txt_right_t.png') 0 0 no-repeat;
-    -webkit-background-size: 403.5px 171px;
-            background-size: 403.5px 171px;
-  }
-
-
-.txt_left {
-    position: absolute;
-    top: 183px;
-    left: 49px;
-    width: 537.5px;
-    height: 456.5px;
-    background: url('./image/txt_left.png') 0 0 no-repeat;
-    -webkit-background-size: 537.5px 456.5px;
-            background-size: 537.5px 456.5px;
-  }
-
-
-.txt_right_b {
-    position: absolute;
-    top: 385px;
-    left: 620.5px;
-    width: 403.5px;
-    height: 160.5px;
-    background: url('./image/txt_right_b.png') 0 0 no-repeat;
-    -webkit-background-size: 403.5px 160.5px;
-            background-size: 403.5px 160.5px;
-  }
-
-
 .title {
-    position: absolute;
-    top: 65px;
-    left: 58.5px;
-    width: 813px;
-    height: 63px;
-    background: url('./image/title.png') 0 0 no-repeat;
-    -webkit-background-size: 813px 63px;
-            background-size: 813px 63px;
-  }
+  position: absolute;
+  top: 35.0px;
+  left: 41.5px;
+  width: 550px;
+  height: 77.5px;
+  background: url('./image/title.png') 0 0 / contain no-repeat;
+}
 
+.pack {
+  position: absolute;
+  top: 565.5px;
+  left: 580.0px;
+  width: 278px;
+  height: 176px;
+  background: url('./image/pack.png') 0 0 / contain no-repeat;
+}
 
-.num17 {
-    position: absolute;
-    top: 755.5px;
-    left: 576px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num17.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
+.box_2 {
+  position: absolute;
+  top: 191.5px;
+  left: 360.5px;
+  width: 296.5px;
+  height: 402px;
+  background: url('./image/box_2.png') 0 0 / contain no-repeat;
+}
 
+.box_3 {
+  position: absolute;
+  top: 191.5px;
+  left: 676.5px;
+  width: 296.5px;
+  height: 402px;
+  background: url('./image/box_3.png') 0 0 / contain no-repeat;
+}
 
-.num16 {
-    position: absolute;
-    top: 755.5px;
-    left: 567.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num16.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
+.box_1 {
+  position: absolute;
+  top: 189.0px;
+  left: 45.5px;
+  width: 296.5px;
+  height: 404.5px;
+  background: url('./image/box_1.png') 0 0 / contain no-repeat;
+}
 
+.top {
+  position: absolute;
+  top: 0.0;
+  left: 0.0;
+  width: 1024px;
+  height: 159px;
+  background: url('./image/top.png') 0 0 / contain no-repeat;
+}
 
-.num15 {
-    position: absolute;
-    top: 755.5px;
-    left: 559px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num15.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num14 {
-    position: absolute;
-    top: 755.5px;
-    left: 550.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num14.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num13 {
-    position: absolute;
-    top: 755.5px;
-    left: 542px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num13.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num12 {
-    position: absolute;
-    top: 755.5px;
-    left: 534px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num12.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num11 {
-    position: absolute;
-    top: 755.5px;
-    left: 525.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num11.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num10 {
-    position: absolute;
-    top: 755.5px;
-    left: 517px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num10.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num9 {
-    position: absolute;
-    top: 755.5px;
-    left: 508.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num9.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num8 {
-    position: absolute;
-    top: 755.5px;
-    left: 500.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num8.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num7 {
-    position: absolute;
-    top: 755.5px;
-    left: 492px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num7.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num6 {
-    position: absolute;
-    top: 755.5px;
-    left: 483.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num6.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num5 {
-    position: absolute;
-    top: 755.5px;
-    left: 475px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num5.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num4copy2 {
-    position: absolute;
-    top: 755.5px;
-    left: 466.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num4copy2.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num4 {
-    position: absolute;
-    top: 755.5px;
-    left: 466.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num4.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num3 {
-    position: absolute;
-    top: 755.5px;
-    left: 458.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num3.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num2 {
-    position: absolute;
-    top: 755.5px;
-    left: 450px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num2.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.num1 {
-    position: absolute;
-    top: 755.5px;
-    left: 441.5px;
-    width: 6px;
-    height: 6.5px;
-    background: url('./image/num1.png') 0 0 no-repeat;
-    -webkit-background-size: 6px 6.5px;
-            background-size: 6px 6.5px;
-  }
-
-
-.roundedrectangle1 {
-    position: absolute;
-    top: 748.5px;
-    left: 400px;
-    width: 223.5px;
-    height: 19.5px;
-    background: url('./image/roundedrectangle1.png') 0 0 no-repeat;
-    -webkit-background-size: 223.5px 19.5px;
-            background-size: 223.5px 19.5px;
-  }
+.block_1 {
+  position: absolute;
+  top: 604.0px;
+  left: 176.0px;
+  width: 528.5px;
+  height: 104.5px;
+  background: url('./image/block_1.png') 0 0 / contain no-repeat;
+}
+  .nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

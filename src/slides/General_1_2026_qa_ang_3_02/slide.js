@@ -1,4 +1,5 @@
 const previousSlide = 'General_1_2026_qa_ang_3_01'
+const nextSlide = 'General_1_2026_qa_ang_3_03'
 
 linksContent = [
     'АД – артериальное давление ',

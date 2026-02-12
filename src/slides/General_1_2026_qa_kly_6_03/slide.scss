@@ -2,37 +2,74 @@
   background: url('./image/bg.jpg') 0 0 / contain no-repeat;
 }
 
-.txt_left {
-    position: absolute;
-    top: 169.5px;
-    left: 0;
-    width: 621.5px;
-    height: 371.5px;
-    background: url('./image/txt_left.png') 0 0 no-repeat;
-    -webkit-background-size: 621.5px 371.5px;
-            background-size: 621.5px 371.5px;
-  }
+.block_1 {
+  position: absolute;
+  top: 619.5px;
+  left: 44.5px;
+  width: 925.5px;
+  height: 75.5px;
+  background: url('./image/block_1.png') 0 0 / contain no-repeat;
+}
 
+.pack {
+  position: absolute;
+  top: 156.5px;
+  left: 101.5px;
+  width: 141.5px;
+  height: 88.5px;
+  background: url('./image/pack.png') 0 0 / contain no-repeat;
+}
 
 .title {
-    position: absolute;
-    top: 65px;
-    left: 57.5px;
-    width: 761px;
-    height: 64.5px;
-    background: url('./image/title.png') 0 0 no-repeat;
-    -webkit-background-size: 761px 64.5px;
-            background-size: 761px 64.5px;
-  }
+  position: absolute;
+  top: 41.5px;
+  left: 39.0px;
+  width: 628px;
+  height: 71px;
+  background: url('./image/title.png') 0 0 / contain no-repeat;
+}
 
+.bar_2 {
+  position: absolute;
+  top: 287.0px;
+  left: 581.0px;
+  width: 380px;
+  height: 215px;
+  background: url('./image/bar_2.png') 0 0 / contain no-repeat;
+}
 
-.pic {
-    position: absolute;
-    top: 389px;
-    left: 597px;
-    width: 401px;
-    height: 279.5px;
-    background: url('./image/pic.png') 0 0 no-repeat;
-    -webkit-background-size: 401px 279.5px;
-            background-size: 401px 279.5px;
-  }
+.bar_1 {
+  position: absolute;
+  top: 287.0px;
+  left: 146.5px;
+  width: 380px;
+  height: 215px;
+  background: url('./image/bar_1.png') 0 0 / contain no-repeat;
+}
+
+.legend {
+  position: absolute;
+  top: 567.5px;
+  left: 78.0px;
+  width: 878px;
+  height: 16.5px;
+  background: url('./image/legend.png') 0 0 / contain no-repeat;
+}
+
+.graph_base {
+  position: absolute;
+  top: 193.5px;
+  left: 37.5px;
+  width: 927.5px;
+  height: 314px;
+  background: url('./image/graph_base.png') 0 0 / contain no-repeat;
+}
+
+.top {
+  position: absolute;
+  top: 0.0;
+  left: 0.0;
+  width: 1024px;
+  height: 149px;
+  background: url('./image/top.png') 0 0 / contain no-repeat;
+}

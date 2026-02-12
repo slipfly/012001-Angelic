@@ -1,8 +1,17 @@
 const previousSlide = 'General_1_2026_qa_ang_3_02'
 
 linksContent = [
-    '1. Hirschberg AL. Approach to Investigation of Hyperandrogenism in a Postmenopausal Woman. J Clin Endocrinol Metab. 2023 Apr 13;108(5):1243-1253. doi: 10.1210/clinem/dgac673. PMID: 36409990; PMCID: PMC10099172 ',
-    '2. Khunger N, Mehrotra K. Menopausal Acne - Challenges And Solutions. Int J Womens Health. 2019 Oct 29;11:555-567. doi: 10.2147/IJWH.S174292. PMID: 31754313; PMCID: PMC6825478.'
+    '*p < 0,05 по сравнению с группой препарата Фемостон Конти',
+    'МГТ – менопаузальная гормональная терапия',
+    'РКП – реальная клиническая практика',
+    'Е2 – эстрадиол',
+    'ДРСП – дроспиренон',
+    'ДГН – дидрогестерон',
+    'ИМТ – индекс массы тела',
+    'ОТ – окружность талии',
+    'ТГ – триглицериды',
+    '1. Шляхто Е.В., Сухих Г.Т., Серов В.Н., Дедов И.И., Арутюнов Г.П., Сучков И.А. .,Орлова Я.А., Андреева Е.Н., Юренева С.В. Российские критерии приемлемости назначения менопаузальной гормональной терапии пациенткам с сердечно-сосудистыми и метаболическими заболеваниями. Согласительный документ Российского кардиологического общества, Российского общества акушеров-гинекологов, Российской ассоциации эндокринологов, Евразийской ассоциации терапевтов, Ассоциации флебологов России. Акушерство и гинекология. 2023; 11: 211-232 https://dx.doi.org/10.18565/aig.2023.267',
+    '2. Rizzo MR, Leo S, De Franciscis P, Colacurci N, Paolisso G. Short-term effects of low-dose estrogen/drospirenone vs low-dose estrogen/dydrogesterone on glycemic fluctuations in postmenopausal women with metabolic syndrome. Age (Dordr). 2014 Feb;36(1):265-74. doi: 10.1007/s11357-013-9554-7. Epub 2013 Jul 7. PMID: 23832170; PMCID: PMC3889904.'
 ]
 
 getLinksContent(linksContent);
