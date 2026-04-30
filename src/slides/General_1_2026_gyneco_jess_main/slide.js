@@ -1,7 +1,5 @@
 
 linksOpenBtn.classList.add('hidden')
-
-const CURRENT_SLIDE = 'gyneco_jess_main';
 const scalesValues = [];
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -87,7 +85,7 @@ gotoBtn.addEventListener('click', () => {
     // supposed to gather some data ???
 
     const dataToSend = {
-        SlideName: CURRENT_SLIDE,
+        SlideName: 'gyneco_jess_main',
         Questions: [{
             QuestionWithScore: 'Пациентка нуждается в лечении акне',
             Score: scalesValues[1]
@@ -101,7 +99,7 @@ gotoBtn.addEventListener('click', () => {
         },]
     };
     console.log('dataToSend', dataToSend);
-    setValue(CURRENT_SLIDE, JSON.stringify(dataToSend));
+    setValue('gyneco_jess_main', JSON.stringify(dataToSend));
 
     // navigation
 

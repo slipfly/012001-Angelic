@@ -309,11 +309,11 @@
 }
 
 .popup__open-btn {
-    z-index: 20;
+    z-index: 10;
 }
 
 .popup {
-    z-index: 20;
+    z-index: 10;
 }
 
 .popup__close-btn {
@@ -332,3 +332,14 @@
     right: 25px;
     filter: brightness(0);
   }
+
+.condom {
+    position: absolute;
+    width: 111.05px;
+    height: 109.83px;
+    left: 895.76px;
+    top: 414.6px;
+
+    background: url(./image/condom.png)  0 0 / contain no-repeat;
+    filter: drop-shadow(12px 12px 10px rgba(176, 98, 31, 0.05)) drop-shadow(1px 1px 4px rgba(176, 98, 31, 0.1)) drop-shadow(22px 21px 12px rgba(176, 98, 31, 0.01));
+}

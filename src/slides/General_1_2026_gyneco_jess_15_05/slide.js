@@ -1,4 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_jess_15_04'
+const nextSlide = 'General_1_2026_gyneco_jess_15_06'
 
 linksContent = [
     '1. Rabail Altaf et al. Folate as adjunct therapy to SSRI/SNRI for major depressive disorder: Systematic review & meta-analysis. Complementary Therapies in Medicine 61 (2021) 10277.',

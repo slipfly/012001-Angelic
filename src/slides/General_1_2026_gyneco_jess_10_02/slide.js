@@ -1,5 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_jess_10_01'
-const nextSlide = 'General_1_2026_gyneco_jess_10_03'
+const nextSlide = 'General_1_2026_gyneco_jess_11_01'
 
 linksContent = [
     'ИБС — ишемическая болезнь сердца, ХСН — хроническая сердечная недостаточность, АГ — артериальная гипертензия, МЦ — менструальный цикл, СПЯ — синдром поликистозных яичников.',

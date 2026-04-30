@@ -49,7 +49,7 @@ export async function createThumbnails(done) {
                 const page = await browser.newPage()
                 await page.goto('http://localhost:' + port + '/' + folder, {
                     waitUntill: 'networkidle0',
-                    timeout: 120000,
+                    timeout: 180000,
                 })
                 await page.waitForNetworkIdle(4300)
                 await page.screenshot({

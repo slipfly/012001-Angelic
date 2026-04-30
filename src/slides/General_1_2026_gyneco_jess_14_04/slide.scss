@@ -1,3 +1,39 @@
 .slide {
     background-image: url(./image/bg-1.png);
 }
+
+#pop-0 {
+    width: 844px;
+    height: 691px;
+    background-image: url(./image/pop-0.png);
+    top: 39px;
+    left: 92px;
+}
+
+#pop-1 {
+    width: 794px;
+    height: 613px;
+    background-image: url(./image/pop-1.png);
+    top: 77px;
+    left: 116px;
+}
+
+.btn-box {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    right: 47px;
+    bottom: 147px;
+}
+
+.btn {
+    position: relative;
+    width: 375px;
+    height: 62px;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}

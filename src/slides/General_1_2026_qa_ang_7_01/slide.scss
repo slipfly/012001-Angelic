@@ -1,0 +1,36 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.prevslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.data,
+.title {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.title {
+width: 882.76px;
+height: 80px;
+left: 17.98px;
+top: 35.96px;
+background-image: url(./image/title.png);
+}
+
+.data {
+width: 882.71px;
+height: 477.17px;
+left: 118.36px;
+top: 204.59px;
+background-image: url(./image/data.png);
+}

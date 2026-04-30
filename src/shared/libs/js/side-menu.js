@@ -6,17 +6,17 @@ const PRES_STRUCT = {
     ang: {
         derma: [5],
         gyneco: [12],
-        faq: [4, 1, 3, 1, 2, 4],
+        faq: [4, 1, 3, 1, 2, 4, 1],
         inst: [8]
     },
     'kly-endo': {
         gyneco: [11],
-        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13],
+        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13, 1],
         inst: [8]
     },
     'kly-omk': {
         gyneco: [19],
-        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13],
+        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13, 1],
         inst: [8]
     },
     jess: {
@@ -30,18 +30,20 @@ const PRES_STRUCT = {
             7: [13],
             8: [1],
             9: [3],
-            10: [7],
-            11: [6],
+            10: [2],
+            11: [2],
             12: [1],
-            13: [2],
-            14: [6],
-            15: [5],
+            13: [1],
+            14: [4],
+            15: [6],
             16: [4],
-            17: [8],
-            18: [8],
-            19: [4],
+            17: [3],
+            18: [2],
+            19: [3],
             20: [4],
-            21: [4]
+            21: [4],
+            22: [4],
+            23: [4]
         },
         derma: {
             1: [1],
@@ -87,6 +89,7 @@ const FAQ = {
         'Нежелательные реакции при приеме Анжелик®',
         'Алгоритм перехода с КОК на МГТ',
         'Исследования',
+        'Шкала STRAW',
     ],
     jess: [
         'На фоне применения КОК возможна пигментация, а значит, лучше избегать их назначения',
@@ -110,7 +113,8 @@ const FAQ = {
         'Контроль цикла',
         'Безопасность',
         'Головная боль в БГИ',
-        'Реальная клиническая практика'
+        'Реальная клиническая практика',
+        'Шкала STRAW',
     ],
     'kly-omk': [
         'Разводящий слайд',
@@ -121,7 +125,8 @@ const FAQ = {
         'Контроль цикла',
         'Безопасность',
         'Головная боль в БГИ',
-        'Реальная клиническая практика'
+        'Реальная клиническая практика',
+        'Шкала STRAW',
     ],
 }
 
@@ -227,54 +232,77 @@ function getSideMenuContent(contentType, index) {
     let branchLength;
     let slideName;
 
-    switch (contentType) {
-        case CONTENT_TYPE.main:
-            console.log(currentPlace.med, currentPlace.spec, currentPlace.branch);
-            let useSpec = currentPlace.spec == 'qa' ? 'faq' : currentPlace.spec;
+    if (contentType == CONTENT_TYPE.main && currentPlace.med === 'jess' && currentPlace.spec === 'gyneco') {
+        console.log('LOG', contentType, currentPlace.med, currentPlace.branch);
+        
+        const refBranches = [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23];
+        
+        if (refBranches.includes(Number(currentPlace.branch))) {
+            refBranches.forEach(branch => {
+                branchLength = PRES_STRUCT[currentPlace.med][currentPlace.spec][branch][0]
+                for (let i = 1; i <= branchLength; i++) {
+                    const newItem = document.createElement('img');
+                    const number = i.toString().padStart(2, '0');
+                    const fullName = `General_1_2026_gyneco_jess_${branch}_${number}`;
+                    newItem.src = `../${fullName}/thumb.png`;
+                    newItem.className = 'slide-menu__content-item';
+                    newItem.onclick = () => { nav.goToSlideName(fullName) }
 
-            console.log(Array.isArray(PRES_STRUCT[currentPlace.med][useSpec]), PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch - 1]);
+                    container.appendChild(newItem);
+                }
+            });
+        }
+    } else {
 
-            if (Array.isArray(PRES_STRUCT[currentPlace.med][useSpec])) {
-                branchLength = PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch - 1];
-                slideName = `General_1_2026_${currentPlace.spec}_${currentPlace.med}_${currentPlace.branch}`
-            } else {
-                branchLength = PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch];
-                slideName = `General_1_2026_${currentPlace.spec}_${currentPlace.med}_${currentPlace.branch}`
-            }
+        switch (contentType) {
+            case CONTENT_TYPE.main:
+                console.log(currentPlace.med, currentPlace.spec, currentPlace.branch);
+                let useSpec = currentPlace.spec == 'qa' ? 'faq' : currentPlace.spec;
 
-            break;
+                console.log(Array.isArray(PRES_STRUCT[currentPlace.med][useSpec]), PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch - 1]);
 
-        case CONTENT_TYPE.faq:
-            branchLength = PRES_STRUCT[currentPlace.med].faq[index - 1];
-            if (currentPlace.med == 'kly-endo' ||
-                currentPlace.med == 'kly-omk'
-            ) {
-                slideName = `General_1_2026_qa_kly_${index}`
-            } else {
-                slideName = `General_1_2026_qa_${currentPlace.med}_${index}`
-            }
-            break;
+                if (Array.isArray(PRES_STRUCT[currentPlace.med][useSpec])) {
+                    branchLength = PRES_STRUCT[currentPlace.med][useSpec];
+                    slideName = `General_1_2026_${currentPlace.spec}_${currentPlace.med}_${currentPlace.branch}`
+                } else {
+                    branchLength = PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch];
+                    slideName = `General_1_2026_${currentPlace.spec}_${currentPlace.med}_${currentPlace.branch}`
+                }
 
-        case CONTENT_TYPE.instr:
-            branchLength = PRES_STRUCT[currentPlace.med].inst;
-            slideName = `General_1_2026_${currentPlace.med}_inst`
-            break;
+                break;
 
-        default:
-            break;
-    }
+            case CONTENT_TYPE.faq:
+                branchLength = PRES_STRUCT[currentPlace.med].faq[index - 1];
+                if (currentPlace.med == 'kly-endo' ||
+                    currentPlace.med == 'kly-omk'
+                ) {
+                    slideName = `General_1_2026_qa_kly_${index}`
+                } else {
+                    slideName = `General_1_2026_qa_${currentPlace.med}_${index}`
+                }
+                break;
 
-    container.innerHTML = '';
+            case CONTENT_TYPE.instr:
+                branchLength = PRES_STRUCT[currentPlace.med].inst;
+                slideName = `General_1_2026_${currentPlace.med}_inst`
+                break;
 
-    for (let i = 1; i <= branchLength; i++) {
-        const newItem = document.createElement('img');
-        const number = i.toString().padStart(2, '0');
-        const fullName = `${slideName}_${number}`;
-        newItem.src = `../${fullName}/thumb.png`;
-        newItem.className = 'slide-menu__content-item';
-        newItem.onclick = () => { nav.goToSlideName(fullName) }
+            default:
+                break;
+        }
 
-        container.appendChild(newItem);
+        container.innerHTML = '';
+
+        for (let i = 1; i <= branchLength; i++) {
+            const newItem = document.createElement('img');
+            const number = i.toString().padStart(2, '0');
+            const fullName = `${slideName}_${number}`;
+            newItem.src = `../${fullName}/thumb.png`;
+            newItem.className = 'slide-menu__content-item';
+            newItem.onclick = () => { nav.goToSlideName(fullName) }
+
+            container.appendChild(newItem);
+        }
     }
 }
 
