@@ -503,3 +503,7 @@ img {
 .blue {
     filter: brightness(0) invert(36%) sepia(89%) saturate(778%) hue-rotate(159deg) brightness(95%) contrast(103%);
 }
+
+.purple {
+    filter: brightness(0) invert(37%) sepia(20%) saturate(430%) hue-rotate(255deg) brightness(90%) contrast(91%);
+}

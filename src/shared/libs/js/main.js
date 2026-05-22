@@ -269,7 +269,7 @@ const interfaceBtns = document.querySelectorAll('.colored');
 
 // change interface color
 
-const currentBrand = document.title.split('_')[3];
+const currentBrand = document.title.split('_')[4];
 
 const InterfaceElements = {
     rightPanel: ['burger', 'nextslide', 'prevslide'],
@@ -280,16 +280,31 @@ const InterfaceElements = {
 const InterfaceColor = {
     darkBrown: 'dark-brown',
     blue: 'blue',
+    purple: 'purple',
 }
 
 function changeInterfaceColor(element, color) {
+    console.log(element);
+    
+
     if (Array.isArray(element)) {
-        element.forEach(cl => {
-            const el = document.querySelector(`.${cl}`);
 
-            if (!el) return;
+        element.forEach(el => {
+            if (Array.isArray(el)) {
+                el.forEach(cl => {
+                    const el = document.querySelector(`.${cl}`);
 
-            el.classList.add(color);
+                    if (!el) return;
+
+                    el.classList.add(color);
+                })
+            } else {
+                const elBox = document.querySelector(`.${el}`);
+
+                if (!elBox) return;
+
+                elBox.classList.add(color);
+            }
         })
     } else {
         const el = document.querySelector(`.${element}`);

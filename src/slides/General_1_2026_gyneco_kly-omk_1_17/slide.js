@@ -3,7 +3,7 @@ const nextSlide = 'General_1_2026_gyneco_kly-omk_1_18'
 
 linksContent = [
     'ОМК — обильные менструальные кровотечения.',
-    '1. Da Silva Filho A. L., Caetano C., Lahav A., Grandi G., Lamaita R. M. The difficult journey to treatment for women suffering from heavy menstrual bleeding: a multi-national survey. Eur J Contracept Reprod Health Care, 2021 Oct; 26(5): 390–398.'
+    '1. Прилепская В. Н., Андреева Е. Н. Удовлетворенность молодых женщин препаратом эстрадиола валерат/диеногест в реальной клинической практике в России: результаты проспективного многоцентрового наблюдательного исследования «Лебедь». Акушерство и гинекология. 2024; 3. https://dx.doi.org/10.18565/aig.2024.21.'
 ]
 
 getLinksContent(linksContent);

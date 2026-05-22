@@ -1,0 +1,21 @@
+.slide {
+  background-image: url("./image/bg-1.png");
+}
+
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
+}
+
+.bottom-left {
+  display: none;
+}
+
+.logo-klyra {
+  background-image: url(../shared/images/global/logo-kaylina.svg);
+  width: 231px;
+  height: 38px;
+  left: 753px;
+  top: 700px;
+}

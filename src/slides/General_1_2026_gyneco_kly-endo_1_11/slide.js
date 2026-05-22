@@ -1,4 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_kly-endo_1_10'
+const nextSlide = 'General_1_2026_gyneco_kly-endo_1_12'
 
 linksContent = [
     'КОК – комбинированные оральные контрацептивы; ЭЭ – этинилэстрадиол; ДНГ – диеногест; Э2В – эстрадиола валерат.',

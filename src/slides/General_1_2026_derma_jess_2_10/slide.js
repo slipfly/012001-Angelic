@@ -1,4 +1,5 @@
 const previousSlide = 'General_1_2026_derma_jess_2_09'
+const nextSlide = 'General_1_2026_derma_jess_2_11'
 
 linksContent = [
     'СПЯ – синдром поликистозных яичников<br>УЗИ – ультразвуковое исследование<br>ГЭ – гиперплазия эндометрия<br>РЭ – рак эндометрия ',

@@ -1,9 +1,18 @@
-const previousSlide = 'General_1_2026_gyneco_kly-omk_1_02'
-const nextSlide = 'General_1_2026_gyneco_kly-omk_1_14'
+const previousSlide = 'General_1_2026_gyneco_kly-omk_1_12'
 
 linksContent = [
-    'ОМК — обильные менструальные кровотечения.',
-    '1. Da Silva Filho A. L., Caetano C., Lahav A., Grandi G., Lamaita R. M. The difficult journey to treatment for women suffering from heavy menstrual bleeding: a multi-national survey. Eur J Contracept Reprod Health Care. 2021 Oct; 26(5): 390–398.'
+    'КГК – комбинированные гормональные контрацептивы; ЛНГ - левоноргестрел',
+    '1. НАЦИОНАЛЬНЫЕ МЕДИЦИНСКИЕ КРИТЕРИИ ПРИЕМЛЕМОСТИ МЕТОДОВ КОНТРАЦЕПЦИИ. Адаптированный документ «Медицинские критерии приемлемости использования методов контрацепции ВОЗ», 5 издание, 2015. Москва, 2023.',
+    '2. Общая характеристика лекарственного препарата Кайлина® ЛНГ ЛП-№(005196)-(РГ-RU) от 19.08.2025.',
+    '3. Gemzell-Danielsson K. et al. Evaluation of a new, low-dose levonorgestrel intrauterine contraceptive system over 5 years of use // European Journal of Obstetrics & Gynecology and Reproductive Biology. 2017;210:22-28.'
 ]
 
 getLinksContent(linksContent);
+
+document.querySelector('.logo-klyra').classList.add('logo-kly-omk')
+
+changeInterfaceColor([
+    InterfaceElements.bottomPanel,
+    InterfaceElements.rightPanel,
+    InterfaceElements.brandLogo
+], InterfaceColor.purple);

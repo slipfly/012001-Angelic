@@ -4,24 +4,24 @@
 
 .subtitle {
   position: absolute;
-  top: 193.5px;
+  top: 204px;
   left: 67px;
-  width: 762.5px;
-  height: 56px;
+  width: 714.5px;
+  height: 36px;
   background: url('./image/subtitle.png') 0 0 no-repeat;
-  -webkit-background-size: 762.5px 56px;
-          background-size: 762.5px 56px;
+  -webkit-background-size: 714.5px 36px;
+          background-size: 714.5px 36px;
 }
 
 .list {
   position: absolute;
-  top: 274.5px;
+  top: 274px;
   left: 243.5px;
-  width: 429px;
-  height: 328.5px;
+  width: 433.5px;
+  height: 326px;
   background: url('./image/list.png') 0 0 no-repeat;
-  -webkit-background-size: 429px 328.5px;
-          background-size: 429px 328.5px;
+  -webkit-background-size: 433.5px 326px;
+          background-size: 433.5px 326px;
 }
 
 .box {
@@ -57,17 +57,6 @@
           background-size: 507.5px 104px;
 }
 
-.header-lines {
-  position: absolute;
-  top: 20.5px;
-  left: 39.5px;
-  width: 642.5px;
-  height: 102.5px;
-  background: url('./image/header-lines.png') 0 0 no-repeat;
-  -webkit-background-size: 642.5px 102.5px;
-          background-size: 642.5px 102.5px;
-}
-
 .title {
   position: absolute;
   top: 61px;
@@ -77,6 +66,17 @@
   background: url('./image/title.png') 0 0 no-repeat;
   -webkit-background-size: 634.5px 27.5px;
           background-size: 634.5px 27.5px;
+}
+
+.header-lines {
+  position: absolute;
+  top: 20.5px;
+  left: 39.5px;
+  width: 642.5px;
+  height: 102.5px;
+  background: url('./image/header-lines.png') 0 0 no-repeat;
+  -webkit-background-size: 642.5px 102.5px;
+          background-size: 642.5px 102.5px;
 }
 
 .header {

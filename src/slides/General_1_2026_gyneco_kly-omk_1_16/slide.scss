@@ -2,114 +2,70 @@
   background: url('./image/bg.jpg') 0 0 / contain no-repeat;
 }
 
-.popup__close-btn {
+.msg {
   position: absolute;
-  top: 25px;
-  right:25px;
-  width: 29px;
-  height: 29.5px;
-  background: url('./image/close_1.png') 0 0 no-repeat;
-  -webkit-background-size: 29px 29.5px;
-          background-size: 29px 29.5px;
+  top: 592.5px;
+  left: 494.0px;
+  width: 507.5px;
+  height: 104px;
+  background: url('./image/msg.png') 0 0 no-repeat;
+  -webkit-background-size: 507.5px 104px;
+          background-size: 507.5px 104px;
 }
 
-#pop-0 {
+.block_3 {
   position: absolute;
-  top: 67.0px;
-  left: 0.0;
-  width: 1001px;
-  height: 644.5px;
-  background: url('./image/pop-content.png') 0 0 no-repeat;
-  -webkit-background-size: 1001px 644.5px;
-          background-size: 1001px 644.5px;
+  top: 445.5px;
+  left: 478.0px;
+  width: 546px;
+  height: 115.5px;
+  background: url('./image/block_3.png') 0 0 no-repeat;
+  -webkit-background-size: 546px 115.5px;
+          background-size: 546px 115.5px;
 }
 
-.btn_send {
+.block_2 {
   position: absolute;
-  top: 685.0px;
-  left: 145.0px;
-  width: 253.5px;
-  height: 55.5px;
-  background: url('./image/btn-send.png') 0 0 no-repeat;
-  -webkit-background-size: 253.5px 55.5px;
-          background-size: 253.5px 55.5px;
+  top: 320.0px;
+  left: 481.0px;
+  width: 543px;
+  height: 115.5px;
+  background: url('./image/block_2.png') 0 0 no-repeat;
+  -webkit-background-size: 543px 115.5px;
+          background-size: 543px 115.5px;
 }
 
-.hand {
+.block_1 {
   position: absolute;
-  top: 267.5px;
-  left: 838.5px;
-  width: 19px;
-  height: 20px;
-  background: url('./image/hand.png') 0 0 no-repeat;
-  -webkit-background-size: 19px 20px;
-          background-size: 19px 20px;
-}
-
-.btn_1 {
-  position: absolute;
-  top: 176.5px;
-  left: 61.0px;
-  width: 888px;
-  height: 79px;
-  background: url('./image/btn_1.png') 0 0 no-repeat;
-  -webkit-background-size: 888px 79px;
-          background-size: 888px 79px;
-}
-
-.txt-left {
-  position: absolute;
-  top: 394.5px;
-  left: 57.5px;
-  width: 229.5px;
-  height: 147px;
-  background: url('./image/txt-left.png') 0 0 no-repeat;
-  -webkit-background-size: 229.5px 147px;
-          background-size: 229.5px 147px;
-}
-
-.txt-right {
-  position: absolute;
-  top: 393.0px;
-  left: 719.0px;
-  width: 258.5px;
-  height: 152px;
-  background: url('./image/txt-right.png') 0 0 no-repeat;
-  -webkit-background-size: 258.5px 152px;
-          background-size: 258.5px 152px;
-}
-
-.note {
-  position: absolute;
-  top: 648.5px;
-  left: 721.5px;
-  width: 270.5px;
-  height: 94px;
-  background: url('./image/note.png') 0 0 no-repeat;
-  -webkit-background-size: 270.5px 94px;
-          background-size: 270.5px 94px;
-}
-
-.header-lines {
-  position: absolute;
-  top: 11.5px;
-  left: 39.5px;
-  width: 642.5px;
-  height: 127.5px;
-  background: url('./image/header-lines.png') 0 0 no-repeat;
-  -webkit-background-size: 642.5px 127.5px;
-          background-size: 642.5px 127.5px;
+  top: 194.5px;
+  left: 475.5px;
+  width: 548.5px;
+  height: 115.5px;
+  background: url('./image/block_1.png') 0 0 no-repeat;
+  -webkit-background-size: 548.5px 115.5px;
+          background-size: 548.5px 115.5px;
 }
 
 .title {
   position: absolute;
-  top: 18.5px;
+  top: 39.5px;
   left: 39.5px;
-  width: 582.5px;
-  height: 96.5px;
+  width: 644px;
+  height: 71px;
   background: url('./image/title.png') 0 0 no-repeat;
-  -webkit-background-size: 582.5px 96.5px;
-          background-size: 582.5px 96.5px;
+  -webkit-background-size: 644px 71px;
+          background-size: 644px 71px;
+}
+
+.header-lines {
+  position: absolute;
+  top: 21.0px;
+  left: 39.5px;
+  width: 642.5px;
+  height: 102.5px;
+  background: url('./image/header-lines.png') 0 0 no-repeat;
+  -webkit-background-size: 642.5px 102.5px;
+          background-size: 642.5px 102.5px;
 }
 
 .header {
@@ -125,13 +81,13 @@
 
 .img {
   position: absolute;
-  top: 123.5px;
-  left: 136.5px;
-  width: 689.5px;
-  height: 644.5px;
+  top: 166.5px;
+  left: 0.0;
+  width: 608.5px;
+  height: 601.5px;
   background: url('./image/img.png') 0 0 no-repeat;
-  -webkit-background-size: 689.5px 644.5px;
-          background-size: 689.5px 644.5px;
+  -webkit-background-size: 608.5px 601.5px;
+          background-size: 608.5px 601.5px;
 }
 
 
