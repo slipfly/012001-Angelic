@@ -7,7 +7,16 @@ const PRES_STRUCT = {
         derma: [5],
         gyneco: [12],
         faq: [4, 1, 3, 1, 2, 4, 1],
-        inst: [8]
+        inst: [8],
+        qa: {
+            1: [4],
+            2: [1],
+            3: [3],
+            4: [1],
+            5: [2],
+            6: [4],
+            7: [1]
+        }
     },
     'kly-endo': {
         gyneco: [12],
@@ -18,6 +27,21 @@ const PRES_STRUCT = {
         gyneco: [21],
         faq: [1, 2, 8, 11, 8, 1, 7, 3, 13, 1, 6],
         inst: [8]
+    },
+    kly: {
+        qa: {
+            1: [1],
+            2: [2],
+            3: [8],
+            4: [11],
+            5: [8],
+            6: [14],
+            7: [7],
+            8: [3],
+            9: [13],
+            10: [1],
+            11: [6]
+        }
     },
     jess: {
         gyneco: {
@@ -52,7 +76,20 @@ const PRES_STRUCT = {
             4: [9]
         },
         faq: [5, 1, 2, 1, 1, 3, 1, 1, 1, 1, 3],
-        inst: [8]
+        inst: [8],
+        qa: {
+            1: [5],
+            2: [1],
+            3: [2],
+            4: [1],
+            5: [1],
+            6: [3],
+            7: [1],
+            8: [1],
+            9: [1],
+            10: [1],
+            11: [3]
+        }
     },
     yar: {
         gyneco: {
@@ -233,41 +270,44 @@ function getSideMenuContent(contentType, index) {
     const container = document.querySelector('.side-menu__content-wrapper');
     let branchLength;
     let slideName;
+    const refBranches = [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23];
 
-    if (contentType == CONTENT_TYPE.main && currentPlace.med === 'jess' && currentPlace.spec === 'gyneco') {
+    if (contentType == CONTENT_TYPE.main && 
+        currentPlace.med === 'jess' && 
+        currentPlace.spec === 'gyneco' &&
+        refBranches.includes(Number(currentPlace.branch))) {
         console.log('LOG', contentType, currentPlace.med, currentPlace.branch);
         
-        const refBranches = [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23];
-        
-        if (refBranches.includes(Number(currentPlace.branch))) {
-            refBranches.forEach(branch => {
-                branchLength = PRES_STRUCT[currentPlace.med][currentPlace.spec][branch][0]
-                for (let i = 1; i <= branchLength; i++) {
-                    const newItem = document.createElement('img');
-                    const number = i.toString().padStart(2, '0');
-                    const fullName = `General_1_2026_gyneco_jess_${branch}_${number}`;
-                    newItem.src = `../${fullName}/thumb.png`;
-                    newItem.className = 'slide-menu__content-item';
-                    newItem.onclick = () => { nav.goToSlideName(fullName) }
+        refBranches.forEach(branch => {
+            branchLength = PRES_STRUCT[currentPlace.med][currentPlace.spec][branch][0]
+            for (let i = 1; i <= branchLength; i++) {
+                const newItem = document.createElement('img');
+                const number = i.toString().padStart(2, '0');
+                const fullName = `General_1_2026_gyneco_jess_${branch}_${number}`;
+                newItem.src = `../${fullName}/thumb.png`;
+                newItem.className = 'slide-menu__content-item';
+                newItem.onclick = () => { nav.goToSlideName(fullName) }
 
-                    container.appendChild(newItem);
-                }
-            });
-        }
+                container.appendChild(newItem);
+            }
+        });
     } else {
 
         switch (contentType) {
             case CONTENT_TYPE.main:
+                // let useSpec = currentPlace.spec == 'qa' ? 'faq' : currentPlace.spec;
                 console.log(currentPlace.med, currentPlace.spec, currentPlace.branch);
-                let useSpec = currentPlace.spec == 'qa' ? 'faq' : currentPlace.spec;
 
-                console.log(Array.isArray(PRES_STRUCT[currentPlace.med][useSpec]), PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch - 1]);
+                console.log(PRES_STRUCT[currentPlace.med][currentPlace.spec]);
+                
 
-                if (Array.isArray(PRES_STRUCT[currentPlace.med][useSpec])) {
-                    branchLength = PRES_STRUCT[currentPlace.med][useSpec];
+                console.log(Array.isArray(PRES_STRUCT[currentPlace.med][currentPlace.spec]), PRES_STRUCT[currentPlace.med][currentPlace.spec][currentPlace.branch]);
+
+                if (Array.isArray(PRES_STRUCT[currentPlace.med][currentPlace.spec])) {
+                    branchLength = PRES_STRUCT[currentPlace.med][currentPlace.spec];
                     slideName = `General_1_2026_${currentPlace.spec}_${currentPlace.med}_${currentPlace.branch}`
                 } else {
-                    branchLength = PRES_STRUCT[currentPlace.med][useSpec][currentPlace.branch];
+                    branchLength = PRES_STRUCT[currentPlace.med][currentPlace.spec][currentPlace.branch];
                     slideName = `General_1_2026_${currentPlace.spec}_${currentPlace.med}_${currentPlace.branch}`
                 }
 
@@ -292,21 +332,23 @@ function getSideMenuContent(contentType, index) {
             default:
                 break;
         }
+    
 
-        container.innerHTML = '';
+    container.innerHTML = '';
 
-        for (let i = 1; i <= branchLength; i++) {
-            const newItem = document.createElement('img');
-            const number = i.toString().padStart(2, '0');
-            const fullName = `${slideName}_${number}`;
-            newItem.src = `../${fullName}/thumb.png`;
-            newItem.className = 'slide-menu__content-item';
-            newItem.onclick = () => { nav.goToSlideName(fullName) }
+    for (let i = 1; i <= branchLength; i++) {
+        const newItem = document.createElement('img');
+        const number = i.toString().padStart(2, '0');
+        const fullName = `${slideName}_${number}`;
+        newItem.src = `../${fullName}/thumb.png`;
+        newItem.className = 'slide-menu__content-item';
+        newItem.onclick = () => { nav.goToSlideName(fullName) }
 
-            container.appendChild(newItem);
-        }
+        container.appendChild(newItem);
     }
 }
+}
+
 
 const faqBtn = document.getElementById('faq-btn');
 const sideMenuItemsList = document.getElementById('items-list');
