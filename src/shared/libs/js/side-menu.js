@@ -16,17 +16,17 @@ const PRES_STRUCT = {
     },
     'kly-omk': {
         gyneco: [19],
-        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13, 1],
+        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13, 1, 6],
         inst: [8]
     },
     jess: {
         gyneco: {
             1: [6],
             2: [8],
-            3: [6],
+            3: [8],
             4: [9],
             5: [5],
-            6: [5],
+            6: [4],
             7: [13],
             8: [1],
             9: [3],
@@ -78,7 +78,8 @@ const CONTENT_TYPE = {
     main: 'main',
     faq: 'faq',
     instr: 'instr',
-    club: 'club'
+    club: 'club',
+    qr: 'qr'
 }
 
 const FAQ = {
@@ -127,6 +128,7 @@ const FAQ = {
         'Головная боль в БГИ',
         'Реальная клиническая практика',
         'Шкала STRAW',
+        'Мирена vs Донасерт',
     ],
 }
 
@@ -394,4 +396,10 @@ const gclubBtn = document.querySelector('.side-menu__club');
 
 gclubBtn.addEventListener('click', () => {
     nav.goToSlideName('General_1_2026_ang_gclub_01');
+});
+
+const qrcodesBtn = document.querySelector('.side-menu__qrcodes');
+
+qrcodesBtn.addEventListener('click', () => {
+    nav.goToSlideName('General_1_2026_qrcodes_01');
 });

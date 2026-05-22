@@ -1,0 +1,103 @@
+.slide {
+    background-image: url(./image/bg-1.png);
+}
+
+.i1 {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.title {
+width: 884px;
+height: 135px;
+left: 56px;
+top: 53px;
+background-image: url(./image/title.png);
+}
+
+.text-1,
+.text-2,
+.text-3,
+.text-4 {
+width: 471px;
+height: 144px;
+}
+
+.text-1,
+.text-2 {
+top: 211px;
+}
+
+.text-1,
+.text-3 {
+left: 34px;
+}
+
+.text-2,
+.text-4 {
+left: 507px;
+}
+
+.text-3,
+.text-4 {
+top: 349px;
+}
+
+.text-1 {
+background-image: url(./image/text-1.png);
+}
+
+.text-2 {
+background-image: url(./image/text-2.png);
+}
+
+.text-3 {
+background-image: url(./image/text-3.png);
+}
+
+.text-4 {
+background-image: url(./image/text-4.png);
+}
+
+.text-5 {
+width: 976px;
+height: 160px;
+left: calc(50% - 976px/2);
+bottom: 113px;
+background-image: url(./image/text-5.png);
+}
+
+.links__open-btn {
+    pointer-events: none;
+}
+
+.links {
+    display: flex;
+    opacity: 1;
+    background: none;
+    backdrop-filter: none;
+    align-items: flex-end;
+    pointer-events: none;
+}
+
+.links__content {
+    display: block;
+    opacity: 1;
+    transform: none;
+    background: none;
+    padding: 0 70px 21px 142px;
+}
+
+.links__content p {
+    color: #383838;
+    font-size: 9px;
+    margin: 2px 0 0;
+    line-height: 135%;
+    font-weight: normal;
+}
+
+.prevslide {
+    pointer-events: none;
+    opacity: .4;
+}

@@ -44,18 +44,18 @@ export async function createThumbnails(done) {
         args: ['--no-sandbox', '--disable-gpu'],
     })
     await Promise.all(
-        foldersArr.map(folder => {
-            return new Promise(async (resolve, reject) => {
-                const page = await browser.newPage()
+        foldersArr.map(async (folder) => {
+            const page = await browser.newPage();
+            try {
                 await page.goto('http://localhost:' + port + '/' + folder, {
-                    waitUntill: 'networkidle0',
-                    timeout: 180000,
-                })
-                await page.waitForNetworkIdle(4300)
+                    waitUntil: 'domcontentloaded',
+                    timeout: 60000,
+                });
+                // await page.waitForNetworkIdle({ timeout: 10000, idleTime: 500 })
+                await page.waitForTimeout(10000);
                 await page.screenshot({
                     path: 'dist/' + folder + '/thumb.png',
                 })
-                await page.close()
                 await jimp
                     .read('dist/' + folder + '/thumb.png')
                     .then(img => {
@@ -64,11 +64,12 @@ export async function createThumbnails(done) {
                             .quality(60)
                             .write('dist/' + folder + '/thumb.png')
                     })
-                    .catch(err => {
-                        console.error(err)
-                    })
-                resolve()
-            })
+                    .catch(err => console.error(`Jimp error for ${folder}:`, err))
+            } catch (err) {
+                console.error(`Failed for ${folder}: ${err.message}`);
+            } finally {
+                await page.close();
+            }
         })
     ).then(() => {
         browser.close()

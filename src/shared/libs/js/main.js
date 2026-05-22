@@ -266,3 +266,42 @@ if (videoOpenBtn) {
 
 // interface color
 const interfaceBtns = document.querySelectorAll('.colored');
+
+// change interface color
+
+const currentBrand = document.title.split('_')[3];
+
+const InterfaceElements = {
+    rightPanel: ['burger', 'nextslide', 'prevslide'],
+    bottomPanel: ['logo-bayer', 'links__open-btn', 'yarina', 'libido', 'antiandro'],
+    brandLogo: `logo-${currentBrand}`
+}
+
+const InterfaceColor = {
+    darkBrown: 'dark-brown',
+    blue: 'blue',
+}
+
+function changeInterfaceColor(element, color) {
+    if (Array.isArray(element)) {
+        element.forEach(cl => {
+            const el = document.querySelector(`.${cl}`);
+
+            if (!el) return;
+
+            el.classList.add(color);
+        })
+    } else {
+        const el = document.querySelector(`.${element}`);
+        el.classList.add(color);
+    }
+}
+
+//jess links
+
+const slideName = document.title;
+
+if (slideName.includes('jess')) {
+    const linksContent = document.querySelector('.links__content');
+    linksContent.classList.add('links-jess');
+}

@@ -11,7 +11,7 @@ const rename = promisify(fs.rename);
 // Configuration
 const config = {
     sourceDir: _path.src + '/slides', // Change this to your directory
-    searchString: 'Reproductive_1_2026',           // String to search for in folder names
+    searchString: 'General_1_2026',           // String to search for in folder names
     replaceString: 'General_1_2026',          // String to replace with
     verbose: true                         // Set to false to suppress console output
 };

@@ -198,6 +198,10 @@ img {
     flex-direction: column;
 }
 
+.links-jess {
+    background: rgba(0, 0, 0, 0.5);
+}
+
 .links__content::before {
     content: '';
     width: 36px;
@@ -490,4 +494,12 @@ img {
 
 .logo-bayer.dark {
     filter: brightness(0) invert(16%) sepia(63%) saturate(444%) hue-rotate(338deg) brightness(96%) contrast(91%);
+}
+
+.dark-brown {
+    filter: brightness(0) invert(16%) sepia(63%) saturate(444%) hue-rotate(338deg) brightness(96%) contrast(91%);
+}
+
+.blue {
+    filter: brightness(0) invert(36%) sepia(89%) saturate(778%) hue-rotate(159deg) brightness(95%) contrast(103%);
 }

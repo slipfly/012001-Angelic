@@ -1,0 +1,1 @@
+linksOpenBtn.classList.add('hidden')

@@ -39,7 +39,7 @@ task(
     'default',
     series(
         'dev-assets',
-        'thumbs',
+        // 'thumbs',
         createIndex,
         serve
     )

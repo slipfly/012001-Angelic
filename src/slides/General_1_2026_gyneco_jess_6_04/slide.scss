@@ -2,17 +2,7 @@
     background-image: url(./image/bg-1.png);
 }
 
-.popup__open-btn {
-    width: 164px;
-    height: 62px;
-    right: 26px;
-    bottom: 111px;
-}
-
-#pop-0 {
-    width: 1004px;
-    height: 542px;
-    background-image: url(./image/pop-0.png);
-    top: 115px;
-    left: 10px;
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
 }
