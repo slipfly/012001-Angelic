@@ -1,4 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_jess_6_03'
+const nextSlide = 'General_1_2026_gyneco_jess_6_05'
 
 linksContent = [
     '* Препарат не зарегистрирован для лечения СПЯ',

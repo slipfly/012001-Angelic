@@ -2,8 +2,9 @@ const previousSlide = 'General_1_2026_gyneco_jess_3_05'
 const nextSlide = 'General_1_2026_gyneco_jess_3_07'
 
 linksContent = [
-    'КОК – комбинированный оральный контрацептив;<br>СПЯ – синдром поликистозных яичников.',
-    '1. Клинические рекомендации «Синдром поликистозных яичников». МЗ РФ. Российская ассоциация эндокринологов, Российское общество акушеров-гинекологов. 2025 г.'
+    'СПЯ – синдром поликистозных яичников.',
+    '1. Клинические рекомендации «Синдром поликистозных яичников». МЗ РФ. Российская ассоциация эндокринологов, Российское общество акушеров-гинекологов. 2025 г.',
+    '2. Archer, J., & Chang, R. (2004). Hirsutism and acne in polycystic ovary syndrome. Best practice & research. Clinical obstetrics & gynaecology, 18(5), 737-54. https://doi.org/10.1016/j.bpobgyn.2004.05.007.'
 ]
 
 getLinksContent(linksContent);

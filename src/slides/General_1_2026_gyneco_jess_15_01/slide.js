@@ -1,4 +1,4 @@
-const previousSlide = 'General_1_2026_gyneco_jess_13_02'
+const previousSlide = 'General_1_2026_gyneco_jess_13_01'
 const nextSlide = 'General_1_2026_gyneco_jess_15_02'
 
 linksContent = [

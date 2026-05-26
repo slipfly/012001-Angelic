@@ -2,8 +2,7 @@ const previousSlide = 'General_1_2026_gyneco_jess_4_02'
 const nextSlide = 'General_1_2026_gyneco_jess_4_04'
 
 linksContent = [
-    'ОК - оральный контрацептив; БГИ - безгормональный интервал; ДРСП - дроспиренон.',
-    '1. Blode H. et al. A 1-year pharmacokinetic investigation of a novel oral contraceptive containing drospirenone in healthy female volunteers // The European Journal of Contraception & Reproductive Health Care. – 2000. – Т. 5. – №. 4. – С. 256-264.'
+    '1. Sitruk-Ware R. Pharmacology of different progestogens: the special case of drospirenone //Climacteric. – 2005. – Т. 8. – №. sup3. – С. 4-12.'
 ]
 
 getLinksContent(linksContent);

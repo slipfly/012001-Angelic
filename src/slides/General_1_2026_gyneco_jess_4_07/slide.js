@@ -1,9 +1,4 @@
 const previousSlide = 'General_1_2026_gyneco_jess_4_06'
 const nextSlide = 'General_1_2026_gyneco_jess_4_08'
 
-linksContent = [
-    'КОК – комбинированный оральный контрацептив; СПЯ – синдром поликистозных яичников.',
-    '1. Клинические рекомендации «Синдром поликистозных яичников». МЗ РФ. Российская ассоциация эндокринологов, Российское общество акушеров-гинекологов. 2025 г.'
-]
-
-getLinksContent(linksContent);
+linksOpenBtn.classList.add('hidden')

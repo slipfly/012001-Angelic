@@ -1,5 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_jess_1_06'
-const nextSlide = 'General_1_2026_gyneco_jess_3_02'
+const nextSlide = 'General_1_2026_gyneco_jess_3_03'
 
 linksContent = [
     'ГСПГ - глобулин, связывающий половые гормоны; ДГЭА-С - дегидроэпиандростерона сульфат; ИСА - индекс свободных андрогенов.',

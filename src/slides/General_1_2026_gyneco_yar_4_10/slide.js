@@ -1,4 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_yar_4_09'
+const nextSlide = 'General_1_2026_gyneco_yar_4_11'
 
 linksContent = [
     '1. Общая характеристика лекарственного препарата Ярина® Плюс от 05.07.2024.',

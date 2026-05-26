@@ -2,7 +2,7 @@ const previousSlide = 'General_1_2026_gyneco_jess_5_01'
 const nextSlide = 'General_1_2026_gyneco_jess_5_03'
 
 linksContent = [
-    'КОК – комбинированный оральный контрацептив; ГСПГ - глобулин, связывающий половые гормоны; ИПФР-1 – инсулиноподобный фактор роста 1.',
+    'КОК – комбинированный оральный контрацептив;<br>ГСПГ - глобулин, связывающий половые гормоны;<br>ИПФР-1 – инсулиноподобный фактор роста 1.',
     '1. Caprio M. et al. Antiadipogenic effects of the mineralocorticoid receptor antagonist drospirenone: potential implications for the treatment of metabolic syndrome // Endocrinology. – 2011. – Т. 152. – №. 1. – С. 113-125.',
     '2. Sonthalia et al., Journal of Cosmetology and Trichology, 2016.',
     '3. Jerry K.L. Tan. Efficacy and safety of combined ethinyl estradiol/drospirenone oral contraceptives in the treatment of acne. Int Journal of Women\'s Health. 2009; 1: 213–221.',

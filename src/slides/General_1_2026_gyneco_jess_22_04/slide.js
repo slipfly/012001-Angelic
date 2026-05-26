@@ -1,4 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_jess_22_03'
+const nextSlide = 'General_1_2026_gyneco_jess_22_05'
 
 linksContent = [
     'ПМС — предменструальный синдром.',

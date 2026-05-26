@@ -1,4 +1,4 @@
-const previousSlide = 'General_1_2026_derma_jess_2_10'
+const previousSlide = 'General_1_2026_gyneco_jess_23_04'
 
 linksContent = [
     'КГК – комбинированные гормональные контрацептивы; ЛНГ - левоноргестрел',

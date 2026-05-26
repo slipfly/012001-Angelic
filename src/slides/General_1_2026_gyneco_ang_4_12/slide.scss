@@ -1,82 +1,20 @@
 .slide {
-    background-image: url(./image/bg-1.png);
+  background-image: url("./image/bg-1.png");
 }
 
-.inner-view__open-btn {
-    width: 278px;
+
+.nextslide {
+    opacity: .4;
+    pointer-events: none;
 }
 
-.btn-1,
-.btn-4 {
-    height: 79px;
+.bottom-left {
+  display: none;
 }
 
-.btn-2 {
-    height: 56px;
-}
-
-.btn-3 {
-    height: 125px;
-}
-
-.btn-1,
-.btn-2 {
-    bottom: 303px;
-}
-
-.btn-3,
-.btn-4 {
-    bottom: 142px;
-}
-
-.btn-1,
-.btn-3 {
-    left: 43px;
-}
-
-.btn-2,
-.btn-4 {
-    left: 418px;
-}
-
-.inner-view {
-    width: 100%;
-    height: 100%;
-    background-size: contain;
-    background-repeat: no-repeat;
-}
-
-#view-0 {
-    background-image: url(./image/view-0.png);
-}
-
-#view-1 {
-    background-image: url(./image/view-1.png);
-}
-
-#view-2 {
-    background-image: url(./image/view-2.png);
-}
-
-#view-3 {
-    background-image: url(./image/view-3.png);
-}
-
-.inner-view__close-btn {
-    width: 42px;
-    height: 42px;
-    top: 24px;
-    right: 30px;
-}
-
-.right-panel {
-    display: none;
-}
-
-.btn-close {
-    position: absolute;
-    width: 42px;
-    height: 42px;
-    top: 24px;
-    right: 30px;
+.logo-jess {
+  background-image: url(../shared/images/global/logo-kaylina.svg);
+  width: 231px;
+  height: 38px;
+  left: 753px;
 }

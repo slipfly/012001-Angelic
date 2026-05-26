@@ -1,4 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_yar_2_08'
+const nextSlide = 'General_1_2026_gyneco_yar_2_10'
 
 linksContent = [
     'ЭЭ – этинилэстрадиол, КОК – комбинированные оральные контрацептивы.',
