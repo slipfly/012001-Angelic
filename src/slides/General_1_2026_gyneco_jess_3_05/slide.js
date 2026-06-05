@@ -1,5 +1,5 @@
 const previousSlide = 'General_1_2026_gyneco_jess_3_04'
-const nextSlide = 'General_1_2026_gyneco_jess_3_07'
+const nextSlide = 'General_1_2026_gyneco_jess_3_06'
 
 linksContent = [
     '1. Монахов С.А., Гинекология 28 2016, Том 18, № 4.',

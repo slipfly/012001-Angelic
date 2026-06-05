@@ -5,7 +5,7 @@
 const PRES_STRUCT = {
     ang: {
         derma: [5],
-        gyneco: [13],
+        gyneco: [12],
         faq: [4, 1, 3, 1, 2, 4, 1, 1],
         inst: [8],
         qa: {
@@ -21,7 +21,7 @@ const PRES_STRUCT = {
     },
     'kly-endo': {
         gyneco: [12],
-        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13, 1, 6],
+        faq: [1, 2, 8, 11, 8, 1, 7, 3, 13, 1],
         inst: [8]
     },
     'kly-omk': {
@@ -47,12 +47,12 @@ const PRES_STRUCT = {
     },
     jess: {
         gyneco: {
-            1: [6],
+            1: [1],
             2: [9],
             3: [11],
             4: [10],
-            5: [6],
-            6: [5],
+            5: [10],
+            6: [9],
             7: [14],
             8: [1],
             9: [3],
@@ -69,7 +69,8 @@ const PRES_STRUCT = {
             20: [4],
             21: [4],
             22: [5],
-            23: [5]
+            23: [5],
+            24: [5],
         },
         derma: {
             1: [1],
@@ -91,7 +92,6 @@ const PRES_STRUCT = {
             9: [1],
             10: [1],
             11: [3],
-            12: [1],
         }
     },
     yar: {
@@ -144,7 +144,6 @@ const FAQ = {
         'Контроль цикла',
         'Снижение риска дисплазии шейки матки',
         'Либидо при приеме КОК',
-        'Шкала STRAW',
     ],
     kly: [
         'Разводящий слайд',
@@ -361,6 +360,14 @@ if (faqBtn) {
             }
         }
 
+        if (currentPlace.med == 'kly-endo') {
+            medFaq.splice(medFaq.length - 2, 1);
+        }
+
+        if (currentPlace.med == 'ang' && currentPlace.spec == 'derma') {
+            medFaq.splice(-1, 1);
+        }
+
         const questArray = [];
 
         medFaq.forEach((question, index) => {
@@ -373,6 +380,8 @@ if (faqBtn) {
 
             questArray.push(newItem);
         });
+
+        document.querySelectorAll('.side-menu__submenu').forEach(item => item.remove());
 
         questArray.reverse().forEach(item => {
             sideMenuItemsList.insertBefore(item, faqBtn.nextSibling);
